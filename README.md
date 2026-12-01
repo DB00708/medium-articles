@@ -1,26 +1,22 @@
-# Inference engineering, measured
+# Medium articles: code and results
 
-Code and raw results behind my Medium series on inference engineering (December 2026).
-Every number in a post that says "I measured" comes from a script in this repo, with the raw output saved next to it.
+Code, experiments and raw results behind my articles on [Medium](https://medium.com/@divyanshbhatiajm19).
+When a post says "I measured", the script and its raw output are in here, so you can rerun it and check me.
 
-Author: [Divyansh Bhatia on Medium](https://medium.com/@divyanshbhatiajm19)
+Topics so far: AI engineering and inference. Coming later: system design, the math behind AI.
 
-| # | Article | Code and results |
+## Series
+
+| Folder | Series | Dates |
 |---|---|---|
-| 01 | The AI story of the week (Dec 2) | no code |
-| 02 | What is inference engineering? (Dec 3) | no code |
-| 03 | Is your prompt caching actually working? (Dec 4) | [03-prompt-caching-check](03-prompt-caching-check/) |
-| 04 | Why does every AI answer cost money? (Dec 8) | [04-why-ai-answers-cost-money](04-why-ai-answers-cost-money/) |
-| 05 | KV cache, explained with one four-turn chat (Dec 9) | [05-kv-cache-four-turn-chat](05-kv-cache-four-turn-chat/) |
-| 06 | Picking a model from a live leaderboard (Dec 10) | [06-model-from-live-leaderboard](06-model-from-live-leaderboard/) |
-| 07 | Speculative decoding: when it helps (Dec 16) | [07-speculative-decoding](07-speculative-decoding/) |
-| 08 | The latency budget of one chat turn (Dec 17) | [08-latency-budget-chat-turn](08-latency-budget-chat-turn/) |
-| 09 | vLLM vs SGLang (Dec 23) | no benchmark run, see article |
-| 10 | An inference bill, line by line (Dec 29) | [10-inference-bill-line-by-line](10-inference-bill-line-by-line/) |
+| [inference-engineering](inference-engineering/) | Inference engineering, measured | December 2026 |
 
-## Setup
+## How each article folder works
 
-Python 3.11. Each folder has its own `requirements.txt` and a README with the exact command to rerun it.
-API keys are read from environment variables (`GEMINI_API_KEY`). Nothing here contains a key.
+- `README.md`: what it measures, the documented claim it tries to replicate, the exact command to rerun, hardware, results.
+- The code, plus `requirements.txt`.
+- `results/`: the raw output the article's numbers came from.
 
-Local GPU runs used one NVIDIA RTX 3070 Laptop GPU (8 GB).
+API keys are read from environment variables. Nothing here contains a key.
+
+Author: Divyansh Bhatia · [Medium](https://medium.com/@divyanshbhatiajm19) · [LinkedIn](https://www.linkedin.com/in/divyansh-bhatia-956914199/) · [Kaggle](https://www.kaggle.com/divyanshbhatia007)
