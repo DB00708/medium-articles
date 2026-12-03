@@ -1,0 +1,6 @@
+$ python3 ai_bill_check.py compare --file demo/F01_en.txt --file demo/F01_hi.txt
+tokenizer: tiktoken o200k_base
+note: o200k_base is OpenAI's tokenizer. For other vendors it is only an approximation.
+demo/F01_en.txt: 29 tokens, 136 chars, ratio vs first 1.00x
+demo/F01_hi.txt: 43 tokens, 126 chars, ratio vs first 1.48x
+

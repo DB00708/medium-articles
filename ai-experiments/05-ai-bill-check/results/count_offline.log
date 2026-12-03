@@ -1,0 +1,16 @@
+$ python3 ai_bill_check.py count --file demo/F01_en.txt --price-in 0.10 --price-out 0.40
+tokenizer:       tiktoken o200k_base
+tokens:          29
+characters:      136
+tokens per word: 1.21
+note: o200k_base is OpenAI's tokenizer. For other vendors it is only an approximation.
+cost (input only, at your prices): per call $0.000003 | per 1,000 calls $0.0029 | per 1,000,000 calls $2.90
+
+$ python3 ai_bill_check.py count --file demo/F01_hi.txt --price-in 0.10 --price-out 0.40
+tokenizer:       tiktoken o200k_base
+tokens:          43
+characters:      126
+tokens per word: 1.59
+note: o200k_base is OpenAI's tokenizer. For other vendors it is only an approximation.
+cost (input only, at your prices): per call $0.000004 | per 1,000 calls $0.0043 | per 1,000,000 calls $4.30
+

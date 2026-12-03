@@ -66,3 +66,7 @@ python3 paste_version.py
 ```
 
 Tested on macOS only. Other operating systems, other config folders and log retention were not tested.
+
+## Paste-and-run version
+
+`paste_version.py` is the short script from the post "Paste this to see where your Claude Code limit goes (offline)". Run it with `python3 -I paste_version.py`. It prints totals only.

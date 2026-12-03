@@ -1,0 +1,14 @@
+$ python3 ai_bill_check.py variants --question "What is 15% of 240?"   (no key set: dry run)
+This makes exactly 3 Gemini generate calls to gemini-2.5-flash-lite (thinking budget 0, temperature 0).
+DRY RUN (no GEMINI_API_KEY set or --dry-run): nothing is sent. Would send:
+--- plain ---
+What is 15% of 240?
+--- brief ---
+What is 15% of 240?
+
+Be brief.
+--- STE-style ---
+Answer using these writing rules. Use no more than 20 words in each sentence. Use the active voice. Use simple, common words. Use one word for one meaning. Put one idea in each sentence. Do not use filler words or polite openings. Give the answer first.
+
+What is 15% of 240?
+
