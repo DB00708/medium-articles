@@ -1,0 +1,23 @@
+page 1 - posts old enough so far: 0
+page 2 - posts old enough so far: 0
+page 3 - posts old enough so far: 0
+page 4 - posts old enough so far: 0
+page 5 - posts old enough so far: 0
+page 6 - posts old enough so far: 0
+page 7 - posts old enough so far: 0
+page 8 - posts old enough so far: 0
+page 9 - posts old enough so far: 0
+page 10 - posts old enough so far: 0
+page 11 - posts old enough so far: 0
+page 12 - posts old enough so far: 354
+page 13 - posts old enough so far: 1077
+page 14 - posts old enough so far: 1854
+page 15 - posts old enough so far: 2658
+
+Checked 2658 posts tagged #webdev, at least 14 days old.
+Median 0 | p90 1 | p99 4 | max 31
+Zero reactions: 2289 of 2658 (86%)
+Posts with at least 20 reactions: 1 of 2658
+Your 20 reactions beat 2657 of them.
+Cannot know: your audience size, why a post did well, or other platforms.
+python3 -I rank.py webdev 20  0.54s user 0.37s system 1% cpu 53.702 total

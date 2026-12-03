@@ -1,0 +1,3 @@
+1-3 authors  papers= 41  median upvotes=4
+4-9          papers=111  median upvotes=9
+10+          papers= 66  median upvotes=15.0

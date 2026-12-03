@@ -1,0 +1,11 @@
+page 1 - posts old enough so far: 457
+page 2 - posts old enough so far: 1418
+page 3 - posts old enough so far: 2418
+
+Checked 2418 posts tagged #rust, at least 14 days old.
+Median 0 | p90 3 | p99 16 | max 144
+Zero reactions: 1659 of 2418 (69%)
+Posts with at least 20 reactions: 20 of 2418
+Your 20 reactions beat 2398 of them.
+Cannot know: your audience size, why a post did well, or other platforms.
+python3 -I rank.py rust 20  0.14s user 0.09s system 3% cpu 7.278 total

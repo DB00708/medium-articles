@@ -1,0 +1,16 @@
+n=  8  4s
+   median eye-test winner 55.0% | false alarm  1.8% | real +50% caught  9.5% | real x3 caught 43.8%
+   mean   eye-test winner 68.0% | false alarm  2.2% | real +50% caught  9.8% | real x3 caught 48.0%
+n= 16  10s
+   median eye-test winner 43.5% | false alarm  1.2% | real +50% caught 20.5% | real x3 caught 80.5%
+   mean   eye-test winner 68.5% | false alarm  3.8% | real +50% caught 16.8% | real x3 caught 52.2%
+n= 32  22s
+   median eye-test winner 26.5% | false alarm  1.8% | real +50% caught 17.0% | real x3 caught 97.8%
+   mean   eye-test winner 69.8% | false alarm  3.8% | real +50% caught 14.8% | real x3 caught 34.8%
+n= 64  45s
+   median eye-test winner 10.2% | false alarm  0.8% | real +50% caught 13.5% | real x3 caught 100.0%
+   mean   eye-test winner 62.0% | false alarm  5.2% | real +50% caught 11.5% | real x3 caught 40.8%
+n=128  86s
+   median eye-test winner  4.2% | false alarm  1.2% | real +50% caught 28.7% | real x3 caught 100.0%
+   mean   eye-test winner 53.2% | false alarm  4.2% | real +50% caught 12.0% | real x3 caught 48.0%
+saved results/aa_results.json

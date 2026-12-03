@@ -1,0 +1,6 @@
+#python: 778 posts, 3+ days old, bulk posters removed
+  got 1+ reaction: 10.4%    got 5+: 0.6%
+  2 min or less  n=146   1+: 8.9%
+  3 to 8 min     n=545   1+: 10.1%
+  9 min or more  n=87    1+: 14.9%
+Your post (6 min, 3 reactions): 1.0% of #python posts got 3 or more.

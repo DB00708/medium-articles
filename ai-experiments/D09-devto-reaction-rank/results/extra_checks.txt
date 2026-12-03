@@ -1,0 +1,3 @@
+unique posts in cache (all ages): 53766
+cross-check (list count, single-article count), 15 posts with 1+ reactions, 14+ days old: [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (2, 2), (2, 2), (5, 5), (1, 1), (1, 1), (1, 1), (1, 1)]
+same count in 15 of 15; list count lower than single in 0; higher in 0

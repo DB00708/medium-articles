@@ -1,0 +1,82 @@
+{
+ "pool_posts": 8507,
+ "pool_mean": 7.731397672504996,
+ "pool_median": 2,
+ "share_10_plus": 0.06947219936522864,
+ "pool_max": 1870,
+ "trials": 400,
+ "shuffles_per_trial": 300,
+ "eye_rule": 1.5,
+ "results": {
+  "8": {
+   "median": {
+    "eye": 0.55,
+    "false_alarm": 0.0175,
+    "caught_x1.5": 0.095,
+    "caught_x3": 0.4375
+   },
+   "mean": {
+    "eye": 0.68,
+    "false_alarm": 0.0225,
+    "caught_x1.5": 0.0975,
+    "caught_x3": 0.48
+   }
+  },
+  "16": {
+   "median": {
+    "eye": 0.435,
+    "false_alarm": 0.0125,
+    "caught_x1.5": 0.205,
+    "caught_x3": 0.805
+   },
+   "mean": {
+    "eye": 0.685,
+    "false_alarm": 0.0375,
+    "caught_x1.5": 0.1675,
+    "caught_x3": 0.5225
+   }
+  },
+  "32": {
+   "median": {
+    "eye": 0.265,
+    "false_alarm": 0.0175,
+    "caught_x1.5": 0.17,
+    "caught_x3": 0.9775
+   },
+   "mean": {
+    "eye": 0.6975,
+    "false_alarm": 0.0375,
+    "caught_x1.5": 0.1475,
+    "caught_x3": 0.3475
+   }
+  },
+  "64": {
+   "median": {
+    "eye": 0.1025,
+    "false_alarm": 0.0075,
+    "caught_x1.5": 0.135,
+    "caught_x3": 1.0
+   },
+   "mean": {
+    "eye": 0.62,
+    "false_alarm": 0.0525,
+    "caught_x1.5": 0.115,
+    "caught_x3": 0.4075
+   }
+  },
+  "128": {
+   "median": {
+    "eye": 0.0425,
+    "false_alarm": 0.0125,
+    "caught_x1.5": 0.2875,
+    "caught_x3": 1.0
+   },
+   "mean": {
+    "eye": 0.5325,
+    "false_alarm": 0.0425,
+    "caught_x1.5": 0.12,
+    "caught_x3": 0.48
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+page 1 - posts old enough so far: 0
+page 2 - posts old enough so far: 0
+page 3 - posts old enough so far: 0
+page 4 - posts old enough so far: 0
+page 5 - posts old enough so far: 557
+page 6 - posts old enough so far: 1445
+page 7 - posts old enough so far: 2346
+
+Checked 2346 posts tagged #python, at least 14 days old.
+Median 0 | p90 1 | p99 5 | max 30
+Zero reactions: 2042 of 2346 (87%)
+Posts with at least 5 reactions: 38 of 2346
+Your 5 reactions beat 2308 of them.
+Cannot know: your audience size, why a post did well, or other platforms.
+python3 -I rank.py python 5  0.28s user 0.18s system 2% cpu 20.287 total

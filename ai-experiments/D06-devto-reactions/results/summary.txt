@@ -1,0 +1,59 @@
+feed read at (newest post): 2026-12-03 13:43:22 | oldest post fetched: 2026-11-28 19:04:04 | posts fetched: 30963
+kept (age >= 72 h): n=9994, published 2026-11-28 19:04:04 to 2026-11-30 13:43:20
+ALL {'n': 9994, 'any': 1035, 'any_pct': 10.4, 'ci_lo': 9.8, 'ci_hi': 11.0, 'five_pct': 2.0, 'ten_pct': 0.8, 'median': 0.0, 'zero_pct': 89.6}
+author volume 1 post {'n': 3514, 'any': 448, 'any_pct': 12.7, 'ci_lo': 11.7, 'ci_hi': 13.9, 'five_pct': 3.3, 'ten_pct': 1.2, 'median': 0.0, 'zero_pct': 87.3}
+author volume 2-4 {'n': 2878, 'any': 336, 'any_pct': 11.7, 'ci_lo': 10.6, 'ci_hi': 12.9, 'five_pct': 2.2, 'ten_pct': 0.8, 'median': 0.0, 'zero_pct': 88.3}
+author volume 5-9 {'n': 1099, 'any': 126, 'any_pct': 11.5, 'ci_lo': 9.7, 'ci_hi': 13.5, 'five_pct': 1.7, 'ten_pct': 1.2, 'median': 0, 'zero_pct': 88.5}
+author volume 10-19 {'n': 975, 'any': 59, 'any_pct': 6.1, 'ci_lo': 4.7, 'ci_hi': 7.7, 'five_pct': 0.2, 'ten_pct': 0.0, 'median': 0, 'zero_pct': 93.9}
+author volume 20+ {'n': 1528, 'any': 66, 'any_pct': 4.3, 'ci_lo': 3.4, 'ci_hi': 5.5, 'five_pct': 0.0, 'ten_pct': 0.0, 'median': 0.0, 'zero_pct': 95.7}
+bulk posters (>=10 posts): authors=108 posts=2503 share_of_posts=25.0% {'n': 2503, 'any': 125, 'any_pct': 5.0, 'ci_lo': 4.2, 'ci_hi': 5.9, 'five_pct': 0.1, 'ten_pct': 0.0, 'median': 0, 'zero_pct': 95.0}
+authors in window: 4994 | zero-reaction posts from bulk posters: 26.5%
+non-bulk authors (1-9 posts) {'n': 7491, 'any': 910, 'any_pct': 12.1, 'ci_lo': 11.4, 'ci_hi': 12.9, 'five_pct': 2.7, 'ten_pct': 1.1, 'median': 0, 'zero_pct': 87.9}
+window hours: 42.7
+no tags {'n': 1542, 'any': 34, 'any_pct': 2.2, 'ci_lo': 1.6, 'ci_hi': 3.1, 'five_pct': 0.6, 'ten_pct': 0.0, 'median': 0.0, 'zero_pct': 97.8}
+no tags, bulk excluded {'n': 1028, 'any': 34, 'any_pct': 3.3, 'ci_lo': 2.4, 'ci_hi': 4.6, 'five_pct': 0.9, 'ten_pct': 0.0, 'median': 0.0, 'zero_pct': 96.7}
+CLEAN SET (not bulk, has a tag) {'n': 6463, 'any': 876, 'any_pct': 13.6, 'ci_lo': 12.7, 'ci_hi': 14.4, 'five_pct': 2.9, 'ten_pct': 1.2, 'median': 0, 'zero_pct': 86.4}
+reading time all 1 min or less {'n': 1507, 'any': 92, 'any_pct': 6.1, 'ci_lo': 5.0, 'ci_hi': 7.4, 'five_pct': 1.5, 'ten_pct': 0.7, 'median': 0, 'zero_pct': 93.9}
+reading time all 2 {'n': 1888, 'any': 132, 'any_pct': 7.0, 'ci_lo': 5.9, 'ci_hi': 8.2, 'five_pct': 1.3, 'ten_pct': 0.6, 'median': 0.0, 'zero_pct': 93.0}
+reading time all 3 {'n': 1688, 'any': 151, 'any_pct': 8.9, 'ci_lo': 7.7, 'ci_hi': 10.4, 'five_pct': 1.7, 'ten_pct': 0.8, 'median': 0.0, 'zero_pct': 91.1}
+reading time all 4-5 {'n': 2417, 'any': 260, 'any_pct': 10.8, 'ci_lo': 9.6, 'ci_hi': 12.1, 'five_pct': 1.9, 'ten_pct': 0.7, 'median': 0, 'zero_pct': 89.2}
+reading time all 6-8 {'n': 1534, 'any': 216, 'any_pct': 14.1, 'ci_lo': 12.4, 'ci_hi': 15.9, 'five_pct': 2.5, 'ten_pct': 0.8, 'median': 0.0, 'zero_pct': 85.9}
+reading time all 9-12 {'n': 600, 'any': 88, 'any_pct': 14.7, 'ci_lo': 12.1, 'ci_hi': 17.7, 'five_pct': 3.5, 'ten_pct': 1.2, 'median': 0.0, 'zero_pct': 85.3}
+reading time all 13+ {'n': 360, 'any': 96, 'any_pct': 26.7, 'ci_lo': 22.4, 'ci_hi': 31.5, 'five_pct': 5.3, 'ten_pct': 1.9, 'median': 0.0, 'zero_pct': 73.3}
+reading time clean 2 or less {'n': 1766, 'any': 176, 'any_pct': 10.0, 'ci_lo': 8.7, 'ci_hi': 11.5, 'five_pct': 2.3, 'ten_pct': 1.3, 'median': 0.0, 'zero_pct': 90.0}
+reading time clean 3 {'n': 1093, 'any': 145, 'any_pct': 13.3, 'ci_lo': 11.4, 'ci_hi': 15.4, 'five_pct': 2.6, 'ten_pct': 1.2, 'median': 0, 'zero_pct': 86.7}
+reading time clean 4-5 {'n': 1687, 'any': 236, 'any_pct': 14.0, 'ci_lo': 12.4, 'ci_hi': 15.7, 'five_pct': 2.7, 'ten_pct': 1.0, 'median': 0, 'zero_pct': 86.0}
+reading time clean 6-8 {'n': 1189, 'any': 185, 'any_pct': 15.6, 'ci_lo': 13.6, 'ci_hi': 17.7, 'five_pct': 3.1, 'ten_pct': 1.1, 'median': 0, 'zero_pct': 84.4}
+reading time clean 9-12 {'n': 469, 'any': 79, 'any_pct': 16.8, 'ci_lo': 13.7, 'ci_hi': 20.5, 'five_pct': 4.3, 'ten_pct': 1.5, 'median': 0, 'zero_pct': 83.2}
+reading time clean 13+ {'n': 259, 'any': 55, 'any_pct': 21.2, 'ci_lo': 16.7, 'ci_hi': 26.6, 'five_pct': 7.3, 'ten_pct': 2.7, 'median': 0, 'zero_pct': 78.8}
+tag ai {'n': 2168, 'any': 378, 'any_pct': 17.4, 'ci_lo': 15.9, 'ci_hi': 19.1, 'five_pct': 4.0, 'ten_pct': 1.7, 'median': 0.0, 'zero_pct': 82.6}
+tag webdev {'n': 1283, 'any': 160, 'any_pct': 12.5, 'ci_lo': 10.8, 'ci_hi': 14.4, 'five_pct': 2.3, 'ten_pct': 1.1, 'median': 0, 'zero_pct': 87.5}
+tag productivity {'n': 780, 'any': 91, 'any_pct': 11.7, 'ci_lo': 9.6, 'ci_hi': 14.1, 'five_pct': 4.1, 'ten_pct': 2.3, 'median': 0.0, 'zero_pct': 88.3}
+tag python {'n': 611, 'any': 81, 'any_pct': 13.3, 'ci_lo': 10.8, 'ci_hi': 16.2, 'five_pct': 2.0, 'ten_pct': 1.0, 'median': 0, 'zero_pct': 86.7}
+tag security {'n': 607, 'any': 103, 'any_pct': 17.0, 'ci_lo': 14.2, 'ci_hi': 20.2, 'five_pct': 3.5, 'ten_pct': 1.6, 'median': 0, 'zero_pct': 83.0}
+tag tutorial {'n': 542, 'any': 52, 'any_pct': 9.6, 'ci_lo': 7.4, 'ci_hi': 12.4, 'five_pct': 1.8, 'ten_pct': 0.7, 'median': 0.0, 'zero_pct': 90.4}
+tag opensource {'n': 495, 'any': 97, 'any_pct': 19.6, 'ci_lo': 16.3, 'ci_hi': 23.3, 'five_pct': 3.8, 'ten_pct': 1.0, 'median': 0, 'zero_pct': 80.4}
+tag javascript {'n': 490, 'any': 55, 'any_pct': 11.2, 'ci_lo': 8.7, 'ci_hi': 14.3, 'five_pct': 2.4, 'ten_pct': 1.2, 'median': 0.0, 'zero_pct': 88.8}
+tag devops {'n': 415, 'any': 69, 'any_pct': 16.6, 'ci_lo': 13.4, 'ci_hi': 20.5, 'five_pct': 2.2, 'ten_pct': 0.5, 'median': 0, 'zero_pct': 83.4}
+tag programming {'n': 377, 'any': 67, 'any_pct': 17.8, 'ci_lo': 14.2, 'ci_hi': 22.0, 'five_pct': 5.8, 'ten_pct': 2.7, 'median': 0, 'zero_pct': 82.2}
+tag llm {'n': 354, 'any': 80, 'any_pct': 22.6, 'ci_lo': 18.5, 'ci_hi': 27.2, 'five_pct': 4.5, 'ten_pct': 1.7, 'median': 0.0, 'zero_pct': 77.4}
+tag beginners {'n': 340, 'any': 39, 'any_pct': 11.5, 'ci_lo': 8.5, 'ci_hi': 15.3, 'five_pct': 3.2, 'ten_pct': 1.5, 'median': 0.0, 'zero_pct': 88.5}
+tag agents {'n': 315, 'any': 75, 'any_pct': 23.8, 'ci_lo': 19.4, 'ci_hi': 28.8, 'five_pct': 5.4, 'ten_pct': 2.2, 'median': 0, 'zero_pct': 76.2}
+tag api {'n': 312, 'any': 41, 'any_pct': 13.1, 'ci_lo': 9.8, 'ci_hi': 17.3, 'five_pct': 2.9, 'ten_pct': 1.6, 'median': 0.0, 'zero_pct': 86.9}
+tag showdev {'n': 295, 'any': 41, 'any_pct': 13.9, 'ci_lo': 10.4, 'ci_hi': 18.3, 'five_pct': 3.7, 'ten_pct': 2.4, 'median': 0, 'zero_pct': 86.1}
+tag architecture {'n': 294, 'any': 42, 'any_pct': 14.3, 'ci_lo': 10.7, 'ci_hi': 18.7, 'five_pct': 2.7, 'ten_pct': 0.3, 'median': 0.0, 'zero_pct': 85.7}
+tag automation {'n': 243, 'any': 21, 'any_pct': 8.6, 'ci_lo': 5.7, 'ci_hi': 12.8, 'five_pct': 0.8, 'ten_pct': 0.0, 'median': 0, 'zero_pct': 91.4}
+tag machinelearning {'n': 222, 'any': 38, 'any_pct': 17.1, 'ci_lo': 12.7, 'ci_hi': 22.6, 'five_pct': 2.7, 'ten_pct': 0.5, 'median': 0.0, 'zero_pct': 82.9}
+tag seo {'n': 217, 'any': 14, 'any_pct': 6.5, 'ci_lo': 3.9, 'ci_hi': 10.5, 'five_pct': 1.4, 'ten_pct': 0.5, 'median': 0, 'zero_pct': 93.5}
+tag career {'n': 178, 'any': 23, 'any_pct': 12.9, 'ci_lo': 8.8, 'ci_hi': 18.6, 'five_pct': 5.6, 'ten_pct': 3.9, 'median': 0.0, 'zero_pct': 87.1}
+tag testing {'n': 176, 'any': 34, 'any_pct': 19.3, 'ci_lo': 14.2, 'ci_hi': 25.8, 'five_pct': 4.0, 'ten_pct': 1.1, 'median': 0.0, 'zero_pct': 80.7}
+tag mcp {'n': 162, 'any': 32, 'any_pct': 19.8, 'ci_lo': 14.4, 'ci_hi': 26.6, 'five_pct': 4.9, 'ten_pct': 1.9, 'median': 0.0, 'zero_pct': 80.2}
+tag startup {'n': 159, 'any': 22, 'any_pct': 13.8, 'ci_lo': 9.3, 'ci_hi': 20.1, 'five_pct': 0.6, 'ten_pct': 0.0, 'median': 0, 'zero_pct': 86.2}
+joint AI-cluster tag 2 or less {'n': 578, 'any': 83, 'any_pct': 14.4, 'ci_lo': 11.7, 'ci_hi': 17.5, 'five_pct': 2.4, 'ten_pct': 0.9, 'median': 0.0, 'zero_pct': 85.6}
+joint AI-cluster tag 3-8 {'n': 1445, 'any': 258, 'any_pct': 17.9, 'ci_lo': 16.0, 'ci_hi': 19.9, 'five_pct': 3.8, 'ten_pct': 1.6, 'median': 0, 'zero_pct': 82.1}
+joint AI-cluster tag 9+ {'n': 283, 'any': 68, 'any_pct': 24.0, 'ci_lo': 19.4, 'ci_hi': 29.3, 'five_pct': 9.2, 'ten_pct': 3.9, 'median': 0, 'zero_pct': 76.0}
+joint other tags 2 or less {'n': 1188, 'any': 93, 'any_pct': 7.8, 'ci_lo': 6.4, 'ci_hi': 9.5, 'five_pct': 2.3, 'ten_pct': 1.5, 'median': 0.0, 'zero_pct': 92.2}
+joint other tags 3-8 {'n': 2524, 'any': 308, 'any_pct': 12.2, 'ci_lo': 11.0, 'ci_hi': 13.5, 'five_pct': 2.2, 'ten_pct': 0.8, 'median': 0.0, 'zero_pct': 87.8}
+joint other tags 9+ {'n': 445, 'any': 66, 'any_pct': 14.8, 'ci_lo': 11.8, 'ci_hi': 18.4, 'five_pct': 2.9, 'ten_pct': 0.7, 'median': 0, 'zero_pct': 85.2}
+share of clean set posts in an AI-cluster tag: 35.7%
+languages (kept set): en 90.6%

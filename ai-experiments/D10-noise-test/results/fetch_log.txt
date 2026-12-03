@@ -1,0 +1,13 @@
+$ python3 -I fetch_public.py points.json   (run 3 Dec 2026; raw file kept local, not published)
+slice 19 Sep HTTP 200 rows 755
+slice 25 Sep HTTP 200 rows 759
+slice 01 Oct HTTP 200 rows 822
+slice 07 Oct HTTP 200 rows 769
+slice 13 Oct HTTP 200 rows 804
+slice 19 Oct HTTP 200 rows 838
+slice 25 Oct HTTP 200 rows 909
+slice 31 Oct HTTP 200 rows 895
+slice 06 Nov HTTP 200 rows 870
+slice 12 Nov HTTP 200 rows 894
+slice 18 Nov HTTP 200 rows 192
+saved 8507 posts to points.json

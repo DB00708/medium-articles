@@ -1,0 +1,2 @@
+# fetch.py and analyze.py: Python 3.9+ standard library only, plus curl on the PATH.
+# make_charts.py and make_thumb.py (images only): pillow

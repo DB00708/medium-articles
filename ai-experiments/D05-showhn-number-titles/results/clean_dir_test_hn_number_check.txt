@@ -1,0 +1,3 @@
+with a number  n= 183  hit 10+ points: 10.9%
+no number      n= 817  hit 10+ points:  6.6%
+Thu Dec  3 19:35 IST 2026 (re-run from a clean temp folder with python3 -I, 2.5 s)

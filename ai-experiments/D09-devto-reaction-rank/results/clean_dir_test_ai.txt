@@ -1,0 +1,28 @@
+page 1 - posts old enough so far: 0
+page 2 - posts old enough so far: 0
+page 3 - posts old enough so far: 0
+page 4 - posts old enough so far: 0
+page 5 - posts old enough so far: 0
+page 6 - posts old enough so far: 0
+page 7 - posts old enough so far: 0
+page 8 - posts old enough so far: 0
+page 9 - posts old enough so far: 0
+page 10 - posts old enough so far: 0
+page 11 - posts old enough so far: 0
+page 12 - posts old enough so far: 0
+page 13 - posts old enough so far: 0
+page 14 - posts old enough so far: 0
+page 15 - posts old enough so far: 0
+page 16 - posts old enough so far: 0
+page 17 - posts old enough so far: 130
+page 18 - posts old enough so far: 743
+page 19 - posts old enough so far: 1549
+page 20 - posts old enough so far: 2397
+
+Checked 2397 posts tagged #ai, at least 14 days old.
+Median 0 | p90 1 | p99 5 | max 256
+Zero reactions: 2080 of 2397 (87%)
+Posts with at least 5 reactions: 25 of 2397
+Your 5 reactions beat 2372 of them.
+Cannot know: your audience size, why a post did well, or other platforms.
+python3 -I rank.py ai 5  0.71s user 0.41s system 1% cpu 1:14.29 total

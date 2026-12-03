@@ -1,0 +1,119 @@
+  #python page 1: 1000 rows, 0 old enough
+  #python page 2: 1000 rows, 0 old enough
+  #python page 3: 1000 rows, 0 old enough
+  #python page 4: 1000 rows, 0 old enough
+  #python page 5: 1000 rows, 396 old enough
+  #python page 6: 1000 rows, 1271 old enough
+  #python page 7: 1000 rows, 2170 old enough
+  #javascript page 1: 1000 rows, 0 old enough
+  #javascript page 2: 1000 rows, 0 old enough
+  #javascript page 3: 1000 rows, 0 old enough
+  #javascript page 4: 1000 rows, 37 old enough
+  #javascript page 5: 1000 rows, 876 old enough
+  #javascript page 6: 1000 rows, 1773 old enough
+  #javascript page 7: 1000 rows, 2691 old enough
+  #webdev page 1: 1000 rows, 0 old enough
+  #webdev page 2: 1000 rows, 0 old enough
+  #webdev page 3: 1000 rows, 0 old enough
+  #webdev page 4: 1000 rows, 0 old enough
+  #webdev page 5: 1000 rows, 0 old enough
+  #webdev page 6: 1000 rows, 0 old enough
+  #webdev page 7: 1000 rows, 0 old enough
+  #webdev page 8: 1000 rows, 0 old enough
+  #webdev page 9: 1000 rows, 0 old enough
+  #webdev page 10: 1000 rows, 0 old enough
+  #webdev page 11: 1000 rows, 0 old enough
+  #webdev page 12: 1000 rows, 65 old enough
+  #webdev page 13: 1000 rows, 713 old enough
+  #webdev page 14: 1000 rows, 1488 old enough
+  #webdev page 15: 1000 rows, 2286 old enough
+  #ai page 1: 1000 rows, 0 old enough
+  #ai page 2: 1000 rows, 0 old enough
+  #ai page 3: 1000 rows, 0 old enough
+  #ai page 4: 1000 rows, 0 old enough
+  #ai page 5: 1000 rows, 0 old enough
+  #ai page 6: 1000 rows, 0 old enough
+  #ai page 7: 1000 rows, 0 old enough
+  #ai page 8: 1000 rows, 0 old enough
+  #ai page 9: 1000 rows, 0 old enough
+  #ai page 10: 1000 rows, 0 old enough
+  #ai page 11: 1000 rows, 0 old enough
+  #ai page 12: 1000 rows, 0 old enough
+  #ai page 13: 1000 rows, 0 old enough
+  #ai page 14: 1000 rows, 0 old enough
+  #ai page 15: 1000 rows, 0 old enough
+  #ai page 16: 1000 rows, 0 old enough
+  #ai page 17: 1000 rows, 0 old enough
+  #ai page 18: 1000 rows, 238 old enough
+  #ai page 19: 1000 rows, 975 old enough
+  #ai page 20: 1000 rows, 1817 old enough
+  #ai page 21: 1000 rows, 2618 old enough
+  #beginners page 1: 1000 rows, 0 old enough
+  #beginners page 2: 1000 rows, 0 old enough
+  #beginners page 3: 1000 rows, 1 old enough
+  #beginners page 4: 1000 rows, 716 old enough
+  #beginners page 5: 1000 rows, 1610 old enough
+  #beginners page 6: 1000 rows, 2535 old enough
+  #rust page 1: 1000 rows, 428 old enough
+  #rust page 2: 1000 rows, 1388 old enough
+  #rust page 3: 1000 rows, 2388 old enough
+  #career page 1: 1000 rows, 0 old enough
+  #career page 2: 1000 rows, 467 old enough
+  #career page 3: 1000 rows, 1341 old enough
+  #career page 4: 1000 rows, 2255 old enough
+  #opensource page 1: 1000 rows, 0 old enough
+  #opensource page 2: 1000 rows, 0 old enough
+  #opensource page 3: 1000 rows, 0 old enough
+  #opensource page 4: 1000 rows, 101 old enough
+  #opensource page 5: 1000 rows, 915 old enough
+  #opensource page 6: 1000 rows, 1803 old enough
+  #opensource page 7: 1000 rows, 2700 old enough
+
+Checked 2170 posts tagged #python, published 2026-11-09 to 2026-11-18, at least 14 days old.
+  Median 0 | p75 0 | p90 1 | p99 5 | max 30
+  1887 posts got zero reactions (87%).
+  Your 20 reactions: more than 99.9% of all of them.
+  Only counting the 283 posts with at least 1 reaction: more than 99.6%.
+  Posts with at least 20 reactions: 1 of 2170.
+Checked 2691 posts tagged #javascript, published 2026-11-05 to 2026-11-18, at least 14 days old.
+  Median 0 | p75 0 | p90 1 | p99 4 | max 13
+  2307 posts got zero reactions (86%).
+  Your 20 reactions: more than every one of them.
+  Posts with at least 20 reactions: 0 of 2691.
+Checked 2286 posts tagged #webdev, published 2026-11-14 to 2026-11-18, at least 14 days old.
+  Median 0 | p75 0 | p90 1 | p99 4 | max 15
+  1973 posts got zero reactions (86%).
+  Your 20 reactions: more than every one of them.
+  Posts with at least 20 reactions: 0 of 2286.
+Checked 2618 posts tagged #ai, published 2026-11-15 to 2026-11-18, at least 14 days old.
+  Median 0 | p75 0 | p90 1 | p99 4 | max 256
+  2275 posts got zero reactions (87%).
+  Your 20 reactions: more than 99.9% of all of them.
+  Only counting the 343 posts with at least 1 reaction: more than 99.7%.
+  Posts with at least 20 reactions: 1 of 2618.
+Checked 2535 posts tagged #beginners, published 2026-11-02 to 2026-11-18, at least 14 days old.
+  Median 0 | p75 0 | p90 1 | p99 5 | max 167
+  2271 posts got zero reactions (90%).
+  Your 20 reactions: more than 99.9% of all of them.
+  Only counting the 264 posts with at least 1 reaction: more than 99.6%.
+  Posts with at least 20 reactions: 1 of 2535.
+Checked 2388 posts tagged #rust, published 2026-07-06 to 2026-11-18, at least 14 days old.
+  Median 0 | p75 1 | p90 3 | p99 16 | max 144
+  1632 posts got zero reactions (68%).
+  Your 20 reactions: more than 99.1% of all of them.
+  Only counting the 756 posts with at least 1 reaction: more than 97.3%.
+  Posts with at least 20 reactions: 20 of 2388.
+Checked 2255 posts tagged #career, published 2026-10-24 to 2026-11-18, at least 14 days old.
+  Median 0 | p75 0 | p90 0 | p99 5 | max 221
+  2055 posts got zero reactions (91%).
+  Your 20 reactions: more than 99.6% of all of them.
+  Only counting the 200 posts with at least 1 reaction: more than 96.5%.
+  Posts with at least 20 reactions: 7 of 2255.
+Checked 2700 posts tagged #opensource, published 2026-11-05 to 2026-11-18, at least 14 days old.
+  Median 0 | p75 0 | p90 1 | p99 6 | max 144
+  2228 posts got zero reactions (83%).
+  Your 20 reactions: more than 99.8% of all of them.
+  Only counting the 472 posts with at least 1 reaction: more than 99.1%.
+  Posts with at least 20 reactions: 4 of 2700.
+
+Cannot know: your audience size, why a post did well, other platforms, or posts deleted before today.

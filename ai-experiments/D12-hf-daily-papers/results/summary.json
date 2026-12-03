@@ -1,0 +1,368 @@
+{
+ "fetched": "2026-12-03 (papers listed 2026-09-01 to 2026-11-19, so every paper is at least 14 days old)",
+ "n_papers": 2743,
+ "n_days": 58,
+ "n_zero_upvotes": 5,
+ "overall": {
+  "median": 10,
+  "mean": 19.2,
+  "p25": 5,
+  "p75": 24,
+  "p90": 45,
+  "max": 244,
+  "share_of_all_upvotes_top10pct": 39.9,
+  "n_top10pct": 274,
+  "share_of_all_upvotes_top1pct": 8.3,
+  "n_top1pct": 27,
+  "pct_below_mean": 69.2
+ },
+ "by_month": {
+  "2026-09": {
+   "n": 785,
+   "median": 11
+  },
+  "2026-10": {
+   "n": 1412,
+   "median": 11.0
+  },
+  "2026-11": {
+   "n": 546,
+   "median": 10.0
+  }
+ },
+ "authors": {
+  "1-3": {
+   "n": 537,
+   "median": 5,
+   "p25": 3,
+   "p75": 9,
+   "mean": 9.9,
+   "share_50_plus": 3.2,
+   "median_day_rank": 28.9
+  },
+  "4-6": {
+   "n": 807,
+   "median": 9,
+   "p25": 5,
+   "p75": 17,
+   "mean": 14.2,
+   "share_50_plus": 3.3,
+   "median_day_rank": 43.5
+  },
+  "7-9": {
+   "n": 680,
+   "median": 12.0,
+   "p25": 6,
+   "p75": 24,
+   "mean": 19.0,
+   "share_50_plus": 8.5,
+   "median_day_rank": 53.3
+  },
+  "10-14": {
+   "n": 454,
+   "median": 19.0,
+   "p25": 8,
+   "p75": 32,
+   "mean": 24.7,
+   "share_50_plus": 10.4,
+   "median_day_rank": 66.0
+  },
+  "15+": {
+   "n": 265,
+   "median": 31,
+   "p25": 15,
+   "p75": 59,
+   "mean": 44.9,
+   "share_50_plus": 30.9,
+   "median_day_rank": 79.7
+  }
+ },
+ "authors_10plus": {
+  "n": 719,
+  "median": 22,
+  "p25": 10,
+  "p75": 40,
+  "mean": 32.2,
+  "share_50_plus": 17.9,
+  "median_day_rank": 71.6
+ },
+ "authors_under10": {
+  "n": 2024,
+  "median": 8.0,
+  "p25": 4,
+  "p75": 18,
+  "mean": 14.6,
+  "share_50_plus": 5.0,
+  "median_day_rank": 42.4
+ },
+ "code_link": {
+  "n": 1789,
+  "median": 11,
+  "p25": 5,
+  "p75": 25,
+  "mean": 20.4,
+  "share_50_plus": 9.6,
+  "median_day_rank": 52.4
+ },
+ "no_code_link": {
+  "n": 954,
+  "median": 10.0,
+  "p25": 5,
+  "p75": 21,
+  "mean": 17.1,
+  "share_50_plus": 6.3,
+  "median_day_rank": 46.7
+ },
+ "project_page": {
+  "n": 1576,
+  "median": 13.0,
+  "p25": 6,
+  "p75": 29,
+  "mean": 22.7,
+  "share_50_plus": 11.5,
+  "median_day_rank": 56.8
+ },
+ "no_project_page": {
+  "n": 1167,
+  "median": 9,
+  "p25": 4,
+  "p75": 17,
+  "mean": 14.6,
+  "share_50_plus": 4.2,
+  "median_day_rank": 42.9
+ },
+ "org_page": {
+  "n": 1968,
+  "median": 12.0,
+  "p25": 6,
+  "p75": 27,
+  "mean": 21.7,
+  "share_50_plus": 10.4,
+  "median_day_rank": 54.5
+ },
+ "no_org_page": {
+  "n": 775,
+  "median": 7,
+  "p25": 4,
+  "p75": 16,
+  "mean": 13.0,
+  "share_50_plus": 3.4,
+  "median_day_rank": 37.3
+ },
+ "title_colon": {
+  "n": 2088,
+  "median": 11.0,
+  "p25": 5,
+  "p75": 25,
+  "mean": 20.1,
+  "share_50_plus": 8.9,
+  "median_day_rank": 52.6
+ },
+ "title_no_colon": {
+  "n": 655,
+  "median": 9,
+  "p25": 5,
+  "p75": 19,
+  "mean": 16.4,
+  "share_50_plus": 7.0,
+  "median_day_rank": 44.9
+ },
+ "by_weekday": {
+  "Mon": {
+   "n": 466,
+   "median": 10.0,
+   "p25": 5,
+   "p75": 23,
+   "mean": 18.4,
+   "share_50_plus": 7.9,
+   "median_day_rank": 50.0
+  },
+  "Tue": {
+   "n": 597,
+   "median": 10,
+   "p25": 5,
+   "p75": 24,
+   "mean": 19.6,
+   "share_50_plus": 8.4,
+   "median_day_rank": 50.0
+  },
+  "Wed": {
+   "n": 632,
+   "median": 11.0,
+   "p25": 5,
+   "p75": 24,
+   "mean": 19.4,
+   "share_50_plus": 9.5,
+   "median_day_rank": 50.4
+  },
+  "Thu": {
+   "n": 552,
+   "median": 10.0,
+   "p25": 5,
+   "p75": 22,
+   "mean": 18.1,
+   "share_50_plus": 7.4,
+   "median_day_rank": 50.0
+  },
+  "Fri": {
+   "n": 496,
+   "median": 13.0,
+   "p25": 6,
+   "p75": 26,
+   "mean": 20.6,
+   "share_50_plus": 8.7,
+   "median_day_rank": 50.3
+  }
+ },
+ "title_long": {
+  "n": 1371,
+  "median": 9,
+  "p25": 5,
+  "p75": 21,
+  "mean": 17.2,
+  "share_50_plus": 6.5,
+  "median_day_rank": 45.6
+ },
+ "title_short": {
+  "n": 1372,
+  "median": 12.0,
+  "p25": 5,
+  "p75": 26,
+  "mean": 21.3,
+  "share_50_plus": 10.3,
+  "median_day_rank": 53.8
+ },
+ "title_median_chars": 75,
+ "ci95_median_diff": {
+  "authors_10plus_minus_under10": [
+   12.0,
+   15.0
+  ],
+  "authors_10plus_minus_1to3": [
+   15,
+   19
+  ],
+  "code_minus_no_code": [
+   0.0,
+   3.0
+  ],
+  "org_minus_no_org": [
+   4.0,
+   6.0
+  ]
+ },
+ "code_within_team_size": {
+  "1-3": {
+   "code": {
+    "n": 355,
+    "median": 5,
+    "p25": 3,
+    "p75": 9,
+    "mean": 10.4,
+    "share_50_plus": 3.9,
+    "median_day_rank": 29.4
+   },
+   "no_code": {
+    "n": 182,
+    "median": 5.0,
+    "p25": 3,
+    "p75": 10,
+    "mean": 8.8,
+    "share_50_plus": 1.6,
+    "median_day_rank": 28.7
+   }
+  },
+  "4-9": {
+   "code": {
+    "n": 957,
+    "median": 11,
+    "p25": 5,
+    "p75": 22,
+    "mean": 17.7,
+    "share_50_plus": 6.9,
+    "median_day_rank": 51.7
+   },
+   "no_code": {
+    "n": 530,
+    "median": 9.0,
+    "p25": 5,
+    "p75": 17,
+    "mean": 14.0,
+    "share_50_plus": 3.6,
+    "median_day_rank": 45.2
+   }
+  },
+  "10+": {
+   "code": {
+    "n": 477,
+    "median": 23,
+    "p25": 11,
+    "p75": 43,
+    "mean": 33.2,
+    "share_50_plus": 19.1,
+    "median_day_rank": 73.7
+   },
+   "no_code": {
+    "n": 242,
+    "median": 19.5,
+    "p25": 9,
+    "p75": 37,
+    "mean": 30.2,
+    "share_50_plus": 15.7,
+    "median_day_rank": 67.7
+   }
+  }
+ },
+ "team_within_org": {
+  "org_page": {
+   "authors_10plus": {
+    "n": 556,
+    "median": 25.0,
+    "p25": 12,
+    "p75": 44,
+    "mean": 35.5,
+    "share_50_plus": 21.2,
+    "median_day_rank": 75.0
+   },
+   "authors_under10": {
+    "n": 1412,
+    "median": 9.0,
+    "p25": 5,
+    "p75": 20,
+    "mean": 16.3,
+    "share_50_plus": 6.2,
+    "median_day_rank": 46.3
+   }
+  },
+  "no_org_page": {
+   "authors_10plus": {
+    "n": 163,
+    "median": 13,
+    "p25": 7,
+    "p75": 25,
+    "mean": 21.0,
+    "share_50_plus": 6.7,
+    "median_day_rank": 54.2
+   },
+   "authors_under10": {
+    "n": 612,
+    "median": 6.0,
+    "p25": 4,
+    "p75": 13,
+    "mean": 10.9,
+    "share_50_plus": 2.5,
+    "median_day_rank": 31.8
+   }
+  }
+ },
+ "share_of_papers": {
+  "code_link": 65.2,
+  "org_page": 71.7,
+  "authors_10plus": 26.2,
+  "authors_1to3": 19.6
+ },
+ "corr_org_and_10plus_authors": {
+  "org_page_share_among_10plus": 77.3,
+  "org_page_share_among_1to3": 62.4
+ }
+}

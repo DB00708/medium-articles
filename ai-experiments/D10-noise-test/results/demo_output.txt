@@ -1,0 +1,7 @@
+(demo: made-up numbers)
+Checked: 8 vs 8 posts, 20,000 shuffles
+Median A 28.5 | Median B 38.5 | gap +10.0
+Shuffled labels alone gave a gap this big in 45% of runs
+95% range for the gap: -15.0 to 45.5
+VERDICT: WITHIN NOISE. Do not change your habit because of this gap yet.
+Cannot know: why the gap exists, or whether your next post will repeat it.
