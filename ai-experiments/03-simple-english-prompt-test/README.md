@@ -3,7 +3,7 @@
 Run date: 2026-12-03. Everything below is MEASURED from `results/rows.jsonl` (one row per API call, raw text included) unless marked otherwise.
 
 ## What this is (and is not)
-- Variant C is **my paraphrase of the idea** behind ASD-STE100 (short sentences, active voice, simple words, one idea per sentence, no filler). It is **NOT the official ASD-STE100 specification** (the real spec has about 65 rules and a controlled dictionary). The exact text is `STE_RULES` in `prompts.py`:
+- Variant C is **my paraphrase of the idea** behind ASD-STE100 (short sentences, active voice, simple words, one idea per sentence, no filler). It is **NOT the official ASD-STE100 specification** (the real spec, Issue 9 per Wikipedia, has 53 writing rules and a dictionary of about 900 words: https://en.wikipedia.org/wiki/Simplified_Technical_English ; I did not read the spec itself). The exact text is `STE_RULES` in `prompts.py`:
   > Answer using these writing rules. Use no more than 20 words in each sentence. Use the active voice. Use simple, common words. Use one word for one meaning. Put one idea in each sentence. Do not use filler words or polite openings. Give the answer first.
 - The popular Medium claim ("Karpathy suggested it") is not tested here. This only tests whether this prompt style changes the answers.
 
