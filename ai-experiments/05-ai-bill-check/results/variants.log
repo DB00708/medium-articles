@@ -1,6 +1,0 @@
-$ python3 ai_bill_check.py variants --question "Explain to a beginner what DNS is." --yes
-This makes exactly 3 Gemini generate calls to gemini-2.5-flash-lite (thinking budget 0, temperature 0).
-variant    out_tokens  words  seconds  flesch
-plain             702    458     3.42    61.0
-brief              84     56     2.09    61.0
-STE-style          36     28     0.65    72.8

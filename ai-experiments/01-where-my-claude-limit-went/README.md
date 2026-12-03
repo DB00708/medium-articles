@@ -56,17 +56,3 @@ This applies list prices to logged tokens. It is NOT your subscription bill and 
 ## Privacy
 
 Runs offline, makes no network call. It reads only numbers, timestamps, model ids and message ids; it never reads or stores text, tool data, paths, project names or session ids. Outputs contain aggregates and model names only; sessions are numbered by start order. Check before sharing: `grep -E '/Users|[0-9a-f]{8}-[0-9a-f]{4}-' out.json`.
-
-## `paste_version.py` (27 lines, the version from the Medium post)
-
-`paste_version.py` imports only `glob`, `json` and `os`, makes no network call and writes no file. It reads the "assistant" marker, the message id, the model name and four token numbers from your Claude Code logs, counts each message once, and prints five lines of token totals and percentages.
-
-```bash
-python3 paste_version.py
-```
-
-Tested on macOS only. Other operating systems, other config folders and log retention were not tested.
-
-## Paste-and-run version
-
-`paste_version.py` is the short script from the post "Paste this to see where your Claude Code limit goes (offline)". Run it with `python3 -I paste_version.py`. It prints totals only.

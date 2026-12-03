@@ -1,5 +1,0 @@
-$ python3 ai_bill_check.py compare --file demo/F01_en.txt --file demo/F01_hi.txt --gemini
-tokenizer: gemini-2.5-flash-lite
-demo/F01_en.txt: 30 tokens, 136 chars, ratio vs first 1.00x
-demo/F01_hi.txt: 37 tokens, 126 chars, ratio vs first 1.23x
-
