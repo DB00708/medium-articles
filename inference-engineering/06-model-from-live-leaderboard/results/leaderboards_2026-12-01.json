@@ -1,0 +1,42 @@
+{
+ "note": "Copied by hand from the public pages on 2026-12-01. These pages change; this is what they showed that day.",
+ "artificial_analysis": {
+  "source": ["https://artificialanalysis.ai/leaderboards/models", "https://artificialanalysis.ai/models/gemini-3-5-flash-lite", "https://artificialanalysis.ai/models/gemini-3-8-flash", "https://artificialanalysis.ai/models/gemini-4-hydrogen", "https://artificialanalysis.ai/methodology"],
+  "intelligence_index_version": "v5.0.2 (9 evals: AA-Briefcase v1.1, AutomationBench-AA, Terminal-Bench 4.1, FrontierCode-AA 2.0, AA-Omniscience v1.1, GDP.pdf, HLE-Diamond, CritPt v2 Hard, Terminal-Bench-Science 0.1)",
+  "blended_price_ratio_cachehit_input_output": "7:2:1",
+  "models": {
+   "gemini-3.5-flash-lite": {"variant_tested": "default (effort: minimal)", "intelligence_index": 12, "ttfat_s": 4.08, "output_tok_s": 317, "price_in_out_per_m": [0.30, 2.50], "cost_per_task_usd": 0.69, "time_per_task_min": 1.6},
+   "gemini-3.8-flash": {"variant_tested": "High (default effort: medium)", "intelligence_index": 31, "ttfat_s": 27.07, "output_tok_s": 101, "price_in_out_per_m": [0.75, 3.75], "cost_per_task_usd": 3.02, "time_per_task_min": 16.3, "status": "deprecated; AA suggests Gemini 4 Hydrogen instead"},
+   "gemini-4-hydrogen": {"variant_tested": "Xhigh (default effort: high)", "intelligence_index": 54, "ttfat_s": 46.08, "output_tok_s": 169, "price_in_out_per_m": [1.50, 7.50], "cost_per_task_usd": 3.16, "time_per_task_min": 15.2}
+  },
+  "top_model": {"name": "Claude Fable 5.2 Max", "intelligence_index": 65, "ttfat_s": 217.67}
+ },
+ "lmarena_text": {
+  "source": "https://lmarena.ai/leaderboard/text (redirects to https://arena.ai/leaderboard/chat/text)",
+  "updated": "2026-11-22", "votes": 9241799, "models": 428,
+  "rank_1": {"name": "Gemini 4 Carbon (High)", "score": 1527},
+  "ranks_4_to_10_score_range": [1501, 1512],
+  "rank_7": {"name": "Claude Opus 4.6 (High)", "score": 1503},
+  "rank_8": {"name": "Claude Fable 5.2 (Max)", "score": 1502},
+  "daily_driver_pick": {"name": "MiMo-V2.6-Pro", "score": 1481, "usd_per_task": 0.01},
+  "gemini-3.8-flash": {"variant": "High", "rank": 11, "score": 1498, "cost_per_task_p50_usd": 0.01},
+  "gemini-4-hydrogen": {"rank": "not in the top 15 shown; 17th in the win-rate chart's model order", "score": "not visible"},
+  "gemini-3.5-flash-lite": {"rank": "not visible; the full table was behind a bot check"}
+ },
+ "openrouter_rankings": {
+  "source": "https://openrouter.ai/rankings",
+  "data_through": "2026-11-30",
+  "weekly_top_1": {"name": "DeepSeek V4.1 Flash 1017", "tokens": "107T", "change": "+61%"},
+  "kimi_k3_1_pro_30d_change": "+653%",
+  "implementation_share_of_spend": "16.2%", "claude_opus_5_5_share_of_implementation": "19.8%",
+  "free_model_in_weekly_top_10": "Nemotron 3 Ultra (free), #10",
+  "fastest_gpt_oss_120b": "768 tok/s on Cerebras"
+ },
+ "google_pricing_page": {
+  "source": "https://ai.google.dev/gemini-api/docs/pricing",
+  "gemini-3.5-flash-lite": [0.30, 2.50],
+  "gemini-3.8-flash": {"until_2026-12-31": [0.75, 3.75], "from_2027-01-01": [1.50, 7.50]},
+  "gemini-4-hydrogen": [1.50, 7.50],
+  "note": "output price includes thinking tokens"
+ }
+}

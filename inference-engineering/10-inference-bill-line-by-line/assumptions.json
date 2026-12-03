@@ -1,0 +1,11 @@
+{
+  "_note": "Hypothetical app. Every value here is an assumption, not a measurement. Change them and rerun bill_model.py.",
+  "daily_active_users": 10000,
+  "conversations_per_user_per_day": 1.5,
+  "days_per_month": 30,
+  "regenerate_rate_per_chat_turn": 0.03,
+  "eval_releases_per_month": 4,
+  "eval_conversations_per_release": 2000,
+  "moderation_cost_usd": 0.0,
+  "_moderation_note": "Not modeled. Gemini has no separate moderation price line; OpenAI lists omni-moderation-latest as free."
+}

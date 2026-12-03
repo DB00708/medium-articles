@@ -1,0 +1,153 @@
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5560, "hit_rate": 0.0, "conversation": "stable-152426", "turn": 2}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5557, "hit_rate": 0.0, "conversation": "stable-152426", "turn": 3}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5556, "hit_rate": 0.0, "conversation": "stable-152426", "turn": 5}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5557, "hit_rate": 0.0, "conversation": "stable-152426", "turn": 7}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5554, "hit_rate": 0.0, "conversation": "stable-152426", "turn": 10}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5590, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 2}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 3}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5586, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 4}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5586, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 5}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 6}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 7}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5585, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 8}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 9}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5584, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 10}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5585, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 11}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5590, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 12}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 13}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5586, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 14}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5586, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 15}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 16}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 17}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5585, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 18}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 19}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5584, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 20}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5585, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 21}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5590, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 22}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 23}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5586, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 24}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5586, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 25}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 26}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 27}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5585, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 28}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5587, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 29}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5584, "hit_rate": 0.0, "conversation": "timestamp-152426", "turn": 30}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5561, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 2}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 3}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5557, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 4}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5557, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 5}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 6}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 7}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5556, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 8}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 9}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5555, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 10}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5556, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 11}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5561, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 12}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 13}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5557, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 14}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5557, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 15}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 16}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 17}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5556, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 18}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 19}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5555, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 20}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5556, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 21}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5561, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 22}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 23}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5557, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 24}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5557, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 25}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 26}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 27}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5556, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 28}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5558, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 29}
+cache_miss_mid_conversation {"read": 0, "write": 0, "total": 5555, "hit_rate": 0.0, "conversation": "reordered-152426", "turn": 30}
+stable 1 5555 0 0.0
+stable 2 5560 0 0.0
+stable 3 5557 0 0.0
+stable 4 5556 5108 0.919
+stable 5 5556 0 0.0
+stable 6 5557 5108 0.919
+stable 7 5557 0 0.0
+stable 8 5555 5108 0.92
+stable 9 5557 5108 0.919
+stable 10 5554 0 0.0
+stable 11 5555 5108 0.92
+stable 12 5560 5108 0.919
+stable 13 5557 5108 0.919
+stable 14 5556 5108 0.919
+stable 15 5556 5108 0.919
+stable 16 5557 5108 0.919
+stable 17 5557 5108 0.919
+stable 18 5555 5108 0.92
+stable 19 5557 5108 0.919
+stable 20 5554 5108 0.92
+stable 21 5555 5108 0.92
+stable 22 5560 5108 0.919
+stable 23 5557 5108 0.919
+stable 24 5556 5108 0.919
+stable 25 5556 5108 0.919
+stable 26 5557 5108 0.919
+stable 27 5557 5108 0.919
+stable 28 5555 5108 0.92
+stable 29 5557 5108 0.919
+stable 30 5554 5108 0.92
+timestamp 1 5585 0 0.0
+timestamp 2 5590 0 0.0
+timestamp 3 5587 0 0.0
+timestamp 4 5586 0 0.0
+timestamp 5 5586 0 0.0
+timestamp 6 5587 0 0.0
+timestamp 7 5587 0 0.0
+timestamp 8 5585 0 0.0
+timestamp 9 5587 0 0.0
+timestamp 10 5584 0 0.0
+timestamp 11 5585 0 0.0
+timestamp 12 5590 0 0.0
+timestamp 13 5587 0 0.0
+timestamp 14 5586 0 0.0
+timestamp 15 5586 0 0.0
+timestamp 16 5587 0 0.0
+timestamp 17 5587 0 0.0
+timestamp 18 5585 0 0.0
+timestamp 19 5587 0 0.0
+timestamp 20 5584 0 0.0
+timestamp 21 5585 0 0.0
+timestamp 22 5590 0 0.0
+timestamp 23 5587 0 0.0
+timestamp 24 5586 0 0.0
+timestamp 25 5586 0 0.0
+timestamp 26 5587 0 0.0
+timestamp 27 5587 0 0.0
+timestamp 28 5585 0 0.0
+timestamp 29 5587 0 0.0
+timestamp 30 5584 0 0.0
+reordered 1 5556 0 0.0
+reordered 2 5561 0 0.0
+reordered 3 5558 0 0.0
+reordered 4 5557 0 0.0
+reordered 5 5557 0 0.0
+reordered 6 5558 0 0.0
+reordered 7 5558 0 0.0
+reordered 8 5556 0 0.0
+reordered 9 5558 0 0.0
+reordered 10 5555 0 0.0
+reordered 11 5556 0 0.0
+reordered 12 5561 0 0.0
+reordered 13 5558 0 0.0
+reordered 14 5557 0 0.0
+reordered 15 5557 0 0.0
+reordered 16 5558 0 0.0
+reordered 17 5558 0 0.0
+reordered 18 5556 0 0.0
+reordered 19 5558 0 0.0
+reordered 20 5555 0 0.0
+reordered 21 5556 0 0.0
+reordered 22 5561 0 0.0
+reordered 23 5558 0 0.0
+reordered 24 5557 0 0.0
+reordered 25 5557 0 0.0
+reordered 26 5558 0 0.0
+reordered 27 5558 0 0.0
+reordered 28 5556 0 0.0
+reordered 29 5558 0 0.0
+reordered 30 5555 0 0.0

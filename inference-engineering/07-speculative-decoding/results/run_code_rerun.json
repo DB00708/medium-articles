@@ -1,0 +1,445 @@
+{
+  "meta": {
+    "date_utc": "2026-12-01T18:34:23+00:00",
+    "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.44.0",
+    "target": "Qwen/Qwen2.5-1.5B-Instruct",
+    "draft": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dtype": "float16",
+    "max_new_tokens": 200,
+    "runs_per_cell": 5,
+    "prompt_lookup_num_tokens": 10,
+    "batch_size": 1
+  },
+  "prompts": {
+    "code": "Write a Python function is_palindrome(s) that ignores case and punctuation. Include a docstring and three assert-based tests. Output only the code.",
+    "creative": "Write a short, strange story about a lighthouse keeper who collects lost sounds.",
+    "summarise": "Summarise the following news article in 4 bullet points, reusing its wording where you can.\n\nThe city council met on Tuesday to vote on the new bike lane plan for Harbor Street. The plan adds a protected two-way bike lane on the north side of the street, removes 40 parking spaces, and lowers the speed limit from 30 to 25 miles per hour. Supporters said the street had 14 crashes involving cyclists last year and that the lane would make the route to the train station safer. Shop owners on Harbor Street said losing 40 parking spaces would hurt their business, and asked the council to delay the vote until a parking study is done. The council voted 5 to 2 to approve the plan, with an amendment that adds 20 short-term loading spaces on side streets. Construction is set to start in March and take about four months. The city will publish crash numbers for the street every six months after the lane opens."
+  },
+  "cells": [
+    {
+      "prompt": "code",
+      "temperature": 0.0,
+      "mode": "baseline",
+      "n": 5,
+      "median_tok_per_s": 23.76069146039513,
+      "p90_tok_per_s": 24.615160591845694,
+      "median_tokens_per_target_pass": 1.0,
+      "runs": [
+        {
+          "new_tokens": 185,
+          "seconds": 7.845541299961042,
+          "tok_per_s": 23.58027227527547,
+          "target_passes": 185,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 7.785968699958175,
+          "tok_per_s": 23.76069146039513,
+          "target_passes": 185,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 8.022496099991258,
+          "tok_per_s": 23.060154557158537,
+          "target_passes": 185,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 7.7833111000363715,
+          "tok_per_s": 23.768804512919377,
+          "target_passes": 185,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 7.515693399996962,
+          "tok_per_s": 24.615160591845694,
+          "target_passes": 185,
+          "tokens_per_target_pass": 1.0
+        }
+      ],
+      "speedup_vs_baseline": 1.0
+    },
+    {
+      "prompt": "code",
+      "temperature": 0.0,
+      "mode": "draft",
+      "n": 5,
+      "median_tok_per_s": 16.394956305247995,
+      "p90_tok_per_s": 16.731329789477353,
+      "median_tokens_per_target_pass": 11.5625,
+      "runs": [
+        {
+          "new_tokens": 185,
+          "seconds": 11.283958100015298,
+          "tok_per_s": 16.394956305247995,
+          "target_passes": 16,
+          "tokens_per_target_pass": 11.5625
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 11.057100799982436,
+          "tok_per_s": 16.731329789477353,
+          "target_passes": 16,
+          "tokens_per_target_pass": 11.5625
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 11.922846500005107,
+          "tok_per_s": 15.516428899753155,
+          "target_passes": 16,
+          "tokens_per_target_pass": 11.5625
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 11.457502599980216,
+          "tok_per_s": 16.146625181679596,
+          "target_passes": 16,
+          "tokens_per_target_pass": 11.5625
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 11.143963899987284,
+          "tok_per_s": 16.600915227319707,
+          "target_passes": 16,
+          "tokens_per_target_pass": 11.5625
+        }
+      ],
+      "speedup_vs_baseline": 0.6900033331342855
+    },
+    {
+      "prompt": "code",
+      "temperature": 0.0,
+      "mode": "lookup",
+      "n": 5,
+      "median_tok_per_s": 27.8607253484853,
+      "p90_tok_per_s": 28.729527047750064,
+      "median_tokens_per_target_pass": 1.2585034013605443,
+      "runs": [
+        {
+          "new_tokens": 185,
+          "seconds": 6.686890199955087,
+          "tok_per_s": 27.666074134317707,
+          "target_passes": 147,
+          "tokens_per_target_pass": 1.2585034013605443
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 6.844189999974333,
+          "tok_per_s": 27.030225636736237,
+          "target_passes": 147,
+          "tokens_per_target_pass": 1.2585034013605443
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 6.640171699982602,
+          "tok_per_s": 27.8607253484853,
+          "target_passes": 147,
+          "tokens_per_target_pass": 1.2585034013605443
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 6.561554300016724,
+          "tok_per_s": 28.194539211468307,
+          "target_passes": 147,
+          "tokens_per_target_pass": 1.2585034013605443
+        },
+        {
+          "new_tokens": 185,
+          "seconds": 6.439368100021966,
+          "tok_per_s": 28.729527047750064,
+          "target_passes": 147,
+          "tokens_per_target_pass": 1.2585034013605443
+        }
+      ],
+      "speedup_vs_baseline": 1.1725553271429074
+    },
+    {
+      "prompt": "code",
+      "temperature": 0.7,
+      "mode": "baseline",
+      "n": 5,
+      "median_tok_per_s": 23.687401998619656,
+      "p90_tok_per_s": 24.009231185605888,
+      "median_tokens_per_target_pass": 1.0,
+      "runs": [
+        {
+          "new_tokens": 198,
+          "seconds": 8.246828000003006,
+          "tok_per_s": 24.009231185605888,
+          "target_passes": 198,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 184,
+          "seconds": 7.883055100042839,
+          "tok_per_s": 23.341204350962876,
+          "target_passes": 184,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 8.345520699978806,
+          "tok_per_s": 23.964951641724156,
+          "target_passes": 200,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 8.443306699977256,
+          "tok_per_s": 23.687401998619656,
+          "target_passes": 200,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 170,
+          "seconds": 7.183014900016133,
+          "tok_per_s": 23.666942414336102,
+          "target_passes": 170,
+          "tokens_per_target_pass": 1.0
+        }
+      ],
+      "speedup_vs_baseline": 1.0
+    },
+    {
+      "prompt": "code",
+      "temperature": 0.7,
+      "mode": "draft",
+      "n": 5,
+      "median_tok_per_s": 14.815627808666797,
+      "p90_tok_per_s": 18.38493747811361,
+      "median_tokens_per_target_pass": 16.666666666666668,
+      "runs": [
+        {
+          "new_tokens": 200,
+          "seconds": 11.430009400006384,
+          "tok_per_s": 17.497798383253148,
+          "target_passes": 12,
+          "tokens_per_target_pass": 16.666666666666668
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 14.917619000014383,
+          "tok_per_s": 13.40696528043833,
+          "target_passes": 17,
+          "tokens_per_target_pass": 11.764705882352942
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 13.499259200005326,
+          "tok_per_s": 14.815627808666797,
+          "target_passes": 16,
+          "tokens_per_target_pass": 12.5
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 17.727325000043493,
+          "tok_per_s": 11.282018014534586,
+          "target_passes": 12,
+          "tokens_per_target_pass": 16.666666666666668
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 10.878470499999821,
+          "tok_per_s": 18.38493747811361,
+          "target_passes": 12,
+          "tokens_per_target_pass": 16.666666666666668
+        }
+      ],
+      "speedup_vs_baseline": 0.6254644477064286
+    },
+    {
+      "prompt": "code",
+      "temperature": 0.7,
+      "mode": "lookup",
+      "n": 5,
+      "median_tok_per_s": 24.18284371751286,
+      "p90_tok_per_s": 26.363342005076696,
+      "median_tokens_per_target_pass": 1.2173913043478262,
+      "runs": [
+        {
+          "new_tokens": 200,
+          "seconds": 7.586291599960532,
+          "tok_per_s": 26.363342005076696,
+          "target_passes": 148,
+          "tokens_per_target_pass": 1.3513513513513513
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 8.8405849999981,
+          "tok_per_s": 22.622937283001406,
+          "target_passes": 165,
+          "tokens_per_target_pass": 1.2121212121212122
+        },
+        {
+          "new_tokens": 158,
+          "seconds": 6.762399899947923,
+          "tok_per_s": 23.36448632699417,
+          "target_passes": 130,
+          "tokens_per_target_pass": 1.2153846153846153
+        },
+        {
+          "new_tokens": 168,
+          "seconds": 6.947073800023645,
+          "tok_per_s": 24.18284371751286,
+          "target_passes": 138,
+          "tokens_per_target_pass": 1.2173913043478262
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 8.00595500000054,
+          "tok_per_s": 24.981404467048154,
+          "target_passes": 162,
+          "tokens_per_target_pass": 1.2345679012345678
+        }
+      ],
+      "speedup_vs_baseline": 1.0209158319228961
+    },
+    {
+      "prompt": "code",
+      "temperature": 1.0,
+      "mode": "baseline",
+      "n": 5,
+      "median_tok_per_s": 13.650278792622297,
+      "p90_tok_per_s": 22.374317863031195,
+      "median_tokens_per_target_pass": 1.0,
+      "runs": [
+        {
+          "new_tokens": 200,
+          "seconds": 8.938819999981206,
+          "tok_per_s": 22.374317863031195,
+          "target_passes": 200,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 11.505800499988254,
+          "tok_per_s": 17.382536747460914,
+          "target_passes": 200,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 14.651715399988461,
+          "tok_per_s": 13.650278792622297,
+          "target_passes": 200,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 21.779840799979866,
+          "tok_per_s": 9.18280357679129,
+          "target_passes": 200,
+          "tokens_per_target_pass": 1.0
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 16.838089199969545,
+          "tok_per_s": 11.877832313678546,
+          "target_passes": 200,
+          "tokens_per_target_pass": 1.0
+        }
+      ],
+      "speedup_vs_baseline": 1.0
+    },
+    {
+      "prompt": "code",
+      "temperature": 1.0,
+      "mode": "draft",
+      "n": 5,
+      "median_tok_per_s": 7.607656797703547,
+      "p90_tok_per_s": 8.93990307499735,
+      "median_tokens_per_target_pass": 14.285714285714286,
+      "runs": [
+        {
+          "new_tokens": 200,
+          "seconds": 22.37160720000975,
+          "tok_per_s": 8.93990307499735,
+          "target_passes": 12,
+          "tokens_per_target_pass": 16.666666666666668
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 26.28930369997397,
+          "tok_per_s": 7.607656797703547,
+          "target_passes": 15,
+          "tokens_per_target_pass": 13.333333333333334
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 22.868743400031235,
+          "tok_per_s": 8.745561419860387,
+          "target_passes": 14,
+          "tokens_per_target_pass": 14.285714285714286
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 27.721401899994817,
+          "tok_per_s": 7.2146423446224555,
+          "target_passes": 14,
+          "tokens_per_target_pass": 14.285714285714286
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 27.436914999969304,
+          "tok_per_s": 7.28944926935932,
+          "target_passes": 20,
+          "tokens_per_target_pass": 10.0
+        }
+      ],
+      "speedup_vs_baseline": 0.5573261113036998
+    },
+    {
+      "prompt": "code",
+      "temperature": 1.0,
+      "mode": "lookup",
+      "n": 5,
+      "median_tok_per_s": 12.664879956053387,
+      "p90_tok_per_s": 16.208542201080327,
+      "median_tokens_per_target_pass": 1.1804511278195489,
+      "runs": [
+        {
+          "new_tokens": 157,
+          "seconds": 9.686250500031747,
+          "tok_per_s": 16.208542201080327,
+          "target_passes": 133,
+          "tokens_per_target_pass": 1.1804511278195489
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 13.928227099997457,
+          "tok_per_s": 14.359329336325692,
+          "target_passes": 175,
+          "tokens_per_target_pass": 1.1428571428571428
+        },
+        {
+          "new_tokens": 180,
+          "seconds": 14.243720900034532,
+          "tok_per_s": 12.637147362215137,
+          "target_passes": 150,
+          "tokens_per_target_pass": 1.2
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 15.79170120001072,
+          "tok_per_s": 12.664879956053387,
+          "target_passes": 159,
+          "tokens_per_target_pass": 1.2578616352201257
+        },
+        {
+          "new_tokens": 200,
+          "seconds": 17.230390099983197,
+          "tok_per_s": 11.607398256188933,
+          "target_passes": 177,
+          "tokens_per_target_pass": 1.1299435028248588
+        }
+      ],
+      "speedup_vs_baseline": 0.927811083455563
+    }
+  ]
+}

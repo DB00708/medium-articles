@@ -1,0 +1,178 @@
+{
+  "model": "gemini-2.5-flash",
+  "run_utc": "2026-12-01T15:25:26+00:00",
+  "min_size": [
+    {
+      "tokens": 519,
+      "created": false,
+      "error": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Cached content is too small. total_token_count=519, min_total_token_count=1024', 'status': 'INVALID_ARGUMENT'}}"
+    },
+    {
+      "tokens": 970,
+      "created": false,
+      "error": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Cached content is too small. total_token_count=970, min_total_token_count=1024', 'status': 'INVALID_ARGUMENT'}}"
+    },
+    {
+      "tokens": 1422,
+      "created": true,
+      "cache_token_count": 1422
+    },
+    {
+      "tokens": 1877,
+      "created": true,
+      "cache_token_count": 1877
+    },
+    {
+      "tokens": 2335,
+      "created": true,
+      "cache_token_count": 2335
+    },
+    {
+      "tokens": 2797,
+      "created": true,
+      "cache_token_count": 2797
+    },
+    {
+      "tokens": 4614,
+      "created": true,
+      "cache_token_count": 4614
+    }
+  ],
+  "default_ttl_s": 3597.967514,
+  "cache_tokens": 5541,
+  "requests": [
+    {
+      "i": 1,
+      "prompt_tokens": 5547,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 2,
+      "prompt_tokens": 5552,
+      "cached_tokens": 5541,
+      "cached_share": 0.998
+    },
+    {
+      "i": 3,
+      "prompt_tokens": 5549,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 4,
+      "prompt_tokens": 5548,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 5,
+      "prompt_tokens": 5548,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 6,
+      "prompt_tokens": 5549,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 7,
+      "prompt_tokens": 5549,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 8,
+      "prompt_tokens": 5547,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 9,
+      "prompt_tokens": 5549,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 10,
+      "prompt_tokens": 5546,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 11,
+      "prompt_tokens": 5547,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 12,
+      "prompt_tokens": 5552,
+      "cached_tokens": 5541,
+      "cached_share": 0.998
+    },
+    {
+      "i": 13,
+      "prompt_tokens": 5549,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 14,
+      "prompt_tokens": 5548,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 15,
+      "prompt_tokens": 5548,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 16,
+      "prompt_tokens": 5549,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 17,
+      "prompt_tokens": 5549,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 18,
+      "prompt_tokens": 5547,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 19,
+      "prompt_tokens": 5549,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    },
+    {
+      "i": 20,
+      "prompt_tokens": 5546,
+      "cached_tokens": 5541,
+      "cached_share": 0.999
+    }
+  ],
+  "expiry": {
+    "ttl_set": "60s",
+    "reported_ttl_s": 58.216395,
+    "at_10s": {
+      "ok": true,
+      "cached_tokens": 5541,
+      "prompt_tokens": 5547
+    },
+    "at_90s": {
+      "ok": false,
+      "error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'CachedContent not found (or permission denied)', 'status': 'PERMISSION_DENIED'}}"
+    }
+  }
+}

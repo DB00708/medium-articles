@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-01 20:54",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "dtype": "float16",
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "gpu_total_bytes": 8589410304,
+  "torch": "2.5.1+cu121",
+  "transformers": "4.44.0",
+  "config": {
+    "layers": 28,
+    "q_heads": 12,
+    "kv_heads": 2,
+    "head_dim": 128,
+    "bytes_per_value": 2,
+    "bytes_per_token": 28672,
+    "bytes_per_token_if_full_mha": 172032
+  },
+  "weights_allocated_bytes": 3558122496,
+  "chat": [
+    {
+      "turn": 1,
+      "user": "I have eggs, half an onion, leftover rice and one sad lime. Dinner in 20 minutes?",
+      "reply": "Yes, you can make a simple and delicious dinner with those ingredients! Here's a quick recipe for a tasty egg and vegetable stir-fry:\n\nIngredients:\n- 4 large eggs (or as many as you like)\n- Half an onion, finely chopped\n- Leftover rice, cooked and cooled\n- One sad lime, cut into wedges\n\nInstructions:\n\n1. Heat some oil or butter in a wok or large skillet over medium-high heat.\n\n2. Add the chopped onion to the pan and saut\u00e9 until it becomes translucent and soft, about 3-5 minutes.\n\n3. Pour in the eggs and cook them quickly, stirring constantly, until they start to set but still look slightly runny. This should take about 2-3 minutes.\n\n4. Once the eggs are mostly cooked through, add the cooked rice to the pan and mix well with the eggs and onions.\n\n5. Cook for another minute or two, allowing the rice to absorb any excess liquid from the eggs.\n\n6. Remove the pan from the heat and let it cool slightly before serving.\n\n7. Garnish with the cut-up limes if desired.\n\nThis dish is not only quick to prepare but also packed with nutrients thanks to the variety of vegetables and protein sources. Enjoy your meal!",
+      "prefill_tokens": 51,
+      "generated_tokens": 259,
+      "tokens_in_cache": 309,
+      "formula_bytes": 8859648,
+      "kv_tensor_bytes": 8859648,
+      "allocated_delta_bytes_when_cache_freed": 8859648,
+      "peak_allocated_above_weights_bytes": 57098752,
+      "reserved_bytes_with_cache": 3948937216,
+      "history_prefix_token_identical": null
+    },
+    {
+      "turn": 2,
+      "user": "No soy sauce. Does that kill it?",
+      "reply": "Absolutely not! The absence of soy sauce doesn't necessarily mean this dish won't be flavorful. You can achieve a similar taste profile using other seasonings and aromatics. Here\u2019s how you could modify the recipe without soy sauce:\n\n### Ingredients:\n- 4 large eggs (or as many as you like)\n- Half an onion, finely chopped\n- Leftover rice, cooked and cooled\n- One sad lime, cut into wedges\n- Garlic cloves, minced\n- Ginger, grated\n- Salt and pepper, to taste\n- Sesame seeds, optional\n\n### Instructions:\n\n1. **Heat Oil**: In a wok or large skillet, heat some oil or butter over medium-high heat.\n\n2. **Saut\u00e9 Onions**: Add the finely chopped onion to the pan and saut\u00e9 until it becomes translucent and soft, about 3-5 minutes.\n\n3. **Add Eggs**: Pour in the eggs and cook them quickly, stirring constantly, until they start to set but still look slightly runny. This should take about 2-3 minutes.\n\n4. **Mix Rice and Eggs**: Once the eggs are mostly cooked through, add the cooked rice to the pan and mix well with the eggs and onions.\n\n5. **Season**: Stir in minced garlic and grated ginger. Season with salt and pepper to taste. If you want a bit more flavor, you could add a small amount of fish sauce or oyster sauce.\n\n6. **Cook for a Minute**: Let",
+      "prefill_tokens": 328,
+      "generated_tokens": 300,
+      "tokens_in_cache": 627,
+      "formula_bytes": 17977344,
+      "kv_tensor_bytes": 17977344,
+      "allocated_delta_bytes_when_cache_freed": 17977344,
+      "peak_allocated_above_weights_bytes": 318958080,
+      "reserved_bytes_with_cache": 4234149888,
+      "history_prefix_token_identical": true
+    },
+    {
+      "turn": 3,
+      "user": "Make it for two people.",
+      "reply": "Sure, here's a modified version of the recipe that serves two people:\n\n### Ingredients:\n- 8 large eggs (or as many as needed for two servings)\n- Half an onion, finely chopped\n- Leftover rice, cooked and cooled\n- One sad lime, cut into wedges\n- Garlic cloves, minced\n- Ginger, grated\n- Salt and pepper, to taste\n- Sesame seeds, optional\n\n### Instructions:\n\n1. **Heat Oil**: In a wok or large skillet, heat some oil or butter over medium-high heat.\n\n2. **Saut\u00e9 Onions**: Add the finely chopped onion to the pan and saut\u00e9 until it becomes translucent and soft, about 3-5 minutes.\n\n3. **Add Eggs**: Pour in the eggs and cook them quickly, stirring constantly, until they start to set but still look slightly runny. This should take about 2-3 minutes per batch of eggs.\n\n4. **Mix Rice and Eggs**: Once the first batch of eggs is done, remove them from the pan and place them on a plate. Repeat this process for the second batch of eggs.\n\n5. **Combine Everything**: Return the second batch of eggs back to the pan along with the cooked rice. Mix well with the eggs and onions.\n\n6. **Season**: Stir in minced garlic and grated ginger. Season with salt and pepper to taste. If you want a bit more flavor, you could add a small amount of fish sauce or o",
+      "prefill_tokens": 644,
+      "generated_tokens": 300,
+      "tokens_in_cache": 943,
+      "formula_bytes": 27037696,
+      "kv_tensor_bytes": 27037696,
+      "allocated_delta_bytes_when_cache_freed": 27037696,
+      "peak_allocated_above_weights_bytes": 616864768,
+      "reserved_bytes_with_cache": 4534042624,
+      "history_prefix_token_identical": true
+    },
+    {
+      "turn": 4,
+      "user": "What wine goes with this? Be honest if the answer is beer.",
+      "reply": "For a light and refreshing side dish like this egg and rice stir-fry, a crisp white wine would pair wonderfully. A Pinot Grigio or a Sauvignon Blanc would complement the flavors nicely. Both wines offer citrus notes and acidity that will enhance the freshness of the dish.\n\nIf you prefer something a little richer, a Riesling or a Gew\u00fcrztraminer might work well too, though they tend to be sweeter than the whites mentioned above. These wines provide a touch of sweetness that can balance out the savory elements of the dish.\n\nRemember, the key is to choose a wine that complements rather than overwhelms the flavors of the food. Enjoy your meal!",
+      "prefill_tokens": 968,
+      "generated_tokens": 140,
+      "tokens_in_cache": 1107,
+      "formula_bytes": 31739904,
+      "kv_tensor_bytes": 31739904,
+      "allocated_delta_bytes_when_cache_freed": 31739904,
+      "peak_allocated_above_weights_bytes": 922926592,
+      "reserved_bytes_with_cache": 4882169856,
+      "history_prefix_token_identical": true
+    }
+  ],
+  "prefill_timing": [
+    {
+      "turn": 1,
+      "prompt_tokens": 51,
+      "full_prefill_ms_median": 66.72855000942945,
+      "full_prefill_ms_p90": 80.71319997543469,
+      "n": 10
+    },
+    {
+      "turn": 2,
+      "prompt_tokens": 328,
+      "full_prefill_ms_median": 62.75285000447184,
+      "full_prefill_ms_p90": 66.81019999086857,
+      "n": 10,
+      "reused_prefix_tokens": 311,
+      "new_tokens": 17,
+      "new_only_prefill_ms_median": 66.54470000648871,
+      "new_only_prefill_ms_p90": 76.95979997515678
+    },
+    {
+      "turn": 3,
+      "prompt_tokens": 644,
+      "full_prefill_ms_median": 101.29454999696463,
+      "full_prefill_ms_p90": 102.05489996587858,
+      "n": 10,
+      "reused_prefix_tokens": 630,
+      "new_tokens": 14,
+      "new_only_prefill_ms_median": 62.031849985942245,
+      "new_only_prefill_ms_p90": 70.3561999835074
+    },
+    {
+      "turn": 4,
+      "prompt_tokens": 968,
+      "full_prefill_ms_median": 142.96629998716526,
+      "full_prefill_ms_p90": 151.08939999481663,
+      "n": 10,
+      "reused_prefix_tokens": 946,
+      "new_tokens": 22,
+      "new_only_prefill_ms_median": 63.078499952098355,
+      "new_only_prefill_ms_p90": 78.82260001497343
+    }
+  ],
+  "length_sweep": [
+    {
+      "tokens": 512,
+      "formula_bytes": 14680064,
+      "kv_tensor_bytes": 14680064,
+      "allocated_delta_bytes": 14680064,
+      "peak_above_before_bytes": 49549312
+    },
+    {
+      "tokens": 1024,
+      "formula_bytes": 29360128,
+      "kv_tensor_bytes": 29360128,
+      "allocated_delta_bytes": 29360128,
+      "peak_above_before_bytes": 98050048
+    },
+    {
+      "tokens": 2048,
+      "formula_bytes": 58720256,
+      "kv_tensor_bytes": 58720256,
+      "allocated_delta_bytes": 58720256,
+      "peak_above_before_bytes": 197148672
+    },
+    {
+      "tokens": 4096,
+      "formula_bytes": 117440512,
+      "kv_tensor_bytes": 117440512,
+      "allocated_delta_bytes": 146800640,
+      "peak_above_before_bytes": 417366016
+    },
+    {
+      "tokens": 8192,
+      "formula_bytes": 234881024,
+      "kv_tensor_bytes": 234881024,
+      "allocated_delta_bytes": 234881024,
+      "peak_above_before_bytes": 776011776
+    },
+    {
+      "tokens": 16384,
+      "formula_bytes": 469762048,
+      "kv_tensor_bytes": 469762048,
+      "allocated_delta_bytes": 469762048,
+      "peak_above_before_bytes": 1552023552
+    }
+  ]
+}

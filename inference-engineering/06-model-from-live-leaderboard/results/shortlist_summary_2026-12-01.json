@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-01",
+ "models_in_api": 469,
+ "chat_candidates": 293,
+ "under_ceiling": 203,
+ "assumed_turn": {
+  "input_tokens": 2000,
+  "output_tokens": 300
+ },
+ "ceiling_usd_per_1k_turns": 5.0,
+ "watched": [
+  {
+   "id": "google/gemini-3.5-flash-lite",
+   "context": 1048576,
+   "usd_per_m_in": 0.3,
+   "usd_per_m_out": 2.5,
+   "usd_per_1k_turns": 1.35,
+   "price_rank": 138
+  },
+  {
+   "id": "google/gemini-3.8-flash",
+   "context": 1048576,
+   "usd_per_m_in": 0.825,
+   "usd_per_m_out": 4.125,
+   "usd_per_1k_turns": 2.8875,
+   "price_rank": 179
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "context": 1048576,
+   "usd_per_m_in": 1.5,
+   "usd_per_m_out": 7.5,
+   "usd_per_1k_turns": 5.25,
+   "price_rank": 205
+  }
+ ],
+ "cheapest_10": [
+  {
+   "id": "upstage/solar-mini-4-5",
+   "context": 524288,
+   "usd_per_m_in": 0.01,
+   "usd_per_m_out": 0.04,
+   "usd_per_1k_turns": 0.032,
+   "price_rank": 1
+  },
+  {
+   "id": "inclusionai/ling-3.0-flash",
+   "context": 262144,
+   "usd_per_m_in": 0.021,
+   "usd_per_m_out": 0.063,
+   "usd_per_1k_turns": 0.0609,
+   "price_rank": 2
+  },
+  {
+   "id": "mistralai/mistral-nemo",
+   "context": 131072,
+   "usd_per_m_in": 0.029,
+   "usd_per_m_out": 0.03,
+   "usd_per_1k_turns": 0.067,
+   "price_rank": 3
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "context": 1048576,
+   "usd_per_m_in": 0.0356,
+   "usd_per_m_out": 0.0815,
+   "usd_per_1k_turns": 0.0956,
+   "price_rank": 4
+  },
+  {
+   "id": "qwen/qwen3.7-flash",
+   "context": 1000000,
+   "usd_per_m_in": 0.03,
+   "usd_per_m_out": 0.13,
+   "usd_per_1k_turns": 0.099,
+   "price_rank": 5
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "context": 1048576,
+   "usd_per_m_in": 0.02,
+   "usd_per_m_out": 0.2,
+   "usd_per_1k_turns": 0.1,
+   "price_rank": 6
+  },
+  {
+   "id": "inference-net/schematron-v2-turbo",
+   "context": 128000,
+   "usd_per_m_in": 0.03,
+   "usd_per_m_out": 0.15,
+   "usd_per_1k_turns": 0.105,
+   "price_rank": 7
+  },
+  {
+   "id": "amazon/nova-micro-v1",
+   "context": 128000,
+   "usd_per_m_in": 0.035,
+   "usd_per_m_out": 0.14,
+   "usd_per_1k_turns": 0.112,
+   "price_rank": 8
+  },
+  {
+   "id": "cohere/command-r7b-12-2024",
+   "context": 128000,
+   "usd_per_m_in": 0.0375,
+   "usd_per_m_out": 0.15,
+   "usd_per_1k_turns": 0.12,
+   "price_rank": 9
+  },
+  {
+   "id": "meta-llama/llama-3.1-8b-instruct",
+   "context": 131072,
+   "usd_per_m_in": 0.05,
+   "usd_per_m_out": 0.08,
+   "usd_per_1k_turns": 0.124,
+   "price_rank": 10
+  }
+ ]
+}

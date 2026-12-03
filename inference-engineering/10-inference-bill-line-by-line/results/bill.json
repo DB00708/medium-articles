@@ -1,0 +1,283 @@
+{
+  "stats": {
+    "baseline": {
+      "chat_calls": 112,
+      "cache_hit_share_of_prompt_tokens": 0.483284953850407,
+      "calls_with_any_cache_hit": 0.6964285714285714,
+      "output_tokens_median": 147.5,
+      "output_tokens_p90": 256,
+      "thinking_tokens_median": 0.0,
+      "thinking_tokens_p90": 226,
+      "thinking_share_of_output": 0.37298408535072486,
+      "prompt_tokens_median": 6840.5,
+      "latency_s_median": 6.0995,
+      "latency_s_p90": 11.31,
+      "judge_score_mean": 4.875,
+      "judge_score_n": 40,
+      "calls_needing_retry": 0,
+      "failed_calls": 0,
+      "total_api_calls": 320,
+      "cached_share_when_hit_median": 0.6853517385457663,
+      "chat_calls_with_thinking": 42,
+      "turn1_cache_hit_rate": 0.15,
+      "uncached_input_tokens_turn1": 237636,
+      "uncached_input_tokens_later_turns": 158609,
+      "later_turn_cached_tokens_min_max": [
+        4574,
+        5181
+      ],
+      "later_turn_cache_hit_rate": 1.0,
+      "summary_gemini-3.8-flash": {
+        "n": 28,
+        "output_tokens_median": 30.5,
+        "thinking_tokens_median": 530.0,
+        "usd_per_summary_mean": 0.0025806964285714287
+      },
+      "summary_gemini-3.5-flash-lite": {
+        "n": 28,
+        "output_tokens_median": 55.5,
+        "thinking_tokens_median": 0.0,
+        "usd_per_summary_mean": 0.00032008214285714285
+      },
+      "chat_usd_per_conversation": {
+        "n": 40,
+        "median": 0.009983549999999999,
+        "p90": 0.017348699999999998,
+        "mean": 0.010769454375
+      }
+    },
+    "lean": {
+      "chat_calls": 112,
+      "cache_hit_share_of_prompt_tokens": 0.4673156833107749,
+      "calls_with_any_cache_hit": 0.6785714285714286,
+      "output_tokens_median": 84.5,
+      "output_tokens_p90": 109,
+      "thinking_tokens_median": 0.0,
+      "thinking_tokens_p90": 0,
+      "thinking_share_of_output": 0.07603400515808578,
+      "prompt_tokens_median": 6754.0,
+      "latency_s_median": 3.9245,
+      "latency_s_p90": 6.073,
+      "judge_score_mean": 5,
+      "judge_score_n": 40,
+      "calls_needing_retry": 0,
+      "failed_calls": 0,
+      "total_api_calls": 320,
+      "cached_share_when_hit_median": 0.6882765688152432,
+      "chat_calls_with_thinking": 9,
+      "turn1_cache_hit_rate": 0.1,
+      "uncached_input_tokens_turn1": 248015,
+      "uncached_input_tokens_later_turns": 156563,
+      "later_turn_cached_tokens_min_max": [
+        2282,
+        5025
+      ],
+      "later_turn_cache_hit_rate": 1.0,
+      "summary_gemini-3.8-flash": {
+        "n": 28,
+        "output_tokens_median": 28.0,
+        "thinking_tokens_median": 544.5,
+        "usd_per_summary_mean": 0.00238575
+      },
+      "summary_gemini-3.5-flash-lite": {
+        "n": 28,
+        "output_tokens_median": 52.0,
+        "thinking_tokens_median": 0.0,
+        "usd_per_summary_mean": 0.00024547857142857144
+      },
+      "chat_usd_per_conversation": {
+        "n": 40,
+        "median": 0.0083752125,
+        "p90": 0.016385399999999998,
+        "mean": 0.0092328
+      }
+    }
+  },
+  "experiment_spend_usd": 0.960118975000001,
+  "scenarios": {
+    "dec2026": {
+      "No caching (counterfactual)": {
+        "conversations": 450000.0,
+        "turns_per_conv": 2.8,
+        "lines": {
+          "Chat input, uncached": 6470.330625,
+          "Chat input, cache reads": 0.0,
+          "Chat output, visible answer": 746.296875,
+          "Chat output, thinking tokens": 443.9390625,
+          "Regenerations (user hits retry)": 229.81699687499997,
+          "Cache writes / storage": 0.0,
+          "Background summaries": 812.919375,
+          "Evals (LLM-as-judge)": 0.57956,
+          "Embeddings": 2.095875,
+          "Moderation": 0.0
+        },
+        "total": 8705.978369375,
+        "per_conversation": 0.01934661859861111
+      },
+      "Baseline (implicit caching on)": {
+        "conversations": 450000.0,
+        "turns_per_conv": 2.8,
+        "lines": {
+          "Chat input, uncached": 3343.317187499999,
+          "Chat input, cache reads": 312.70134375,
+          "Chat output, visible answer": 746.296875,
+          "Chat output, thinking tokens": 443.9390625,
+          "Regenerations (user hits retry)": 145.38763406249996,
+          "Cache writes / storage": 0.0,
+          "Background summaries": 812.919375,
+          "Evals (LLM-as-judge)": 0.57956,
+          "Embeddings": 2.095875,
+          "Moderation": 0.0
+        },
+        "total": 5807.236912812498,
+        "per_conversation": 0.012904970917361107
+      },
+      "+ thinking off, 80-word length rule": {
+        "conversations": 450000.0,
+        "turns_per_conv": 2.8,
+        "lines": {
+          "Chat input, uncached": 3413.626875,
+          "Chat input, cache reads": 299.4721875,
+          "Chat output, visible answer": 408.0796875,
+          "Chat output, thinking tokens": 33.58125,
+          "Regenerations (user hits retry)": 124.64280000000001,
+          "Cache writes / storage": 0.0,
+          "Background summaries": 751.51125,
+          "Evals (LLM-as-judge)": 0.37244,
+          "Embeddings": 2.095875,
+          "Moderation": 0.0
+        },
+        "total": 5033.3823649999995,
+        "per_conversation": 0.011185294144444443
+      },
+      "+ summaries on Flash-Lite": {
+        "conversations": 450000.0,
+        "turns_per_conv": 2.8,
+        "lines": {
+          "Chat input, uncached": 3413.626875,
+          "Chat input, cache reads": 299.4721875,
+          "Chat output, visible answer": 408.0796875,
+          "Chat output, thinking tokens": 33.58125,
+          "Regenerations (user hits retry)": 124.64280000000001,
+          "Cache writes / storage": 0.0,
+          "Background summaries": 77.32574999999999,
+          "Evals (LLM-as-judge)": 0.37244,
+          "Embeddings": 2.095875,
+          "Moderation": 0.0
+        },
+        "total": 4359.196865,
+        "per_conversation": 0.009687104144444444
+      },
+      "+ background work on Batch": {
+        "conversations": 450000.0,
+        "turns_per_conv": 2.8,
+        "lines": {
+          "Chat input, uncached": 3413.626875,
+          "Chat input, cache reads": 299.4721875,
+          "Chat output, visible answer": 408.0796875,
+          "Chat output, thinking tokens": 33.58125,
+          "Regenerations (user hits retry)": 124.64280000000001,
+          "Cache writes / storage": 0.0,
+          "Background summaries": 38.66287499999999,
+          "Evals (LLM-as-judge)": 0.18622,
+          "Embeddings": 1.0479375,
+          "Moderation": 0.0
+        },
+        "total": 4319.2998325,
+        "per_conversation": 0.009598444072222222
+      }
+    },
+    "jan2027": {
+      "No caching (counterfactual)": {
+        "conversations": 450000.0,
+        "turns_per_conv": 2.8,
+        "lines": {
+          "Chat input, uncached": 12940.66125,
+          "Chat input, cache reads": 0.0,
+          "Chat output, visible answer": 1492.59375,
+          "Chat output, thinking tokens": 887.878125,
+          "Regenerations (user hits retry)": 459.63399374999995,
+          "Cache writes / storage": 0.0,
+          "Background summaries": 1625.83875,
+          "Evals (LLM-as-judge)": 0.57956,
+          "Embeddings": 2.095875,
+          "Moderation": 0.0
+        },
+        "total": 17409.281303749995,
+        "per_conversation": 0.0386872917861111
+      },
+      "Baseline (implicit caching on)": {
+        "conversations": 450000.0,
+        "turns_per_conv": 2.8,
+        "lines": {
+          "Chat input, uncached": 6686.634374999998,
+          "Chat input, cache reads": 625.4026875,
+          "Chat output, visible answer": 1492.59375,
+          "Chat output, thinking tokens": 887.878125,
+          "Regenerations (user hits retry)": 290.7752681249999,
+          "Cache writes / storage": 0.0,
+          "Background summaries": 1625.83875,
+          "Evals (LLM-as-judge)": 0.57956,
+          "Embeddings": 2.095875,
+          "Moderation": 0.0
+        },
+        "total": 11611.798390624997,
+        "per_conversation": 0.025803996423611104
+      },
+      "+ thinking off, 80-word length rule": {
+        "conversations": 450000.0,
+        "turns_per_conv": 2.8,
+        "lines": {
+          "Chat input, uncached": 6827.25375,
+          "Chat input, cache reads": 598.944375,
+          "Chat output, visible answer": 816.159375,
+          "Chat output, thinking tokens": 67.1625,
+          "Regenerations (user hits retry)": 249.28560000000002,
+          "Cache writes / storage": 0.0,
+          "Background summaries": 1503.0225,
+          "Evals (LLM-as-judge)": 0.37244,
+          "Embeddings": 2.095875,
+          "Moderation": 0.0
+        },
+        "total": 10064.296414999999,
+        "per_conversation": 0.022365103144444443
+      },
+      "+ summaries on Flash-Lite": {
+        "conversations": 450000.0,
+        "turns_per_conv": 2.8,
+        "lines": {
+          "Chat input, uncached": 6827.25375,
+          "Chat input, cache reads": 598.944375,
+          "Chat output, visible answer": 816.159375,
+          "Chat output, thinking tokens": 67.1625,
+          "Regenerations (user hits retry)": 249.28560000000002,
+          "Cache writes / storage": 0.0,
+          "Background summaries": 77.32574999999999,
+          "Evals (LLM-as-judge)": 0.37244,
+          "Embeddings": 2.095875,
+          "Moderation": 0.0
+        },
+        "total": 8638.599665,
+        "per_conversation": 0.019196888144444445
+      },
+      "+ background work on Batch": {
+        "conversations": 450000.0,
+        "turns_per_conv": 2.8,
+        "lines": {
+          "Chat input, uncached": 6827.25375,
+          "Chat input, cache reads": 598.944375,
+          "Chat output, visible answer": 816.159375,
+          "Chat output, thinking tokens": 67.1625,
+          "Regenerations (user hits retry)": 249.28560000000002,
+          "Cache writes / storage": 0.0,
+          "Background summaries": 38.66287499999999,
+          "Evals (LLM-as-judge)": 0.18622,
+          "Embeddings": 1.0479375,
+          "Moderation": 0.0
+        },
+        "total": 8598.702632499999,
+        "per_conversation": 0.01910822807222222
+      }
+    }
+  }
+}

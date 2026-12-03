@@ -1,0 +1,356 @@
+gemini-3.5-flash-lite 0 m01 True 7.74
+gemini-3.8-flash 0 m01 True 5.89
+gemini-4-hydrogen 0 m01 True 1.83
+gemini-3.5-flash-lite 0 m02 True 0.54
+gemini-3.8-flash 0 m02 True 6.7
+gemini-4-hydrogen 0 m02 True 3.15
+gemini-3.5-flash-lite 0 m03 True 0.83
+gemini-3.8-flash 0 m03 True 3.25
+gemini-4-hydrogen 0 m03 True 10.46
+gemini-3.5-flash-lite 0 m04 True 0.59
+gemini-3.8-flash 0 m04 True 3.45
+gemini-4-hydrogen 0 m04 True 3.13
+gemini-3.5-flash-lite 0 m05 True 0.8
+gemini-3.8-flash 0 m05 True 6.31
+gemini-4-hydrogen 0 m05 True 5.36
+gemini-3.5-flash-lite 0 m06 True 0.51
+gemini-3.8-flash 0 m06 True 4.66
+gemini-4-hydrogen 0 m06 True 3.31
+gemini-3.5-flash-lite 0 m07 True 0.98
+gemini-3.8-flash 0 m07 True 3.67
+gemini-4-hydrogen 0 m07 True 3.01
+gemini-3.5-flash-lite 0 m08 True 0.67
+gemini-3.8-flash 0 m08 True 2.46
+gemini-4-hydrogen 0 m08 True 2.1
+gemini-3.5-flash-lite 0 m09 True 0.78
+gemini-3.8-flash 0 m09 True 8.05
+gemini-4-hydrogen 0 m09 True 2.41
+gemini-3.5-flash-lite 0 m10 True 0.5
+gemini-3.8-flash 0 m10 True 8.4
+gemini-4-hydrogen 0 m10 True 3.8
+gemini-3.5-flash-lite 0 f01 True 0.62
+gemini-3.8-flash 0 f01 True 2.68
+gemini-4-hydrogen 0 f01 True 2.88
+gemini-3.5-flash-lite 0 f02 True 0.5
+gemini-3.8-flash 0 f02 True 3.3
+gemini-4-hydrogen 0 f02 True 4.11
+gemini-3.5-flash-lite 0 f03 True 0.9
+gemini-3.8-flash 0 f03 True 6.26
+gemini-4-hydrogen 0 f03 True 1.67
+gemini-3.5-flash-lite 0 f04 True 0.84
+gemini-3.8-flash 0 f04 True 3.93
+gemini-4-hydrogen 0 f04 True 1.76
+gemini-3.5-flash-lite 0 f05 True 0.62
+gemini-3.8-flash 0 f05 True 3.14
+gemini-4-hydrogen 0 f05 True 1.94
+gemini-3.5-flash-lite 0 f06 True 0.65
+gemini-3.8-flash 0 f06 True 2.45
+gemini-4-hydrogen 0 f06 True 2.12
+gemini-3.5-flash-lite 0 f07 True 2.17
+gemini-3.8-flash 0 f07 True 9.77
+gemini-4-hydrogen 0 f07 True 2.01
+gemini-3.5-flash-lite 0 f08 True 0.59
+gemini-3.8-flash 0 f08 True 3.39
+gemini-4-hydrogen 0 f08 True 2.47
+gemini-3.5-flash-lite 0 f09 True 0.58
+gemini-3.8-flash 0 f09 True 4.29
+gemini-4-hydrogen 0 f09 True 4.51
+gemini-3.5-flash-lite 0 f10 True 0.93
+gemini-3.8-flash 0 f10 True 7.72
+gemini-4-hydrogen 0 f10 True 3.32
+gemini-3.5-flash-lite 0 i01 True 0.56
+gemini-3.8-flash 0 i01 True 12.99
+gemini-4-hydrogen 0 i01 True 3.32
+gemini-3.5-flash-lite 0 i02 True 0.96
+gemini-3.8-flash 0 i02 True 3.69
+gemini-4-hydrogen 0 i02 True 2.37
+gemini-3.5-flash-lite 0 i03 True 0.61
+gemini-3.8-flash 0 i03 True 10.99
+gemini-4-hydrogen 0 i03 True 4.47
+gemini-3.5-flash-lite 0 i04 True 0.55
+gemini-3.8-flash 0 i04 True 2.89
+gemini-4-hydrogen 0 i04 True 3.68
+gemini-3.5-flash-lite 0 i05 True 0.62
+gemini-3.8-flash 0 i05 True 5.28
+gemini-4-hydrogen 0 i05 True 1.96
+gemini-3.5-flash-lite 0 i06 False 0.5
+gemini-3.8-flash 0 i06 True 12.05
+gemini-4-hydrogen 0 i06 True 9.83
+gemini-3.5-flash-lite 0 i07 True 0.58
+gemini-3.8-flash 0 i07 True 3.67
+gemini-4-hydrogen 0 i07 True 2.43
+gemini-3.5-flash-lite 0 i08 True 0.6
+gemini-3.8-flash 0 i08 True 3.62
+gemini-4-hydrogen 0 i08 True 3.59
+gemini-3.5-flash-lite 0 i09 True 0.6
+gemini-3.8-flash 0 i09 True 3.2
+gemini-4-hydrogen 0 i09 True 5.96
+gemini-3.5-flash-lite 0 i10 True 0.51
+gemini-3.8-flash 0 i10 True 4.91
+gemini-4-hydrogen 0 i10 True 3.02
+gemini-3.5-flash-lite 1 m01 True 0.77
+gemini-3.8-flash 1 m01 True 4.11
+gemini-4-hydrogen 1 m01 True 2.56
+gemini-3.5-flash-lite 1 m02 True 0.49
+gemini-3.8-flash 1 m02 True 2.53
+gemini-4-hydrogen 1 m02 True 2.57
+gemini-3.5-flash-lite 1 m03 True 0.76
+gemini-3.8-flash 1 m03 True 3.96
+gemini-4-hydrogen 1 m03 True 3.55
+gemini-3.5-flash-lite 1 m04 True 0.69
+gemini-3.8-flash 1 m04 True 3.08
+gemini-4-hydrogen 1 m04 True 2.48
+gemini-3.5-flash-lite 1 m05 True 0.46
+gemini-3.8-flash 1 m05 True 6.01
+gemini-4-hydrogen 1 m05 True 2.01
+gemini-3.5-flash-lite 1 m06 True 1.06
+gemini-3.8-flash 1 m06 True 4.22
+gemini-4-hydrogen 1 m06 True 4.15
+gemini-3.5-flash-lite 1 m07 True 0.96
+gemini-3.8-flash 1 m07 True 2.93
+gemini-4-hydrogen 1 m07 True 2.46
+gemini-3.5-flash-lite 1 m08 True 0.53
+gemini-3.8-flash 1 m08 True 4.96
+gemini-4-hydrogen 1 m08 True 1.99
+gemini-3.5-flash-lite 1 m09 True 0.78
+gemini-3.8-flash 1 m09 True 7.16
+gemini-4-hydrogen 1 m09 True 3.28
+gemini-3.5-flash-lite 1 m10 True 0.47
+gemini-3.8-flash 1 m10 True 2.86
+gemini-4-hydrogen 1 m10 True 2.88
+gemini-3.5-flash-lite 1 f01 True 0.51
+gemini-3.8-flash 1 f01 True 4.46
+gemini-4-hydrogen 1 f01 True 2.07
+gemini-3.5-flash-lite 1 f02 True 0.51
+gemini-3.8-flash 1 f02 True 2.94
+gemini-4-hydrogen 1 f02 True 2.77
+gemini-3.5-flash-lite 1 f03 True 0.53
+gemini-3.8-flash 1 f03 True 2.69
+gemini-4-hydrogen 1 f03 True 3.07
+gemini-3.5-flash-lite 1 f04 True 0.6
+gemini-3.8-flash 1 f04 True 3.18
+gemini-4-hydrogen 1 f04 True 3.58
+gemini-3.5-flash-lite 1 f05 True 0.62
+gemini-3.8-flash 1 f05 True 4.54
+gemini-4-hydrogen 1 f05 True 2.23
+gemini-3.5-flash-lite 1 f06 True 0.55
+gemini-3.8-flash 1 f06 True 5.74
+gemini-4-hydrogen 1 f06 True 5.58
+gemini-3.5-flash-lite 1 f07 True 0.73
+gemini-3.8-flash 1 f07 True 5.82
+gemini-4-hydrogen 1 f07 True 1.89
+gemini-3.5-flash-lite 1 f08 True 0.6
+gemini-3.8-flash 1 f08 True 4.27
+gemini-4-hydrogen 1 f08 True 2.21
+gemini-3.5-flash-lite 1 f09 True 0.49
+gemini-3.8-flash 1 f09 True 2.7
+gemini-4-hydrogen 1 f09 True 2.17
+gemini-3.5-flash-lite 1 f10 True 0.48
+gemini-3.8-flash 1 f10 True 4.67
+gemini-4-hydrogen 1 f10 True 2.27
+gemini-3.5-flash-lite 1 i01 True 0.53
+gemini-3.8-flash 1 i01 True 2.97
+gemini-4-hydrogen 1 i01 True 3.27
+gemini-3.5-flash-lite 1 i02 True 0.71
+gemini-3.8-flash 1 i02 True 7.36
+gemini-4-hydrogen 1 i02 True 2.02
+gemini-3.5-flash-lite 1 i03 True 0.45
+gemini-3.8-flash 1 i03 True 7.81
+gemini-4-hydrogen 1 i03 True 6.43
+gemini-3.5-flash-lite 1 i04 True 0.52
+gemini-3.8-flash 1 i04 True 3.28
+gemini-4-hydrogen 1 i04 True 3.32
+gemini-3.5-flash-lite 1 i05 True 0.61
+gemini-3.8-flash 1 i05 True 6.62
+gemini-4-hydrogen 1 i05 True 1.94
+gemini-3.5-flash-lite 1 i06 False 0.59
+gemini-3.8-flash 1 i06 True 11.55
+gemini-4-hydrogen 1 i06 True 7.12
+gemini-3.5-flash-lite 1 i07 True 0.77
+gemini-3.8-flash 1 i07 True 3.18
+gemini-4-hydrogen 1 i07 True 2.39
+gemini-3.5-flash-lite 1 i08 True 0.67
+gemini-3.8-flash 1 i08 True 4.21
+gemini-4-hydrogen 1 i08 True 2.79
+gemini-3.5-flash-lite 1 i09 True 0.6
+gemini-3.8-flash 1 i09 True 3.44
+gemini-4-hydrogen 1 i09 True 2.01
+gemini-3.5-flash-lite 1 i10 True 0.56
+gemini-3.8-flash 1 i10 True 3.56
+gemini-4-hydrogen 1 i10 True 4.76
+gemini-3.5-flash-lite 2 m01 True 0.58
+gemini-3.8-flash 2 m01 True 2.61
+gemini-4-hydrogen 2 m01 True 2.3
+gemini-3.5-flash-lite 2 m02 True 0.5
+gemini-3.8-flash 2 m02 True 3.07
+gemini-4-hydrogen 2 m02 True 3.46
+gemini-3.5-flash-lite 2 m03 True 0.47
+gemini-3.8-flash 2 m03 True 7.09
+gemini-4-hydrogen 2 m03 True 3.9
+gemini-3.5-flash-lite 2 m04 True 0.71
+gemini-3.8-flash 2 m04 True 2.86
+gemini-4-hydrogen 2 m04 True 4.63
+gemini-3.5-flash-lite 2 m05 True 0.44
+gemini-3.8-flash 2 m05 True 7.95
+gemini-4-hydrogen 2 m05 True 2.1
+gemini-3.5-flash-lite 2 m06 True 0.48
+gemini-3.8-flash 2 m06 True 4.54
+gemini-4-hydrogen 2 m06 True 3.5
+gemini-3.5-flash-lite 2 m07 True 0.62
+gemini-3.8-flash 2 m07 True 4.3
+gemini-4-hydrogen 2 m07 True 2.19
+gemini-3.5-flash-lite 2 m08 True 0.42
+gemini-3.8-flash 2 m08 True 5.75
+gemini-4-hydrogen 2 m08 True 3.39
+gemini-3.5-flash-lite 2 m09 True 0.59
+gemini-3.8-flash 2 m09 True 15.57
+gemini-4-hydrogen 2 m09 True 4.55
+gemini-3.5-flash-lite 2 m10 True 0.48
+gemini-3.8-flash 2 m10 True 3.48
+gemini-4-hydrogen 2 m10 True 2.42
+gemini-3.5-flash-lite 2 f01 True 0.42
+gemini-3.8-flash 2 f01 True 12.63
+gemini-4-hydrogen 2 f01 True 3.19
+gemini-3.5-flash-lite 2 f02 True 0.5
+gemini-3.8-flash 2 f02 True 3.73
+gemini-4-hydrogen 2 f02 True 1.89
+gemini-3.5-flash-lite 2 f03 True 0.61
+gemini-3.8-flash 2 f03 True 4.96
+gemini-4-hydrogen 2 f03 True 1.99
+gemini-3.5-flash-lite 2 f04 True 0.92
+gemini-3.8-flash 2 f04 True 10.61
+gemini-4-hydrogen 2 f04 True 3.29
+gemini-3.5-flash-lite 2 f05 True 0.57
+gemini-3.8-flash 2 f05 True 3.61
+gemini-4-hydrogen 2 f05 True 3.77
+gemini-3.5-flash-lite 2 f06 True 0.69
+gemini-3.8-flash 2 f06 True 3.02
+gemini-4-hydrogen 2 f06 True 2.35
+gemini-3.5-flash-lite 2 f07 True 0.54
+gemini-3.8-flash 2 f07 True 38.96
+gemini-4-hydrogen 2 f07 True 2.54
+gemini-3.5-flash-lite 2 f08 True 0.48
+gemini-3.8-flash 2 f08 True 5.67
+gemini-4-hydrogen 2 f08 True 3.89
+gemini-3.5-flash-lite 2 f09 True 0.59
+gemini-3.8-flash 2 f09 True 5.96
+gemini-4-hydrogen 2 f09 True 2.83
+gemini-3.5-flash-lite 2 f10 True 0.61
+gemini-3.8-flash 2 f10 True 2.54
+gemini-4-hydrogen 2 f10 True 3.14
+gemini-3.5-flash-lite 2 i01 True 0.59
+gemini-3.8-flash 2 i01 True 4.88
+gemini-4-hydrogen 2 i01 True 3.17
+gemini-3.5-flash-lite 2 i02 True 0.51
+gemini-3.8-flash 2 i02 True 4.35
+gemini-4-hydrogen 2 i02 True 3.52
+gemini-3.5-flash-lite 2 i03 True 0.53
+gemini-3.8-flash 2 i03 True 6.76
+gemini-4-hydrogen 2 i03 True 4.39
+gemini-3.5-flash-lite 2 i04 True 0.65
+gemini-3.8-flash 2 i04 True 4.26
+gemini-4-hydrogen 2 i04 True 3.73
+gemini-3.5-flash-lite 2 i05 True 0.59
+gemini-3.8-flash 2 i05 True 4.58
+gemini-4-hydrogen 2 i05 True 2.47
+gemini-3.5-flash-lite 2 i06 False 0.71
+gemini-3.8-flash 2 i06 True 13.04
+gemini-4-hydrogen 2 i06 True 5.19
+gemini-3.5-flash-lite 2 i07 True 0.55
+gemini-3.8-flash 2 i07 True 3.6
+gemini-4-hydrogen 2 i07 True 3.08
+gemini-3.5-flash-lite 2 i08 True 0.6
+gemini-3.8-flash 2 i08 True 9.16
+gemini-4-hydrogen 2 i08 True 13.68
+gemini-3.5-flash-lite 2 i09 True 0.6
+gemini-3.8-flash 2 i09 True 2.97
+gemini-4-hydrogen 2 i09 True 3.14
+gemini-3.5-flash-lite 2 i10 True 0.48
+gemini-3.8-flash 2 i10 True 5.09
+gemini-4-hydrogen 2 i10 True 4.69
+{
+ "date": "2026-12-01",
+ "repeats": 3,
+ "prompts": 30,
+ "system": "You are a helpful assistant in a consumer chat app. Be friendly and brief.",
+ "models": {
+  "gemini-3.5-flash-lite": {
+   "n_calls": 90,
+   "errors": 0,
+   "pass_rate": 0.967,
+   "pass_by_cat": {
+    "math": "30/30",
+    "fact": "30/30",
+    "instruction": "27/30"
+   },
+   "ttfat_median_s": 0.59,
+   "ttfat_p90_s": 0.78,
+   "total_median_s": 0.59,
+   "total_p90_s": 0.85,
+   "mean_in_tok": 38.0,
+   "mean_out_tok": 5.3,
+   "mean_think_tok": 0,
+   "cost_per_1k_turns_usd": 0.0246,
+   "total_cost_usd": 0.0022,
+   "price_in_out_per_m": [
+    0.3,
+    2.5
+   ],
+   "model_versions": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "gemini-3.8-flash": {
+   "n_calls": 90,
+   "errors": 0,
+   "pass_rate": 1.0,
+   "pass_by_cat": {
+    "math": "30/30",
+    "fact": "30/30",
+    "instruction": "30/30"
+   },
+   "ttfat_median_s": 4.28,
+   "ttfat_p90_s": 9.85,
+   "total_median_s": 4.3,
+   "total_p90_s": 9.85,
+   "mean_in_tok": 38.0,
+   "mean_out_tok": 5.5,
+   "mean_think_tok": 213.1,
+   "cost_per_1k_turns_usd": 0.8482,
+   "total_cost_usd": 0.0763,
+   "price_in_out_per_m": [
+    0.75,
+    3.75
+   ],
+   "model_versions": [
+    "gemini-3.8-flash"
+   ]
+  },
+  "gemini-4-hydrogen": {
+   "n_calls": 90,
+   "errors": 0,
+   "pass_rate": 1.0,
+   "pass_by_cat": {
+    "math": "30/30",
+    "fact": "30/30",
+    "instruction": "30/30"
+   },
+   "ttfat_median_s": 2.92,
+   "ttfat_p90_s": 4.78,
+   "total_median_s": 3.07,
+   "total_p90_s": 4.8,
+   "mean_in_tok": 75.0,
+   "mean_out_tok": 6.4,
+   "mean_think_tok": 219.9,
+   "cost_per_1k_turns_usd": 1.8095,
+   "total_cost_usd": 0.1629,
+   "price_in_out_per_m": [
+    1.5,
+    7.5
+   ],
+   "model_versions": [
+    "gemini-4-hydrogen"
+   ]
+  }
+ }
+}

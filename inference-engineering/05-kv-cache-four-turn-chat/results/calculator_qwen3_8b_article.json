@@ -1,0 +1,67 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "layers": 36,
+  "q_heads": 32,
+  "kv_heads": 8,
+  "head_dim": 128,
+  "bytes_per_value": 2,
+  "bytes_per_token": 147456,
+  "bytes_per_token_if_full_mha": 589824,
+  "by_tokens": {},
+  "article": {
+    "turns": [
+      {
+        "turn": 1,
+        "user_text_tokens": 22,
+        "reply_text_tokens": 177,
+        "prefill_tokens": 1230,
+        "generated_tokens": 179,
+        "tokens_in_cache_at_end": 1409,
+        "kv_bytes": 207765504
+      },
+      {
+        "turn": 2,
+        "user_text_tokens": 9,
+        "reply_text_tokens": 116,
+        "prefill_tokens": 1426,
+        "generated_tokens": 118,
+        "tokens_in_cache_at_end": 1544,
+        "kv_bytes": 227672064
+      },
+      {
+        "turn": 3,
+        "user_text_tokens": 6,
+        "reply_text_tokens": 89,
+        "prefill_tokens": 1558,
+        "generated_tokens": 91,
+        "tokens_in_cache_at_end": 1649,
+        "kv_bytes": 243154944
+      },
+      {
+        "turn": 4,
+        "user_text_tokens": 14,
+        "reply_text_tokens": 84,
+        "prefill_tokens": 1671,
+        "generated_tokens": 86,
+        "tokens_in_cache_at_end": 1757,
+        "kv_bytes": 259080192
+      }
+    ],
+    "weights_bytes": 16381470720,
+    "gpu_assumptions": {
+      "gpu_gb": 80,
+      "utilization": 0.9,
+      "overhead_gb_guess": 3
+    },
+    "kv_budget_bytes": 52618529280.0,
+    "kv_budget_tokens": 356842.2395833333,
+    "chats_that_fit_at_final_length": 203.0974613450958,
+    "bytes_per_user_at_32768": 4831838208,
+    "users_that_fit_at_32768": 10.889960924784342,
+    "full_mha_chat_bytes": 1036320768,
+    "full_mha_chats_that_fit": 50.77436533627395,
+    "prefill_tokens_no_reuse": 5885,
+    "prefill_tokens_perfect_prefix_reuse": 1283,
+    "slab_waste_fraction_32768": 0.946380615234375
+  }
+}

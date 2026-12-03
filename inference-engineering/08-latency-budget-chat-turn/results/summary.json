@@ -1,0 +1,390 @@
+{
+  "gemini": [
+    {
+      "model": "gemini-2.5-flash-lite",
+      "prompt": "short",
+      "n": 30,
+      "errors": 0,
+      "dns_s": {
+        "median": 0.0007480999920517206,
+        "tail": 0.0010471399815287442,
+        "tail_is": "p90"
+      },
+      "tcp_s": {
+        "median": 0.009297549986513332,
+        "tail": 0.029062939994037154,
+        "tail_is": "p90"
+      },
+      "tls_s": {
+        "median": 0.05894154999987222,
+        "tail": 0.07559713998343795,
+        "tail_is": "p90"
+      },
+      "ttft_s": {
+        "median": 0.6409369499888271,
+        "tail": 0.7093012699682731,
+        "tail_is": "p90"
+      },
+      "total_s": {
+        "median": 1.1182069499918725,
+        "tail": 1.237900700006867,
+        "tail_is": "p90"
+      },
+      "decode_tok_s": {
+        "median": 285.87226397823724,
+        "tail": 234.51546591531437,
+        "tail_is": "p10"
+      },
+      "decode2_tok_s": {
+        "median": 250.39724825330342,
+        "tail": 207.53941556613887,
+        "tail_is": "p10"
+      },
+      "e2e_tok_s": {
+        "median": 125.93285228668572,
+        "tail": 115.3735986992465,
+        "tail_is": "p10"
+      },
+      "second_chunk_gap_ms": {
+        "median": 0.35000000000001696,
+        "tail": 2.5099999999999567,
+        "tail_is": "p90"
+      },
+      "tokens_by_second_chunk": {
+        "median": 21.0,
+        "tail": 23.0,
+        "tail_is": "p90"
+      },
+      "warmup_ttft_s": 0.6511351999943145,
+      "input_tokens_seen": 30.0,
+      "model_version_seen": [
+        "gemini-2.5-flash-lite"
+      ],
+      "output_tokens_seen": 141.0,
+      "chunks_seen": 5.0,
+      "tokens_in_first_chunk_seen": 4.0
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "prompt": "long",
+      "n": 30,
+      "errors": 0,
+      "dns_s": {
+        "median": 0.0007634500216227025,
+        "tail": 0.004518360004294664,
+        "tail_is": "p90"
+      },
+      "tcp_s": {
+        "median": 0.009627949999412522,
+        "tail": 0.027438489958876745,
+        "tail_is": "p90"
+      },
+      "tls_s": {
+        "median": 0.05806925002252683,
+        "tail": 0.0662119599932339,
+        "tail_is": "p90"
+      },
+      "ttft_s": {
+        "median": 0.7892911000235472,
+        "tail": 1.230930680013262,
+        "tail_is": "p90"
+      },
+      "total_s": {
+        "median": 1.4524914000066929,
+        "tail": 1.8617574300267736,
+        "tail_is": "p90"
+      },
+      "decode_tok_s": {
+        "median": 263.18830336336555,
+        "tail": 232.55433894744195,
+        "tail_is": "p10"
+      },
+      "decode2_tok_s": {
+        "median": 235.4750721614945,
+        "tail": 203.32277448788022,
+        "tail_is": "p10"
+      },
+      "e2e_tok_s": {
+        "median": 112.10479900029544,
+        "tail": 89.88188637674001,
+        "tail_is": "p10"
+      },
+      "second_chunk_gap_ms": {
+        "median": 1.0000000000000009,
+        "tail": 2.0300000000000225,
+        "tail_is": "p90"
+      },
+      "tokens_by_second_chunk": {
+        "median": 18.0,
+        "tail": 20.0,
+        "tail_is": "p90"
+      },
+      "warmup_ttft_s": 0.8129702000296675,
+      "input_tokens_seen": 11370.0,
+      "model_version_seen": [
+        "gemini-2.5-flash-lite"
+      ],
+      "output_tokens_seen": 152.5,
+      "chunks_seen": 5.0,
+      "tokens_in_first_chunk_seen": 1.0
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "prompt": "short",
+      "n": 30,
+      "errors": 0,
+      "dns_s": {
+        "median": 0.0008225000055972487,
+        "tail": 0.004515719995833933,
+        "tail_is": "p90"
+      },
+      "tcp_s": {
+        "median": 0.009973150008590892,
+        "tail": 0.03126006998354569,
+        "tail_is": "p90"
+      },
+      "tls_s": {
+        "median": 0.07029110001167282,
+        "tail": 0.080987019976601,
+        "tail_is": "p90"
+      },
+      "ttft_s": {
+        "median": 0.695571049960563,
+        "tail": 0.8087501200032421,
+        "tail_is": "p90"
+      },
+      "total_s": {
+        "median": 1.4930955999880098,
+        "tail": 1.700470950017916,
+        "tail_is": "p90"
+      },
+      "decode_tok_s": {
+        "median": 204.03014681476617,
+        "tail": 192.9188726166592,
+        "tail_is": "p10"
+      },
+      "decode2_tok_s": {
+        "median": 181.42442663991568,
+        "tail": 170.92037541973139,
+        "tail_is": "p10"
+      },
+      "e2e_tok_s": {
+        "median": 109.34202660859731,
+        "tail": 100.59092591401497,
+        "tail_is": "p10"
+      },
+      "second_chunk_gap_ms": {
+        "median": 0.49999999999994493,
+        "tail": 0.510000000000055,
+        "tail_is": "p90"
+      },
+      "tokens_by_second_chunk": {
+        "median": 19.0,
+        "tail": 21.0,
+        "tail_is": "p90"
+      },
+      "warmup_ttft_s": 0.6898384999949485,
+      "input_tokens_seen": 30.0,
+      "model_version_seen": [
+        "gemini-2.5-flash"
+      ],
+      "output_tokens_seen": 166.5,
+      "chunks_seen": 5.0,
+      "tokens_in_first_chunk_seen": 2.0
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "prompt": "long",
+      "n": 30,
+      "errors": 0,
+      "dns_s": {
+        "median": 0.0008131000213325024,
+        "tail": 0.005193600023631007,
+        "tail_is": "p90"
+      },
+      "tcp_s": {
+        "median": 0.010685649991501123,
+        "tail": 0.03219529997440986,
+        "tail_is": "p90"
+      },
+      "tls_s": {
+        "median": 0.06972109997877851,
+        "tail": 0.08100641997880302,
+        "tail_is": "p90"
+      },
+      "ttft_s": {
+        "median": 0.8732169000140857,
+        "tail": 0.932704899989767,
+        "tail_is": "p90"
+      },
+      "total_s": {
+        "median": 1.6391833999950904,
+        "tail": 1.8379462799988688,
+        "tail_is": "p90"
+      },
+      "decode_tok_s": {
+        "median": 218.13181703932256,
+        "tail": 198.33165893204355,
+        "tail_is": "p10"
+      },
+      "decode2_tok_s": {
+        "median": 198.73880421866318,
+        "tail": 178.18812100079455,
+        "tail_is": "p10"
+      },
+      "e2e_tok_s": {
+        "median": 103.29322689307938,
+        "tail": 93.07372321434934,
+        "tail_is": "p10"
+      },
+      "second_chunk_gap_ms": {
+        "median": 1.9000000000000128,
+        "tail": 2.430000000000066,
+        "tail_is": "p90"
+      },
+      "tokens_by_second_chunk": {
+        "median": 19.0,
+        "tail": 21.0,
+        "tail_is": "p90"
+      },
+      "warmup_ttft_s": 0.8253658000030555,
+      "input_tokens_seen": 11370.0,
+      "model_version_seen": [
+        "gemini-2.5-flash"
+      ],
+      "output_tokens_seen": 168.5,
+      "chunks_seen": 6.0,
+      "tokens_in_first_chunk_seen": 2.0
+    }
+  ],
+  "local": [
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "prompt": "short",
+      "n": 30,
+      "errors": 0,
+      "prefill_s": {
+        "median": 0.035725400026421994,
+        "tail": 0.037248600035673006,
+        "tail_is": "p90"
+      },
+      "decode_tok_s": {
+        "median": 27.56615984166378,
+        "tail": 27.35293483076646,
+        "tail_is": "p10"
+      },
+      "total_s": {
+        "median": 4.642835350008681,
+        "tail": 4.681162789982045,
+        "tail_is": "p90"
+      },
+      "warmup_prefill_s": 1.88508770003682,
+      "input_tokens_seen": 56.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "prompt": "log_100",
+      "n": 30,
+      "errors": 0,
+      "prefill_s": {
+        "median": 0.4040534500090871,
+        "tail": 0.42764402001630514,
+        "tail_is": "p90"
+      },
+      "decode_tok_s": {
+        "median": 27.468678282909053,
+        "tail": 26.997863333722908,
+        "tail_is": "p10"
+      },
+      "total_s": {
+        "median": 5.030918400007067,
+        "tail": 5.112237040040782,
+        "tail_is": "p90"
+      },
+      "warmup_prefill_s": 0.41015020001214,
+      "input_tokens_seen": 2757.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "prompt": "log_200",
+      "n": 30,
+      "errors": 0,
+      "prefill_s": {
+        "median": 1.1843930000031833,
+        "tail": 1.2249741500010713,
+        "tail_is": "p90"
+      },
+      "decode_tok_s": {
+        "median": 28.215857978812043,
+        "tail": 27.87786297209813,
+        "tail_is": "p10"
+      },
+      "total_s": {
+        "median": 5.684439500008011,
+        "tail": 5.741943380009616,
+        "tail_is": "p90"
+      },
+      "warmup_prefill_s": 2.722036399994977,
+      "input_tokens_seen": 5436.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "prompt": "long",
+      "n": 30,
+      "errors": 0,
+      "prefill_s": {
+        "median": 3.1396593499812298,
+        "tail": 3.184786859998712,
+        "tail_is": "p90"
+      },
+      "decode_tok_s": {
+        "median": 19.511853283618116,
+        "tail": 19.414005095915893,
+        "tail_is": "p10"
+      },
+      "total_s": {
+        "median": 9.655396599991946,
+        "tail": 9.720379100024001,
+        "tail_is": "p90"
+      },
+      "warmup_prefill_s": 9.132075099973008,
+      "input_tokens_seen": 11396.0
+    }
+  ],
+  "gemini_chunks": {
+    "gemini-2.5-flash-lite": {
+      "gap_ms": {
+        "median": 181.90000000000006,
+        "p90": 254.73999999999995,
+        "n": 193
+      },
+      "tokens_per_chunk": {
+        "median": 48,
+        "p90": 51.0,
+        "n": 193
+      },
+      "dns_ms": {
+        "median": 0.754699984099716,
+        "p90": 1.6135600395500664,
+        "n": 60
+      }
+    },
+    "gemini-2.5-flash": {
+      "gap_ms": {
+        "median": 237.8,
+        "p90": 299.39999999999986,
+        "n": 211
+      },
+      "tokens_per_chunk": {
+        "median": 48,
+        "p90": 50.0,
+        "n": 211
+      },
+      "dns_ms": {
+        "median": 0.8225000055972487,
+        "p90": 4.688660014653579,
+        "n": 60
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "assumed_sizes_from_measurement": {
+    "question_tokens": 13,
+    "answer_tokens": 525,
+    "thanks_reply_tokens": 32
+  },
+  "turns": 20,
+  "by_model": {
+    "gemini-3.5-flash-lite": {
+      "one_question_cents": 0.1316,
+      "with_2000_thinking_cents": 0.6316,
+      "turn_20_input_tokens": 10235,
+      "turn_20_cents": 0.4383,
+      "whole_20_turn_chat_cents": 5.699,
+      "20_fresh_questions_cents": 2.633,
+      "thanks_input_tokens": 10760,
+      "thanks_cents": 0.3308,
+      "thanks_vs_first_question": 2.51
+    },
+    "gemini-3.8-flash": {
+      "one_question_cents": 0.1978,
+      "with_2000_thinking_cents": 0.9479,
+      "turn_20_input_tokens": 10235,
+      "turn_20_cents": 0.9645,
+      "whole_20_turn_chat_cents": 11.623,
+      "20_fresh_questions_cents": 3.957,
+      "thanks_input_tokens": 10760,
+      "thanks_cents": 0.819,
+      "thanks_vs_first_question": 4.14
+    },
+    "claude-sonnet-5.5": {
+      "one_question_cents": 0.5276,
+      "with_2000_thinking_cents": 2.5276,
+      "turn_20_input_tokens": 10235,
+      "turn_20_cents": 2.572,
+      "whole_20_turn_chat_cents": 30.996,
+      "20_fresh_questions_cents": 10.552,
+      "thanks_input_tokens": 10760,
+      "thanks_cents": 2.184,
+      "thanks_vs_first_question": 4.14
+    },
+    "claude-fable-5.2": {
+      "one_question_cents": 2.1104,
+      "with_2000_thinking_cents": 10.1104,
+      "turn_20_input_tokens": 10235,
+      "turn_20_cents": 10.288,
+      "whole_20_turn_chat_cents": 123.984,
+      "20_fresh_questions_cents": 42.208,
+      "thanks_input_tokens": 10760,
+      "thanks_cents": 8.736,
+      "thanks_vs_first_question": 4.14
+    }
+  }
+}

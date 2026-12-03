@@ -1,0 +1,7 @@
+# kv_calc.py and measure_kv.py (CUDA build of torch: pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121)
+torch==2.5.1
+transformers==4.44.0
+tokenizers==0.19.1
+safetensors==0.4.4
+huggingface-hub==0.24.5
+# count_qwen3_tokens.py needs a newer tokenizers; see requirements-count.txt (separate venv)

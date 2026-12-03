@@ -1,0 +1,10 @@
+code      T=0.0 baseline median   23.8 tok/s  tokens/pass 1.00
+code      T=0.0 draft    median   16.4 tok/s  tokens/pass 11.56
+code      T=0.0 lookup   median   27.9 tok/s  tokens/pass 1.26
+code      T=0.7 baseline median   23.7 tok/s  tokens/pass 1.00
+code      T=0.7 draft    median   14.8 tok/s  tokens/pass 16.67
+code      T=0.7 lookup   median   24.2 tok/s  tokens/pass 1.22
+code      T=1.0 baseline median   13.7 tok/s  tokens/pass 1.00
+code      T=1.0 draft    median    7.6 tok/s  tokens/pass 14.29
+code      T=1.0 lookup   median   12.7 tok/s  tokens/pass 1.18
+wrote results/run_code_rerun.json

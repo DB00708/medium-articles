@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-12-01T15:23:53.372387+00:00",
+  "finished_utc": "2026-12-01T15:28:28.351507+00:00",
+  "chat_model": "gemini-3.8-flash",
+  "lite_model": "gemini-3.5-flash-lite",
+  "embed_model": "gemini-embedding-001",
+  "system_prompt_tokens": 6615,
+  "conversations_per_condition": 40,
+  "workers": 8,
+  "google_genai_version": "1.13.0"
+}

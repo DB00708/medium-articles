@@ -1,0 +1,85 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "run_started_utc": "2026-12-01T15:18:55.351199+00:00",
+  "sdk": "google-genai 1.13.0",
+  "single_questions": {
+    "input_tokens": {
+      "n": 15,
+      "median": 13,
+      "p90": 17.0
+    },
+    "answer_tokens": {
+      "n": 15,
+      "median": 525,
+      "p90": 757.4
+    },
+    "thinking_tokens": {
+      "n": 15,
+      "median": 0,
+      "p90": 0.0
+    },
+    "answer_words": {
+      "n": 15,
+      "median": 354,
+      "p90": 523.8
+    },
+    "chars_per_token": {
+      "n": 15,
+      "median": 3.932761087267525,
+      "p90": 4.541666666666667
+    },
+    "words_per_token": {
+      "n": 15,
+      "median": 0.698140200286123,
+      "p90": 0.7916666666666666
+    }
+  },
+  "chat_input_tokens_by_turn": {
+    "1": {
+      "n": 3,
+      "median": 13,
+      "p90": 13.0
+    },
+    "2": {
+      "n": 3,
+      "median": 281,
+      "p90": 322.6
+    },
+    "3": {
+      "n": 3,
+      "median": 912,
+      "p90": 916.8
+    },
+    "4": {
+      "n": 3,
+      "median": 1134,
+      "p90": 1138.0
+    },
+    "5": {
+      "n": 3,
+      "median": 1624,
+      "p90": 1704.0
+    },
+    "6": {
+      "n": 3,
+      "median": 2176,
+      "p90": 2273.6
+    }
+  },
+  "chat_thanks_billed_output_tokens": {
+    "n": 3,
+    "median": 32,
+    "p90": 32.8
+  },
+  "median_question_cost_cents": {
+    "gemini-3.5-flash-lite": 0.1316,
+    "gemini-3.8-flash": 0.1978,
+    "claude-sonnet-5.5": 0.5276,
+    "claude-fable-5.2": 2.1104
+  },
+  "chat_cost_cents_on_gemini-3.5-flash-lite": {
+    "turn_1_question": 0.06389,
+    "turn_6_thanks": 0.07328
+  },
+  "experiment_spend_usd_at_list_price": 0.03993
+}

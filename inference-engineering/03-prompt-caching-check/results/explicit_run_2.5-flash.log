@@ -1,0 +1,29 @@
+min_size {'tokens': 519, 'created': False, 'error': "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Cached content is too small. total_token_count=519, min_total_token_count=1024', 'status': 'INVALID_ARGUMENT'}}"}
+min_size {'tokens': 970, 'created': False, 'error': "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Cached content is too small. total_token_count=970, min_total_token_count=1024', 'status': 'INVALID_ARGUMENT'}}"}
+min_size {'tokens': 1422, 'created': True, 'cache_token_count': 1422}
+min_size {'tokens': 1877, 'created': True, 'cache_token_count': 1877}
+min_size {'tokens': 2335, 'created': True, 'cache_token_count': 2335}
+min_size {'tokens': 2797, 'created': True, 'cache_token_count': 2797}
+min_size {'tokens': 4614, 'created': True, 'cache_token_count': 4614}
+explicit {'i': 1, 'prompt_tokens': 5547, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 2, 'prompt_tokens': 5552, 'cached_tokens': 5541, 'cached_share': 0.998}
+explicit {'i': 3, 'prompt_tokens': 5549, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 4, 'prompt_tokens': 5548, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 5, 'prompt_tokens': 5548, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 6, 'prompt_tokens': 5549, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 7, 'prompt_tokens': 5549, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 8, 'prompt_tokens': 5547, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 9, 'prompt_tokens': 5549, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 10, 'prompt_tokens': 5546, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 11, 'prompt_tokens': 5547, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 12, 'prompt_tokens': 5552, 'cached_tokens': 5541, 'cached_share': 0.998}
+explicit {'i': 13, 'prompt_tokens': 5549, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 14, 'prompt_tokens': 5548, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 15, 'prompt_tokens': 5548, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 16, 'prompt_tokens': 5549, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 17, 'prompt_tokens': 5549, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 18, 'prompt_tokens': 5547, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 19, 'prompt_tokens': 5549, 'cached_tokens': 5541, 'cached_share': 0.999}
+explicit {'i': 20, 'prompt_tokens': 5546, 'cached_tokens': 5541, 'cached_share': 0.999}
+expiry at_10s {'ok': True, 'cached_tokens': 5541, 'prompt_tokens': 5547}
+expiry at_90s {'ok': False, 'error': "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'CachedContent not found (or permission denied)', 'status': 'PERMISSION_DENIED'}}"}

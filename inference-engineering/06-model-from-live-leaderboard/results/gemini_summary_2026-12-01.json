@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-01",
+ "repeats": 3,
+ "prompts": 30,
+ "system": "You are a helpful assistant in a consumer chat app. Be friendly and brief.",
+ "models": {
+  "gemini-3.5-flash-lite": {
+   "n_calls": 90,
+   "errors": 0,
+   "pass_rate": 0.967,
+   "pass_by_cat": {
+    "math": "30/30",
+    "fact": "30/30",
+    "instruction": "27/30"
+   },
+   "ttfat_median_s": 0.59,
+   "ttfat_p90_s": 0.78,
+   "total_median_s": 0.59,
+   "total_p90_s": 0.85,
+   "mean_in_tok": 38.0,
+   "mean_out_tok": 5.3,
+   "mean_think_tok": 0,
+   "cost_per_1k_turns_usd": 0.0246,
+   "total_cost_usd": 0.0022,
+   "price_in_out_per_m": [
+    0.3,
+    2.5
+   ],
+   "model_versions": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "gemini-3.8-flash": {
+   "n_calls": 90,
+   "errors": 0,
+   "pass_rate": 1.0,
+   "pass_by_cat": {
+    "math": "30/30",
+    "fact": "30/30",
+    "instruction": "30/30"
+   },
+   "ttfat_median_s": 4.28,
+   "ttfat_p90_s": 9.85,
+   "total_median_s": 4.3,
+   "total_p90_s": 9.85,
+   "mean_in_tok": 38.0,
+   "mean_out_tok": 5.5,
+   "mean_think_tok": 213.1,
+   "cost_per_1k_turns_usd": 0.8482,
+   "total_cost_usd": 0.0763,
+   "price_in_out_per_m": [
+    0.75,
+    3.75
+   ],
+   "model_versions": [
+    "gemini-3.8-flash"
+   ]
+  },
+  "gemini-4-hydrogen": {
+   "n_calls": 90,
+   "errors": 0,
+   "pass_rate": 1.0,
+   "pass_by_cat": {
+    "math": "30/30",
+    "fact": "30/30",
+    "instruction": "30/30"
+   },
+   "ttfat_median_s": 2.92,
+   "ttfat_p90_s": 4.78,
+   "total_median_s": 3.07,
+   "total_p90_s": 4.8,
+   "mean_in_tok": 75.0,
+   "mean_out_tok": 6.4,
+   "mean_think_tok": 219.9,
+   "cost_per_1k_turns_usd": 1.8095,
+   "total_cost_usd": 0.1629,
+   "price_in_out_per_m": [
+    1.5,
+    7.5
+   ],
+   "model_versions": [
+    "gemini-4-hydrogen"
+   ]
+  }
+ }
+}

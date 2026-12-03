@@ -1,0 +1,77 @@
+{
+ "source": "gemini_runs_2026-12-01.jsonl",
+ "budgets_s": [
+  1.0,
+  2.0,
+  5.0
+ ],
+ "models": {
+  "gemini-3.5-flash-lite": {
+   "n_calls": 90,
+   "correct": 87,
+   "spend_usd": 0.00221,
+   "usd_per_1k_correct": 0.0254,
+   "failed_ids": [
+    "i06"
+   ],
+   "usd_per_1k_turns": 0.0246,
+   "thinking_share_of_billed_output": 0.0,
+   "qualified_within_1.0s": 85,
+   "qualified_rate_within_1.0s": 0.944,
+   "usd_per_1k_qualified_within_1.0s": 0.026,
+   "qualified_within_2.0s": 86,
+   "qualified_rate_within_2.0s": 0.956,
+   "usd_per_1k_qualified_within_2.0s": 0.0257,
+   "qualified_within_5.0s": 86,
+   "qualified_rate_within_5.0s": 0.956,
+   "usd_per_1k_qualified_within_5.0s": 0.0257,
+   "assumed_turn_usd_per_1k_no_thinking": 1.35,
+   "assumed_turn_usd_per_1k_plus_measured_thinking": 1.35
+  },
+  "gemini-3.8-flash": {
+   "n_calls": 90,
+   "correct": 90,
+   "spend_usd": 0.07634,
+   "usd_per_1k_correct": 0.8482,
+   "failed_ids": [],
+   "usd_per_1k_turns": 0.8482,
+   "thinking_share_of_billed_output": 0.975,
+   "qualified_within_1.0s": 0,
+   "qualified_rate_within_1.0s": 0.0,
+   "usd_per_1k_qualified_within_1.0s": null,
+   "qualified_within_2.0s": 0,
+   "qualified_rate_within_2.0s": 0.0,
+   "usd_per_1k_qualified_within_2.0s": null,
+   "qualified_within_5.0s": 57,
+   "qualified_rate_within_5.0s": 0.633,
+   "usd_per_1k_qualified_within_5.0s": 1.3392,
+   "assumed_turn_usd_per_1k_no_thinking": 2.625,
+   "assumed_turn_usd_per_1k_plus_measured_thinking": 3.4241
+  },
+  "gemini-4-hydrogen": {
+   "n_calls": 90,
+   "correct": 90,
+   "spend_usd": 0.16286,
+   "usd_per_1k_correct": 1.8095,
+   "failed_ids": [],
+   "usd_per_1k_turns": 1.8095,
+   "thinking_share_of_billed_output": 0.972,
+   "qualified_within_1.0s": 0,
+   "qualified_rate_within_1.0s": 0.0,
+   "usd_per_1k_qualified_within_1.0s": null,
+   "qualified_within_2.0s": 14,
+   "qualified_rate_within_2.0s": 0.156,
+   "usd_per_1k_qualified_within_2.0s": 11.6327,
+   "qualified_within_5.0s": 81,
+   "qualified_rate_within_5.0s": 0.9,
+   "usd_per_1k_qualified_within_5.0s": 2.0106,
+   "assumed_turn_usd_per_1k_no_thinking": 5.25,
+   "assumed_turn_usd_per_1k_plus_measured_thinking": 6.8993
+  }
+ },
+ "hydrogen_vs_flash_lite_cost_ratio": {
+  "assumed_turn_no_thinking": 3.89,
+  "assumed_turn_plus_measured_thinking": 5.11,
+  "measured_short_test_prompts": 73.6
+ }
+}

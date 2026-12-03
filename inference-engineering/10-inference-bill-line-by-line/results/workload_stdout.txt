@@ -1,0 +1,1 @@
+done: 80 conversations, log in C:\Users\divya\AppData\Roaming\Claude\scratch-workspaces\773c6606-e5f2-4fbf-9927-0758db1e32d7\0c07eec8-63c0-47d4-aa51-716d75d717ad\scratch-2026-12-01-fca360\repo\10-inference-bill-line-by-line\results\calls.jsonl

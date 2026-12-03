@@ -1,0 +1,38 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "assumed_system_prompt_tokens": 1200,
+  "turns": [
+    {
+      "turn": 1,
+      "user_text_tokens": 22,
+      "reply_text_tokens": 177,
+      "prefill_tokens": 1230,
+      "generated_tokens": 179,
+      "tokens_in_cache_at_end": 1409
+    },
+    {
+      "turn": 2,
+      "user_text_tokens": 9,
+      "reply_text_tokens": 116,
+      "prefill_tokens": 1426,
+      "generated_tokens": 118,
+      "tokens_in_cache_at_end": 1544
+    },
+    {
+      "turn": 3,
+      "user_text_tokens": 6,
+      "reply_text_tokens": 89,
+      "prefill_tokens": 1558,
+      "generated_tokens": 91,
+      "tokens_in_cache_at_end": 1649
+    },
+    {
+      "turn": 4,
+      "user_text_tokens": 14,
+      "reply_text_tokens": 84,
+      "prefill_tokens": 1671,
+      "generated_tokens": 86,
+      "tokens_in_cache_at_end": 1757
+    }
+  ]
+}

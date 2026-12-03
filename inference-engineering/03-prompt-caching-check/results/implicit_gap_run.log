@@ -1,0 +1,88 @@
+Exception in thread Thread-8 (one):
+Traceback (most recent call last):
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpcore\_sync\connection_pool.py", line 216, in handle_request
+    raise exc from None
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpcore\_sync\connection_pool.py", line 196, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpcore\_sync\http11.py", line 143, in handle_request
+    raise exc
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpcore\_sync\http11.py", line 113, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpcore\_sync\http11.py", line 186, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpcore\_sync\http11.py", line 238, in _receive_event
+    raise RemoteProtocolError(msg)
+httpcore.RemoteProtocolError: Server disconnected without sending a response.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1038, in _bootstrap_inner
+    self.run()
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 975, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\divya\AppData\Roaming\Claude\scratch-workspaces\773c6606-e5f2-4fbf-9927-0758db1e32d7\0c07eec8-63c0-47d4-aa51-716d75d717ad\scratch-2026-12-01-fca360\repo\03-prompt-caching-check\implicit_gap.py", line 30, in one
+    r, _ = ic.ask(model, system, prompts.QUESTIONS[k % 10])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Roaming\Claude\scratch-workspaces\773c6606-e5f2-4fbf-9927-0758db1e32d7\0c07eec8-63c0-47d4-aa51-716d75d717ad\scratch-2026-12-01-fca360\repo\03-prompt-caching-check\implicit_cache.py", line 38, in ask
+    r = client.models.generate_content(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\google\genai\models.py", line 4799, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\google\genai\models.py", line 3775, in _generate_content
+    response_dict = self._api_client.request(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\google\genai\_api_client.py", line 726, in request
+    response = self._request(http_request, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\google\genai\_api_client.py", line 648, in _request
+    response = self._httpx_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\contextlib.py", line 155, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python311\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.RemoteProtocolError: Server disconnected without sending a response.
+{'model': 'gemini-2.5-flash', 'gap_s': 30, 'rep': 1, 'warm_hit_at': 6, 'probe_prompt_tokens': 5560, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:26:34+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 30, 'rep': 3, 'warm_hit_at': 6, 'probe_prompt_tokens': 5560, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:26:36+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 30, 'rep': 2, 'warm_hit_at': 6, 'probe_prompt_tokens': 5560, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:26:36+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 30, 'rep': 5, 'warm_hit_at': 6, 'probe_prompt_tokens': 5560, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:26:38+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 30, 'rep': 4, 'warm_hit_at': 6, 'probe_prompt_tokens': 5560, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:26:39+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 300, 'rep': 1, 'warm_hit_at': 6, 'probe_prompt_tokens': 5561, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:31:10+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 300, 'rep': 2, 'warm_hit_at': 6, 'probe_prompt_tokens': 5561, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:31:10+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 300, 'rep': 5, 'warm_hit_at': 6, 'probe_prompt_tokens': 5561, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:31:13+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 300, 'rep': 4, 'warm_hit_at': 6, 'probe_prompt_tokens': 5561, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:31:18+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 900, 'rep': 1, 'warm_hit_at': 6, 'probe_prompt_tokens': 5561, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:41:15+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 900, 'rep': 3, 'warm_hit_at': 6, 'probe_prompt_tokens': 5561, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:41:16+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 900, 'rep': 2, 'warm_hit_at': 6, 'probe_prompt_tokens': 5561, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:41:17+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 900, 'rep': 4, 'warm_hit_at': 6, 'probe_prompt_tokens': 5561, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:41:18+00:00'}
+{'model': 'gemini-2.5-flash', 'gap_s': 900, 'rep': 5, 'warm_hit_at': 6, 'probe_prompt_tokens': 5561, 'probe_cached_tokens': 0, 'done_utc': '2026-12-01T15:41:18+00:00'}
