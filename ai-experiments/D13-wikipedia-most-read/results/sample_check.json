@@ -1,0 +1,33 @@
+{
+ "failed_fetches": 0,
+ "listed_page_months_compared": 390,
+ "top_list_equals_agent_user": 390,
+ "once": {
+  "n": 30,
+  "median_share_of_year_in_busiest_month_pct": 31.2,
+  "n_busiest_month_has_over_half_of_year": 7,
+  "n_busiest_month_is_a_listed_month": 29,
+  "median_human_share_of_toplist_count_pct": 100.0,
+  "n_human_under_half_of_toplist_count": 0,
+  "median_peak_over_median_month": 6.07,
+  "n_with_median_month": 30,
+  "n_peak_over_median_ge_3": 23,
+  "n_peak_over_median_ge_2": 26,
+  "min_peak_over_median": 1.52,
+  "max_peak_over_median": 68.54
+ },
+ "steady": {
+  "n": 30,
+  "median_share_of_year_in_busiest_month_pct": 11.9,
+  "n_busiest_month_has_over_half_of_year": 0,
+  "n_busiest_month_is_a_listed_month": 30,
+  "median_human_share_of_toplist_count_pct": 100.0,
+  "n_human_under_half_of_toplist_count": 0,
+  "median_peak_over_median_month": 1.47,
+  "n_with_median_month": 30,
+  "n_peak_over_median_ge_3": 5,
+  "n_peak_over_median_ge_2": 9,
+  "min_peak_over_median": 1.06,
+  "max_peak_over_median": 10.01
+ }
+}

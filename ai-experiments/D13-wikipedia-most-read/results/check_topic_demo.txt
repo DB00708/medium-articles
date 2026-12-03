@@ -1,0 +1,6 @@
+months with data: 12 | busiest month: 8915672 | typical month (median): 503767
+busiest / typical = 17.7
+FLASH: ship within the month
+months with data: 12 | busiest month: 2267042 | typical month (median): 1506318
+busiest / typical = 1.5
+STEADY: take your time

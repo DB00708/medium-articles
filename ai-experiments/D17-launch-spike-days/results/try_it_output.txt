@@ -1,0 +1,3 @@
+GPT-4.5                      peak day  1 (2,096 views)  at >= half of peak for 1 days  halved +1 days  quarter +14 days
+GPT-4o                       peak day  1 (8,511 views)  at >= half of peak for 2 days  halved +2 days  quarter +11 days
+GPT-5                        peak day  1 (11,835 views)  at >= half of peak for 2 days  halved +2 days  quarter +6 days

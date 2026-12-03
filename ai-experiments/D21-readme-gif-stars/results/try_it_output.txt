@@ -1,0 +1,2 @@
+GIF in README  repos=24  median stars=415.5
+no GIF         repos=76  median stars=130.0

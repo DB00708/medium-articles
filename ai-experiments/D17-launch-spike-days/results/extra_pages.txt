@@ -1,0 +1,8 @@
+# Extra pages tried after the main run (run 3 Dec 2026). Day 0 = the date I chose: announcement or release date.
+# python3 -I try_it.py "OpenAI_o1" 2024-09-12 "Grok_(chatbot)" 2023-11-04 "Llama_(language_model)" 2023-02-24 "OpenAI_o3" 2024-12-20
+OpenAI_o1                    peak day 32 (932 views)  at >= half of peak for 46 days  halved +None days  quarter +None days
+Grok_(chatbot)               peak day 35 (3,105 views)  at >= half of peak for 6 days  halved +5 days  quarter +11 days
+Llama_(language_model)       peak day 20 (2 views)  at >= half of peak for 1 days  halved +5 days  quarter +5 days
+OpenAI_o3                    peak day  3 (7,865 views)  at >= half of peak for 6 days  halved +6 days  quarter +26 days
+# python3 -I try_it.py "GPT-4.5" 2025-02-27
+GPT-4.5                      peak day  1 (2,096 views)  at >= half of peak for 1 days  halved +1 days  quarter +14 days

@@ -1,0 +1,21 @@
+{
+ "distinct_pages": 5105,
+ "pages_in_1_month": 3041,
+ "once_in_jan_or_dec": 642,
+ "once_in_feb_to_nov": 2399,
+ "pct_once_feb_to_nov_of_all_pages": 47.0,
+ "pct_once_all": 59.6,
+ "superman_months_listed": 10,
+ "superman_months": [
+  1,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ]
+}

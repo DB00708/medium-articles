@@ -1,0 +1,3 @@
+Run during writing, same query as try_it.py but WITHOUT the created: month filter (100 repos tagged llm, 20+ stars, most recently updated):
+GIF in README  repos=16  median stars=797.5
+no GIF         repos=84  median stars=2119.0

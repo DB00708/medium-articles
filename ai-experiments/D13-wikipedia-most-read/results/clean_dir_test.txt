@@ -1,0 +1,7 @@
+Run in a fresh temp copy with python3 -I: analyse.py, check_sample.py (offline from raw/), check_topic.py Cleopatra, then diff of results/ against this folder.
+months with data: 12 | busiest month: 2267042 | typical month (median): 1506318
+busiest / typical = 1.5
+STEADY: take your time
+Only in /Users/apple/personal/medium-december/repo-v3/D13-wikipedia-most-read/results: check_topic_bad_title.txt
+Only in /Users/apple/personal/medium-december/repo-v3/D13-wikipedia-most-read/results: check_topic_demo.txt
+Note: the only differences are check_topic_demo.txt and check_topic_bad_title.txt (made by running check_topic.py by hand); summary.json, months_present.csv, example_superman.json, sample_check.json came out identical.
