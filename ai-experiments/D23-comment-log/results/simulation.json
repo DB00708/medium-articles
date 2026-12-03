@@ -1,0 +1,110 @@
+{
+ "model": {
+  "impressions_median": 250,
+  "impressions_sigma": 1.0,
+  "luck_gamma_shape": 2,
+  "reply_per_reaction": 0.1
+ },
+ "sims_per_cell": 400,
+ "bootstrap": 400,
+ "seed": 23,
+ "cells": [
+  {
+   "truth": "gap",
+   "per_style_comments": 10,
+   "impressions_per_style_expected": 4122,
+   "share_calling_a_clear_gap": 0.29,
+   "share_clear_and_right_way": 0.285,
+   "median_gap_range_width": 22.5,
+   "mean_share_of_comments_with_0_reactions_style_a": 0.212
+  },
+  {
+   "truth": "gap",
+   "per_style_comments": 20,
+   "impressions_per_style_expected": 8244,
+   "share_calling_a_clear_gap": 0.4225,
+   "share_clear_and_right_way": 0.4225,
+   "median_gap_range_width": 17.8,
+   "mean_share_of_comments_with_0_reactions_style_a": 0.215
+  },
+  {
+   "truth": "gap",
+   "per_style_comments": 40,
+   "impressions_per_style_expected": 16487,
+   "share_calling_a_clear_gap": 0.595,
+   "share_clear_and_right_way": 0.595,
+   "median_gap_range_width": 13.8,
+   "mean_share_of_comments_with_0_reactions_style_a": 0.216
+  },
+  {
+   "truth": "gap",
+   "per_style_comments": 80,
+   "impressions_per_style_expected": 32974,
+   "share_calling_a_clear_gap": 0.855,
+   "share_clear_and_right_way": 0.855,
+   "median_gap_range_width": 10.4,
+   "mean_share_of_comments_with_0_reactions_style_a": 0.215
+  },
+  {
+   "truth": "gap",
+   "per_style_comments": 160,
+   "impressions_per_style_expected": 65949,
+   "share_calling_a_clear_gap": 0.955,
+   "share_clear_and_right_way": 0.955,
+   "median_gap_range_width": 7.8,
+   "mean_share_of_comments_with_0_reactions_style_a": 0.215
+  },
+  {
+   "truth": "no_gap",
+   "per_style_comments": 10,
+   "impressions_per_style_expected": 4122,
+   "share_calling_a_clear_gap": 0.09,
+   "share_clear_and_right_way": 0.0525,
+   "median_gap_range_width": 21.8,
+   "mean_share_of_comments_with_0_reactions_style_a": 0.163
+  },
+  {
+   "truth": "no_gap",
+   "per_style_comments": 20,
+   "impressions_per_style_expected": 8244,
+   "share_calling_a_clear_gap": 0.0675,
+   "share_clear_and_right_way": 0.0325,
+   "median_gap_range_width": 18.0,
+   "mean_share_of_comments_with_0_reactions_style_a": 0.174
+  },
+  {
+   "truth": "no_gap",
+   "per_style_comments": 40,
+   "impressions_per_style_expected": 16487,
+   "share_calling_a_clear_gap": 0.085,
+   "share_clear_and_right_way": 0.0475,
+   "median_gap_range_width": 13.2,
+   "mean_share_of_comments_with_0_reactions_style_a": 0.164
+  },
+  {
+   "truth": "no_gap",
+   "per_style_comments": 80,
+   "impressions_per_style_expected": 32974,
+   "share_calling_a_clear_gap": 0.0675,
+   "share_clear_and_right_way": 0.025,
+   "median_gap_range_width": 10.2,
+   "mean_share_of_comments_with_0_reactions_style_a": 0.169
+  },
+  {
+   "truth": "no_gap",
+   "per_style_comments": 160,
+   "impressions_per_style_expected": 65949,
+   "share_calling_a_clear_gap": 0.0825,
+   "share_clear_and_right_way": 0.0425,
+   "median_gap_range_width": 7.4,
+   "mean_share_of_comments_with_0_reactions_style_a": 0.17
+  }
+ ],
+ "single_comment_rate_per_1000_true16": {
+  "p10": 0.0,
+  "p50": 12.658227848101266,
+  "p90": 35.714285714285715,
+  "max": 144.92753623188406,
+  "share_zero": 0.1682
+ }
+}

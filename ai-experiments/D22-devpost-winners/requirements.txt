@@ -1,0 +1,1 @@
+requests not needed; curl and python3 only. Charts: pillow.

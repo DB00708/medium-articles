@@ -1,0 +1,2 @@
+winners  projects checked= 3  with 5+ screenshots= 3
+others   projects checked=12  with 5+ screenshots= 5

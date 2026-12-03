@@ -1,0 +1,199 @@
+{
+ "pool": {
+  "projects": 6933,
+  "winners": 549,
+  "hackathons": 27
+ },
+ "n_winners": 182,
+ "n_non_winners": 182,
+ "n_hackathons": 26,
+ "shares": {
+  "video_first": {
+   "winners": 84.6,
+   "others": 72.5,
+   "gap_pp": 12.1
+  },
+  "any_video": {
+   "winners": 84.6,
+   "others": 72.5,
+   "gap_pp": 12.1
+  },
+  "image_first": {
+   "winners": 11.0,
+   "others": 13.7,
+   "gap_pp": -2.7
+  },
+  "no_media": {
+   "winners": 4.4,
+   "others": 13.7,
+   "gap_pp": -9.3
+  },
+  "tagline_digit": {
+   "winners": 25.8,
+   "others": 20.3,
+   "gap_pp": 5.5
+  },
+  "five_plus_images": {
+   "winners": 56.0,
+   "others": 34.6,
+   "gap_pp": 21.4
+  }
+ },
+ "medians": {
+  "n_images": {
+   "winners": 5.0,
+   "others": 3.0
+  },
+  "tagline_words": {
+   "winners": 26.0,
+   "others": 22.0
+  },
+  "story_words": {
+   "winners": 1021.5,
+   "others": 687.0
+  },
+  "built_with": {
+   "winners": 12.0,
+   "others": 9.0
+  },
+  "authors": {
+   "winners": 3.0,
+   "others": 2.0
+  }
+ },
+ "ci95": {
+  "video_first": [
+   4.6,
+   21.4
+  ],
+  "any_video": [
+   4.8,
+   21.3
+  ],
+  "image_first": [
+   -8.9,
+   2.6
+  ],
+  "no_media": [
+   -16.5,
+   -2.9
+  ],
+  "tagline_digit": [
+   -2.3,
+   13.5
+  ],
+  "five_plus_images": [
+   10.2,
+   32.6
+  ],
+  "n_images_median_gap": [
+   1.0,
+   3.0
+  ],
+  "tagline_words_median_gap": [
+   0,
+   6
+  ],
+  "story_words_median_gap": [
+   213.0,
+   502.0
+  ],
+  "built_with_median_gap": [
+   1.5,
+   6
+  ],
+  "authors_median_gap": [
+   0,
+   1
+  ]
+ },
+ "video_by_team": {
+  "1-2": {
+   "n_winners": 77,
+   "n_others": 101,
+   "any_video_winners": 89.6,
+   "any_video_others": 72.3
+  },
+  "3": {
+   "n_winners": 34,
+   "n_others": 34,
+   "any_video_winners": 85.3,
+   "any_video_others": 67.6
+  },
+  "4+": {
+   "n_winners": 70,
+   "n_others": 46,
+   "any_video_winners": 78.6,
+   "any_video_others": 76.1
+  }
+ },
+ "team_unknown": 2,
+ "hackathons_video_winners_ahead": {
+  "ahead": 9,
+  "tied": 16,
+  "behind": 1
+ },
+ "five_plus_by_team": {
+  "1-2": {
+   "winners": 63.6,
+   "others": 35.6
+  },
+  "3": {
+   "winners": 50.0,
+   "others": 29.4
+  },
+  "4+": {
+   "winners": 50.0,
+   "others": 37.0
+  }
+ },
+ "images_cut_check": {
+  "1": {
+   "winners": 84.6,
+   "others": 70.3
+  },
+  "3": {
+   "winners": 67.6,
+   "others": 54.9
+  },
+  "5": {
+   "winners": 56.0,
+   "others": 34.6
+  },
+  "8": {
+   "winners": 26.4,
+   "others": 17.0
+  }
+ },
+ "hackathons_images_median": {
+  "winners_higher": 19,
+  "tied": 2,
+  "winners_lower": 5
+ },
+ "video_and_5plus": {
+  "winners": 50.5,
+  "others": 28.6
+ },
+ "nothing_at_all": {
+  "winners": 8,
+  "others": 25
+ },
+ "five_plus_given_video": {
+  "winners": 59.7,
+  "others": 39.4
+ },
+ "screenshot_bins": {
+  "winners": {
+   "0": 15.4,
+   "1-4": 28.6,
+   "5-7": 29.7,
+   "8+": 26.4
+  },
+  "others": {
+   "0": 29.7,
+   "1-4": 35.7,
+   "5-7": 17.6,
+   "8+": 17.0
+  }
+ }
+}

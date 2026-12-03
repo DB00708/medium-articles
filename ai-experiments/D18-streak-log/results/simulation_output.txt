@@ -1,0 +1,6 @@
+schedule        median longest run  months with no miss  months with a 7+ run
+7 days a week                   31               100.0%                100.0%
+6 days in 7                     12                 0.9%                 95.5%
+5 days in 7                      7                 0.0%                 60.4%
+4 days in 7                      5                 0.0%                 21.0%
+every weekday (Mon to Fri) in Dec 2026: 23 days posted of 31, longest run 5

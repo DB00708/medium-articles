@@ -1,0 +1,9 @@
+your post: 1323 words in 30 paragraphs, median paragraph 43.5 words
+row                                 words (middle half)   paragraph words
+typical new post (any reactions)      387-1296   (med  713)     24-48.5 
+3 to 9 reactions                      654-1397   (med  934)   16.6-35.4 
+10 to 24 reactions                    663-1622   (med 1085)     19-37.5 
+25 to 99 reactions                    605-1552   (med 1004)     14-34.4 
+100 or more reactions                 693-1980   (med 1110)   15.1-32   
+words vs 100+ row: inside the middle half
+paragraphs vs 100+ row: longer than most

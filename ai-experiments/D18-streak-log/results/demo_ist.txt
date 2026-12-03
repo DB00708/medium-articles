@@ -1,0 +1,6 @@
+window: 2026-12-01 to 2026-12-31 (31 days), timezone as written
+posts: 31    days with a post: 26 of 31 (84%)
+longest streak: 9 days (2026-12-01 to 2026-12-09)
+current streak: 3 days
+missed days: 5  Dec 10, Dec 15, Dec 23, Dec 24, Dec 28
+posted every day: no, 5 days missed

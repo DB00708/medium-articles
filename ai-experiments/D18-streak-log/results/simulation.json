@@ -1,0 +1,39 @@
+{
+ "trials": 20000,
+ "days": 31,
+ "seed": 18,
+ "rows": [
+  {
+   "label": "7 days a week",
+   "p": 1.0,
+   "median_longest": 31.0,
+   "share_no_miss": 1.0,
+   "share_streak_7_plus": 1.0
+  },
+  {
+   "label": "6 days in 7",
+   "p": 0.8571,
+   "median_longest": 12.0,
+   "share_no_miss": 0.0085,
+   "share_streak_7_plus": 0.9555
+  },
+  {
+   "label": "5 days in 7",
+   "p": 0.7143,
+   "median_longest": 7.0,
+   "share_no_miss": 0.0001,
+   "share_streak_7_plus": 0.6037
+  },
+  {
+   "label": "4 days in 7",
+   "p": 0.5714,
+   "median_longest": 5.0,
+   "share_no_miss": 0.0,
+   "share_streak_7_plus": 0.2101
+  }
+ ],
+ "weekday_schedule": {
+  "days_posted": 23,
+  "longest": 5
+ }
+}

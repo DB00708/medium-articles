@@ -1,0 +1,5 @@
+group,hours_utc,half,n,pct10
+top6_from_first_half,00 16 18 20 21 23,first (used to pick),6329,9.18
+top6_from_first_half,00 16 18 20 21 23,second (never seen),5303,9.58
+bottom6_from_first_half,07 08 09 10 11 13,first (used to pick),5617,6.18
+bottom6_from_first_half,07 08 09 10 11 13,second (never seen),5252,6.44
