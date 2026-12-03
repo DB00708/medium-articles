@@ -1,0 +1,1 @@
+API hit count, summed over 322 one-day slices: 326952

@@ -1,0 +1,3 @@
+window: 180 days ending 14 days ago
+medium.com             stories    1566   reached 10+ points:     86  (5.5%)   with 1 point: 31.6%
+all stories            stories  179169   reached 10+ points:  26667  (14.9%)

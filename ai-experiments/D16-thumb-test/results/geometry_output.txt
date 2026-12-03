@@ -1,0 +1,3 @@
+[{"size": "1200x628", "width_cut_pct": 21.5, "shrink": 7.6}, {"size": "1280x720", "width_cut_pct": 15.6, "shrink": 8.7}, {"size": "1920x1080", "width_cut_pct": 15.6, "shrink": 13.1}, {"size": "1800x945", "width_cut_pct": 21.2, "shrink": 11.4}, {"size": "2000x1000", "width_cut_pct": 25.0, "shrink": 12.1}]
+[{"band_px_on_canvas": 36, "px_at_card": 3.1}, {"band_px_on_canvas": 60, "px_at_card": 5.2}, {"band_px_on_canvas": 91, "px_at_card": 8.0}, {"band_px_on_canvas": 120, "px_at_card": 10.5}, {"band_px_on_canvas": 200, "px_at_card": 17.5}]
+band needed 91

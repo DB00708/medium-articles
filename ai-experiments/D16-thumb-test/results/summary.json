@@ -1,0 +1,109 @@
+{
+ "card_w": 124,
+ "ratio": 1.5,
+ "need_px": 8,
+ "geometry": [
+  {
+   "size": "1200x628",
+   "width_cut_pct": 21.5,
+   "shrink": 7.6
+  },
+  {
+   "size": "1280x720",
+   "width_cut_pct": 15.6,
+   "shrink": 8.7
+  },
+  {
+   "size": "1920x1080",
+   "width_cut_pct": 15.6,
+   "shrink": 13.1
+  },
+  {
+   "size": "1800x945",
+   "width_cut_pct": 21.2,
+   "shrink": 11.4
+  },
+  {
+   "size": "2000x1000",
+   "width_cut_pct": 25.0,
+   "shrink": 12.1
+  }
+ ],
+ "fonts_on_1800x945": [
+  {
+   "band_px_on_canvas": 36,
+   "px_at_card": 3.1
+  },
+  {
+   "band_px_on_canvas": 60,
+   "px_at_card": 5.2
+  },
+  {
+   "band_px_on_canvas": 91,
+   "px_at_card": 8.0
+  },
+  {
+   "band_px_on_canvas": 120,
+   "px_at_card": 10.5
+  },
+  {
+   "band_px_on_canvas": 200,
+   "px_at_card": 17.5
+  }
+ ],
+ "band_needed_on_1800x945": 91,
+ "demo": [
+  {
+   "image": "demo1_banner.png",
+   "size": "1800x945",
+   "crop_x": [
+    191,
+    1609
+   ],
+   "width_cut_pct": 21.2,
+   "shrink": 11.4,
+   "ink_cut_pct": 21.4,
+   "thinnest_band_px_at_card": 3.0,
+   "text_readable": false
+  },
+  {
+   "image": "demo2_edges.png",
+   "size": "1800x945",
+   "crop_x": [
+    191,
+    1609
+   ],
+   "width_cut_pct": 21.2,
+   "shrink": 11.4,
+   "ink_cut_pct": 26.7,
+   "thinnest_band_px_at_card": 22.0,
+   "text_readable": true
+  },
+  {
+   "image": "demo3_tiny.png",
+   "size": "1200x628",
+   "crop_x": [
+    129,
+    1071
+   ],
+   "width_cut_pct": 21.5,
+   "shrink": 7.6,
+   "ink_cut_pct": 11.5,
+   "thinnest_band_px_at_card": 3.0,
+   "text_readable": false
+  },
+  {
+   "image": "demo4_fixed.png",
+   "size": "1800x945",
+   "crop_x": [
+    191,
+    1609
+   ],
+   "width_cut_pct": 21.2,
+   "shrink": 11.4,
+   "ink_cut_pct": 0.0,
+   "thinnest_band_px_at_card": 12.2,
+   "text_readable": true
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+demo1_banner
+cut off: 21.4% of the ink | thinnest band: 3.0 px at 124 px wide (want 8+)
+demo2_edges
+cut off: 26.7% of the ink | thinnest band: 22.0 px at 124 px wide (want 8+)
+demo3_tiny
+cut off: 11.5% of the ink | thinnest band: 3.0 px at 124 px wide (want 8+)
+demo4_fixed
+cut off: 0.0% of the ink | thinnest band: 12.2 px at 124 px wide (want 8+)

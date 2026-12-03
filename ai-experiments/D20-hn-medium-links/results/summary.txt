@@ -1,0 +1,52 @@
+n linked stories 311976, from 1767225603 to 1795046337 (unix); days 322
+Medium links 2729 (0.87% of linked stories); Substack links 8596; all other 309247
+Medium             n=  2729  median pts 2  10+ pts 6.2% [5.3, 7.2]  100+ pts 1.06%  median comments 0
+Substack           n=  8596  median pts 2  10+ pts 9.0% [8.4, 9.7]  100+ pts 1.99%  median comments 0
+All other links    n=309247  median pts 3  10+ pts 14.8% [14.7, 14.9]  100+ pts 4.46%  median comments 0
+All linked stories n=311976  median pts 3  10+ pts 14.7% [14.6, 14.9]  100+ pts 4.43%  median comments 0
+
+Blogging platforms counted: substack.com, github.io, wordpress.com, blogspot.com, bearblog.dev, ghost.io, dev.to, write.as, mataroa.blog, tumblr.com, hashnode.dev, notion.site, livejournal.com, micro.blog
+Medium                             n=  2729  10+ pts 6.2% [5.3, 7.2]  100+ pts 1.06%  median pts 2
+Other blogging platforms           n= 16401  10+ pts 12.3% [11.8, 12.8]  100+ pts 3.78%  median pts 2
+Small sites (5 or fewer stories)   n=111312  10+ pts 12.5% [12.3, 12.7]  100+ pts 4.38%  median pts 2
+
+Same-day check: Medium posts that reached 10+: 169. Expected if Medium links did as well as other links on the same days: 406.2 (14.9%)
+Shuffle test (2000 shuffles within each day): Medium count at or below the observed 169 in 0 of 2000 shuffles; shuffled min 335, max 470
+Show HN      Medium n=57  10+ 5.3%   Other n=42386  10+ 8.0%
+not Show HN  Medium n=2672  10+ 6.2%   Other n=266861  10+ 15.9%
+
+first half  Medium n=1343  10+ 7.2% [6.0, 8.7]   Other n=155762  10+ 14.5%
+second half Medium n=1386  10+ 5.2% [4.1, 6.5]   Other n=153485  10+ 15.1%
+
+30-day block  1  Medium n= 284  10+ 10.9%   Other n=28233  10+ 15.3%  Medium share 1.00%
+30-day block  2  Medium n= 261  10+ 3.4%   Other n=31629  10+ 13.1%  Medium share 0.82%
+30-day block  3  Medium n= 250  10+ 6.0%   Other n=31053  10+ 14.2%  Medium share 0.80%
+30-day block  4  Medium n= 202  10+ 6.9%   Other n=27945  10+ 14.9%  Medium share 0.72%
+30-day block  5  Medium n= 240  10+ 6.7%   Other n=26557  10+ 15.2%  Medium share 0.90%
+30-day block  6  Medium n= 294  10+ 9.2%   Other n=27895  10+ 15.1%  Medium share 1.04%
+30-day block  7  Medium n= 294  10+ 4.8%   Other n=28700  10+ 16.7%  Medium share 1.01%
+30-day block  8  Medium n= 251  10+ 4.0%   Other n=28325  10+ 16.1%  Medium share 0.88%
+30-day block  9  Medium n= 285  10+ 6.7%   Other n=27833  10+ 14.6%  Medium share 1.01%
+30-day block 10  Medium n= 228  10+ 3.5%   Other n=29372  10+ 13.8%  Medium share 0.77%
+30-day block 11  Medium n= 140  10+ 4.3%   Other n=21705  10+ 13.9%  Medium share 0.64%
+
+Hosts with 200+ linked stories: 95. Medium rank by 10+ rate: 90 of 95 (1 = best)
+  404media.co            n=   458  10+ 42.6%  median 7
+  techdirt.com           n=   238  10+ 41.6%  median 7
+  eff.org                n=   303  10+ 38.0%  median 7
+  anthropic.com          n=   401  10+ 32.9%  median 4
+  nbcnews.com            n=   291  10+ 32.6%  median 5
+  nytimes.com            n=  3655  10+ 20.2%  median 4
+  arxiv.org              n=  3279  10+ 9.8%  median 2
+  github.com             n= 35718  10+ 9.2%  median 2
+  substack.com           n=   232  10+ 6.5%  median 2
+  medium.com             n=  2225  10+ 5.2%  median 2
+
+Medium links on medium.com itself: 2225; on a name.medium.com address: 504
+medium.com n=2225 10+ 5.2%;  name.medium.com n=504 10+ 10.7%
+Medium links stuck at 1 point or less: 32.2%; other links: 22.8%
+
+Medium below the all-other rate in 11 of 11 30-day blocks
+Medium stories with 100+ points: 29 of 2729 (1.06%, about 1 in 94); other blogging platforms: 1 in 26
+Medium 10+ points: about 1 in 16; other blogging platforms: about 1 in 8; all other links: about 1 in 7
+Medium links per day: 8.5

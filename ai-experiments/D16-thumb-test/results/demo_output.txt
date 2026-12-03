@@ -1,0 +1,12 @@
+{"image": "demo1_banner.png", "size": "1800x945", "crop_x": [191, 1609], "width_cut_pct": 21.2, "shrink": 11.4, "ink_cut_pct": 21.4, "thinnest_band_px_at_card": 3.0, "text_readable": false}
+  cut off at the sides: 21.2% of width, 21.4% of the ink; shrunk 11.4x
+  thinnest ink band at card size: 3.0 px -> TOO SMALL (need 8 px)
+{"image": "demo2_edges.png", "size": "1800x945", "crop_x": [191, 1609], "width_cut_pct": 21.2, "shrink": 11.4, "ink_cut_pct": 26.7, "thinnest_band_px_at_card": 22.0, "text_readable": true}
+  cut off at the sides: 21.2% of width, 26.7% of the ink; shrunk 11.4x
+  thinnest ink band at card size: 22.0 px -> ok
+{"image": "demo3_tiny.png", "size": "1200x628", "crop_x": [129, 1071], "width_cut_pct": 21.5, "shrink": 7.6, "ink_cut_pct": 11.5, "thinnest_band_px_at_card": 3.0, "text_readable": false}
+  cut off at the sides: 21.5% of width, 11.5% of the ink; shrunk 7.6x
+  thinnest ink band at card size: 3.0 px -> TOO SMALL (need 8 px)
+{"image": "demo4_fixed.png", "size": "1800x945", "crop_x": [191, 1609], "width_cut_pct": 21.2, "shrink": 11.4, "ink_cut_pct": 0.0, "thinnest_band_px_at_card": 12.2, "text_readable": true}
+  cut off at the sides: 21.2% of width, 0.0% of the ink; shrunk 11.4x
+  thinnest ink band at card size: 12.2 px -> ok

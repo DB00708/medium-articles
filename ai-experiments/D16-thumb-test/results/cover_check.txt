@@ -1,0 +1,15 @@
+
+IMG-1-thumbnail-v7.png
+  size 1800x945 aspect 1.905  crop x 191..1609 -> 124x83
+  colours>3%: 3  [('#0f3b3a', 0.815), ('#e9f5f2', 0.085), ('#e8794b', 0.063)]
+  contrast ratio 12.27  content bbox [238, 250, 1570, 700] safe x [191, 1608]
+  focal groups@124 2  min element h@124 20 px (text guess)  thinnest band 450 px full-res
+  words on image: 3  jargon hits: []
+  PASS  G_contrast>=4.5
+  PASS  G_inside_safe_box
+  PASS  G_focal_groups<=3
+  PASS  G_no_tiny_text(min>=8px@124 and no band <75px full-res)
+  PASS  G_size_ok(>=1400w,aspect1.5-2.0)
+  PASS  G_words<=6
+  PASS  G_no_jargon_or_code_symbols
+  PASS  G_no_own_view_stats
