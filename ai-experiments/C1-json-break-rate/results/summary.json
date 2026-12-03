@@ -1,0 +1,266 @@
+{
+ "models": {
+  "gemini-2.5-flash-lite": {
+   "n": 15,
+   "clean": 0,
+   "fenced": 15,
+   "prose": 0,
+   "broken": 0,
+   "bare_json_loads_fails": 15,
+   "bare_break_rate": 1.0,
+   "bare_break_ci95": [
+    0.796,
+    1
+   ],
+   "unparseable_even_after_cleanup": 0,
+   "unparseable_ci95": [
+    0,
+    0.204
+   ],
+   "parsed_but_content_wrong": 0,
+   "truncated": 0,
+   "median_seconds": 0.62,
+   "median_output_tokens": 46,
+   "median_thought_tokens": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "n": 15,
+   "clean": 14,
+   "fenced": 1,
+   "prose": 0,
+   "broken": 0,
+   "bare_json_loads_fails": 1,
+   "bare_break_rate": 0.067,
+   "bare_break_ci95": [
+    0.012,
+    0.298
+   ],
+   "unparseable_even_after_cleanup": 0,
+   "unparseable_ci95": [
+    0,
+    0.204
+   ],
+   "parsed_but_content_wrong": 0,
+   "truncated": 0,
+   "median_seconds": 0.65,
+   "median_output_tokens": 41,
+   "median_thought_tokens": 0
+  },
+  "gemini-3.6-flash": {
+   "n": 15,
+   "clean": 14,
+   "fenced": 1,
+   "prose": 0,
+   "broken": 0,
+   "bare_json_loads_fails": 1,
+   "bare_break_rate": 0.067,
+   "bare_break_ci95": [
+    0.012,
+    0.298
+   ],
+   "unparseable_even_after_cleanup": 0,
+   "unparseable_ci95": [
+    0,
+    0.204
+   ],
+   "parsed_but_content_wrong": 0,
+   "truncated": 0,
+   "median_seconds": 3.11,
+   "median_output_tokens": 41,
+   "median_thought_tokens": 371
+  },
+  "gemini-3.8-flash": {
+   "n": 15,
+   "clean": 15,
+   "fenced": 0,
+   "prose": 0,
+   "broken": 0,
+   "bare_json_loads_fails": 0,
+   "bare_break_rate": 0.0,
+   "bare_break_ci95": [
+    0,
+    0.204
+   ],
+   "unparseable_even_after_cleanup": 0,
+   "unparseable_ci95": [
+    0,
+    0.204
+   ],
+   "parsed_but_content_wrong": 0,
+   "truncated": 0,
+   "median_seconds": 3.95,
+   "median_output_tokens": 41,
+   "median_thought_tokens": 282
+  }
+ },
+ "by_group": {
+  "gemini-2.5-flash-lite": {
+   "flat": 5,
+   "tricky": 5,
+   "big": 5
+  },
+  "gemini-3.5-flash-lite": {
+   "flat": 1,
+   "tricky": 0,
+   "big": 0
+  },
+  "gemini-3.6-flash": {
+   "flat": 0,
+   "tricky": 1,
+   "big": 0
+  },
+  "gemini-3.8-flash": {
+   "flat": 0,
+   "tricky": 0,
+   "big": 0
+  }
+ },
+ "pooled": {
+  "n": 60,
+  "clean": 43,
+  "fenced": 17,
+  "prose": 0,
+  "broken": 0,
+  "bare_json_loads_fails": 17,
+  "bare_break_rate": 0.283,
+  "bare_break_ci95": [
+   0.185,
+   0.408
+  ],
+  "unparseable_even_after_cleanup": 0,
+  "unparseable_ci95": [
+   0,
+   0.06
+  ],
+  "parsed_but_content_wrong": 0,
+  "truncated": 0,
+  "median_seconds": 1.63,
+  "median_output_tokens": 41.5,
+  "median_thought_tokens": 96.0
+ },
+ "calls_ok": 60,
+ "calls_error": 0,
+ "total_attempts": 60,
+ "http_429": 0,
+ "failures": [
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "f1",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "f2",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "f3",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "f4",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "prompt": "f4",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "f5",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "t1",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "prompt": "t1",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "t2",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "t3",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "t4",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "t5",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "b1",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "b2",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "b3",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "b4",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "prompt": "b5",
+   "kind": "fenced",
+   "content_ok": true,
+   "finish": "FinishReason.STOP"
+  }
+ ]
+}

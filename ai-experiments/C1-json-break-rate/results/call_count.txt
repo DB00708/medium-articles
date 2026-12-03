@@ -1,0 +1,1 @@
+generation attempts: 60 (4 models x 15 prompts), 60 OK rows, 0 errors, 0 HTTP 429. Run 2026-12-03 on this Mac. Probe calls: 0.
