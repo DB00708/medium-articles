@@ -17,6 +17,7 @@ python3 -I title_check.py --csv      # adds the flag table as CSV
 - `results/demo_output.txt`: exact output of `python3 -I title_check.py`.
 - `results/flag_table.csv`: the flag table (from `--csv`).
 - `results/your_title_example.txt`: output for one synthetic title.
+- `group_adjusted.py` + `results/group_adjusted.txt`: each post's claps divided by its own group's median; with a number 0.99, without 1.06 (46% gap before, 6% after). Needs `winners_features.json` beside it.
 - `results/clean_dir_test.txt`: proof it runs from a clean temp directory with `python3 -I`.
 - `make_charts.py` (in `articles-v3/img/B14/`): builds the charts from the same data.
 

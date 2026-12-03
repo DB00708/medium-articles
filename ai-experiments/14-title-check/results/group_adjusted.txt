@@ -1,0 +1,4 @@
+median of claps / own-group median, with a number: 0.99
+median of claps / own-group median, no number:     1.06
+gap before adjusting: 46% fewer claps with a number
+gap after adjusting:  6% lower with a number
