@@ -13,7 +13,7 @@ python3 -I title_check.py --csv      # adds the flag table as CSV
 
 ## Files
 - `title_check.py`: the tool. Edit `RIVALS`, `LAUNCH`, `SHORT_AT`, `LONG_AT` at the top.
-- `winners_features.json`: one row per study article (48 rows, 47 with claps): topic group, claps as displayed ("13.2K" read as 13,200), title length, and the six yes/no flags. No titles, no authors, no links. Built from `research/winners/*.json` in Dec 2026.
+- `winners_features.json`: one row per study article (48 rows, 47 with claps): topic group, published_year (all 48 filled: 45 from 2026, one each from 2023, 2024 and 2025), claps as displayed ("13.2K" read as 13,200), title length, and the six yes/no flags. No titles, no authors, no links. Built from `research/winners/*.json` in Dec 2026.
 - `results/demo_output.txt`: exact output of `python3 -I title_check.py`.
 - `results/flag_table.csv`: the flag table (from `--csv`).
 - `results/your_title_example.txt`: output for one synthetic title.
@@ -26,4 +26,4 @@ python3 -I title_check.py --csv      # adds the flag table as CSV
 - Our own posts: no control group yet.
 - Reach, publication, author fame, topic timing. The topic groups differ by 50x in median claps (113 to 5,500), which muddies every overall flag.
 - The rival/launch word list is hand-made and will miss some names.
-- How the 48 were picked: 12 per topic group (mostly top posts plus a few from smaller writers); posts span 2023 to 2026, so claps are not age-comparable; 8 posts have under 150 claps (all in the inference group). Medians are rounded half up.
+- How the 48 were picked: 12 per topic group (mostly top posts plus a few from smaller writers); 45 of 48 posts are from 2026 and 3 are older (2023 to 2025), so claps are not age-comparable; 8 posts have under 150 claps (all in the inference group). Medians are rounded half up.

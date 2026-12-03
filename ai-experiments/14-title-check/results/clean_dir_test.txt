@@ -2,3 +2,4 @@ clean dir: ok, exit 0
 title_check.py
 winners_features.json
 ran: python3 -I title_check.py from a fresh temp directory holding only title_check.py and winners_features.json (Python 3.14.0)
+re-run 3 Dec after adding published_year: title_check.py and group_adjusted.py outputs from a clean folder equal results/demo_output.txt and results/group_adjusted.txt (diff empty)

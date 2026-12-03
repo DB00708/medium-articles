@@ -10,7 +10,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -23,7 +24,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -36,7 +38,8 @@
    "you / I / my": true,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -49,7 +52,8 @@
    "you / I / my": true,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -62,7 +66,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -75,7 +80,8 @@
    "you / I / my": true,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -88,7 +94,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -101,7 +108,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -114,7 +122,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -127,7 +136,8 @@
    "you / I / my": true,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -140,7 +150,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "agents-rag-prompting-practical",
@@ -153,7 +164,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": true
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -166,7 +178,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -179,7 +192,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -192,7 +206,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -205,7 +220,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -218,7 +234,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -231,7 +248,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -244,7 +262,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -257,7 +276,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -270,7 +290,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -283,7 +304,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -296,7 +318,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "ai-news-opinion-careers",
@@ -309,7 +332,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -322,7 +346,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2023
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -335,7 +360,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2024
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -348,7 +374,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -361,7 +388,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2025
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -374,7 +402,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -387,7 +416,8 @@
    "you / I / my": true,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -400,7 +430,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -413,7 +444,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": true
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -426,7 +458,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -439,7 +472,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -452,7 +486,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "inference-mlops-cost-engineering",
@@ -465,7 +500,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -478,7 +514,8 @@
    "you / I / my": true,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -491,7 +528,8 @@
    "you / I / my": true,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -504,7 +542,8 @@
    "you / I / my": false,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -517,7 +556,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -530,7 +570,8 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -543,7 +584,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -556,7 +598,8 @@
    "you / I / my": true,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -569,7 +612,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -582,7 +626,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -595,7 +640,8 @@
    "you / I / my": true,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -608,7 +654,8 @@
    "you / I / my": false,
    "named rival or launch": true,
    "question mark": false
-  }
+  },
+  "published_year": 2026
  },
  {
   "category": "llm-chatgpt-genai-explainers",
@@ -621,6 +668,7 @@
    "you / I / my": true,
    "named rival or launch": false,
    "question mark": true
-  }
+  },
+  "published_year": 2026
  }
 ]
