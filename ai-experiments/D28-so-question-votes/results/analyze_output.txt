@@ -1,0 +1,367 @@
+{
+ "n": 3200,
+ "days": [
+  "2024-06-03",
+  "2024-06-10",
+  "2024-06-17",
+  "2024-06-24"
+ ],
+ "overall": {
+  "median": 0.0,
+  "mean": 0.494,
+  "pct_zero_or_less": 62.7,
+  "pct_1plus": 37.3,
+  "pct_3plus": 4.8,
+  "max": 69,
+  "min": -8,
+  "top10pct_share_of_positive_votes": 52.4
+ },
+ "title_words": {
+  "3-6": {
+   "n": 529,
+   "median": 0,
+   "mean": 0.393,
+   "pct_score_1plus": 34.6,
+   "pct_score_3plus": 4.0
+  },
+  "7-9": {
+   "n": 977,
+   "median": 0,
+   "mean": 0.459,
+   "pct_score_1plus": 38.5,
+   "pct_score_3plus": 4.3
+  },
+  "10-12": {
+   "n": 840,
+   "median": 0.0,
+   "mean": 0.623,
+   "pct_score_1plus": 40.0,
+   "pct_score_3plus": 4.9
+  },
+  "13+": {
+   "n": 854,
+   "median": 0.0,
+   "mean": 0.47,
+   "pct_score_1plus": 35.1,
+   "pct_score_3plus": 5.7
+  }
+ },
+ "body_words": {
+  "under 50": {
+   "n": 487,
+   "median": 0,
+   "mean": 0.417,
+   "pct_score_1plus": 32.6,
+   "pct_score_3plus": 3.5
+  },
+  "50-99": {
+   "n": 1238,
+   "median": 0.0,
+   "mean": 0.42,
+   "pct_score_1plus": 36.3,
+   "pct_score_3plus": 3.8
+  },
+  "100-199": {
+   "n": 1143,
+   "median": 0,
+   "mean": 0.575,
+   "pct_score_1plus": 38.9,
+   "pct_score_3plus": 5.9
+  },
+  "200+": {
+   "n": 332,
+   "median": 0.0,
+   "mean": 0.602,
+   "pct_score_1plus": 42.5,
+   "pct_score_3plus": 6.3
+  }
+ },
+ "code": {
+  "no code block": {
+   "n": 728,
+   "median": 0.0,
+   "mean": 0.515,
+   "pct_score_1plus": 34.3,
+   "pct_score_3plus": 4.3
+  },
+  "1 block": {
+   "n": 1033,
+   "median": 0,
+   "mean": 0.479,
+   "pct_score_1plus": 37.9,
+   "pct_score_3plus": 4.5
+  },
+  "2 blocks": {
+   "n": 706,
+   "median": 0.0,
+   "mean": 0.47,
+   "pct_score_1plus": 37.4,
+   "pct_score_3plus": 5.2
+  },
+  "3+ blocks": {
+   "n": 733,
+   "median": 0,
+   "mean": 0.516,
+   "pct_score_1plus": 39.4,
+   "pct_score_3plus": 5.2
+  }
+ },
+ "image": {
+  "no image": {
+   "n": 2767,
+   "median": 0,
+   "mean": 0.439,
+   "pct_score_1plus": 36.6,
+   "pct_score_3plus": 4.2
+  },
+  "has image": {
+   "n": 433,
+   "median": 0,
+   "mean": 0.845,
+   "pct_score_1plus": 42.3,
+   "pct_score_3plus": 8.3
+  }
+ },
+ "question_mark": {
+  "no ? in title": {
+   "n": 2504,
+   "median": 0.0,
+   "mean": 0.48,
+   "pct_score_1plus": 36.5,
+   "pct_score_3plus": 4.5
+  },
+  "title ends in ?": {
+   "n": 696,
+   "median": 0.0,
+   "mean": 0.542,
+   "pct_score_1plus": 40.5,
+   "pct_score_3plus": 5.7
+  }
+ },
+ "tags": {
+  "1-2 tags": {
+   "n": 1096,
+   "median": 0.0,
+   "mean": 0.381,
+   "pct_score_1plus": 33.5,
+   "pct_score_3plus": 4.0
+  },
+  "3 tags": {
+   "n": 886,
+   "median": 0.0,
+   "mean": 0.495,
+   "pct_score_1plus": 37.8,
+   "pct_score_3plus": 5.3
+  },
+  "4-5 tags": {
+   "n": 1218,
+   "median": 0.0,
+   "mean": 0.594,
+   "pct_score_1plus": 40.5,
+   "pct_score_3plus": 5.1
+  }
+ },
+ "image_within_code": {
+  "no code": {
+   "no image": {
+    "n": 593,
+    "median": 0,
+    "mean": 0.369,
+    "pct_score_1plus": 33.1,
+    "pct_score_3plus": 3.2
+   },
+   "has image": {
+    "n": 135,
+    "median": 0,
+    "mean": 1.156,
+    "pct_score_1plus": 40.0,
+    "pct_score_3plus": 8.9
+   }
+  },
+  "code": {
+   "no image": {
+    "n": 2174,
+    "median": 0.0,
+    "mean": 0.458,
+    "pct_score_1plus": 37.5,
+    "pct_score_3plus": 4.5
+   },
+   "has image": {
+    "n": 298,
+    "median": 0.0,
+    "mean": 0.705,
+    "pct_score_1plus": 43.3,
+    "pct_score_3plus": 8.1
+   }
+  }
+ },
+ "code_within_body": {
+  "under 100 words": {
+   "no code": {
+    "n": 383,
+    "median": 0,
+    "mean": 0.501,
+    "pct_score_1plus": 32.4,
+    "pct_score_3plus": 3.9
+   },
+   "code": {
+    "n": 1342,
+    "median": 0.0,
+    "mean": 0.396,
+    "pct_score_1plus": 36.1,
+    "pct_score_3plus": 3.7
+   }
+  },
+  "100+ words": {
+   "no code": {
+    "n": 345,
+    "median": 0,
+    "mean": 0.53,
+    "pct_score_1plus": 36.5,
+    "pct_score_3plus": 4.6
+   },
+   "code": {
+    "n": 1130,
+    "median": 0.0,
+    "mean": 0.596,
+    "pct_score_1plus": 40.7,
+    "pct_score_3plus": 6.5
+   }
+  }
+ },
+ "ci_mean_gap": {
+  "code_minus_nocode": [
+   -0.292,
+   0.153
+  ],
+  "image_minus_noimage": [
+   0.107,
+   0.814
+  ],
+  "body200_minus_under50": [
+   -0.22,
+   0.451
+  ],
+  "title13_minus_3to6": [
+   -0.06,
+   0.219
+  ],
+  "qmark_minus_none": [
+   -0.068,
+   0.184
+  ]
+ },
+ "ci_pct_gap_image": {
+  "3plus": [
+   1.5,
+   6.9
+  ],
+  "1plus": [
+   0.8,
+   10.7
+  ]
+ },
+ "ci_pct_gap_code": {
+  "3plus": [
+   -1.0,
+   2.4
+  ],
+  "1plus": [
+   0.1,
+   7.7
+  ]
+ },
+ "ci_pct_gap_body200": {
+  "3plus": [
+   -0.2,
+   6.1
+  ]
+ },
+ "image_by_day_pct_3plus": {
+  "2024-06-03": [
+   5.0,
+   8.8
+  ],
+  "2024-06-10": [
+   4.3,
+   10.2
+  ],
+  "2024-06-17": [
+   4.6,
+   6.8
+  ],
+  "2024-06-24": [
+   3.0,
+   7.3
+  ]
+ },
+ "image_share_of_questions_pct": 13.5,
+ "score_buckets_pct": {
+  "0 or below": 62.7,
+  "1-2": 32.6,
+  "3-9": 4.7,
+  "10+": 0.1
+ },
+ "gap_3plus_pts": {
+  "image vs none": {
+   "gap": 4.1,
+   "ci95": [
+    1.4,
+    6.8
+   ],
+   "n_a": 433,
+   "n_b": 2767
+  },
+  "200+ words vs under 50": {
+   "gap": 2.8,
+   "ci95": [
+    -0.1,
+    6.1
+   ],
+   "n_a": 332,
+   "n_b": 487
+  },
+  "13+ title words vs 3-6": {
+   "gap": 1.8,
+   "ci95": [
+    -0.6,
+    4.2
+   ],
+   "n_a": 854,
+   "n_b": 529
+  },
+  "code block vs none": {
+   "gap": 0.7,
+   "ci95": [
+    -1.1,
+    2.3
+   ],
+   "n_a": 2472,
+   "n_b": 728
+  },
+  "title ends in ? vs not": {
+   "gap": 1.2,
+   "ci95": [
+    -0.6,
+    3.3
+   ],
+   "n_a": 696,
+   "n_b": 2504
+  },
+  "4-5 tags vs 1-2": {
+   "gap": 1.1,
+   "ci95": [
+    -0.5,
+    2.7
+   ],
+   "n_a": 1218,
+   "n_b": 1096
+  }
+ },
+ "per_day_pct_1plus": {
+  "2024-06-03": 38.8,
+  "2024-06-10": 40.9,
+  "2024-06-17": 38.4,
+  "2024-06-24": 31.4
+ }
+}

@@ -1,0 +1,24 @@
+$ python3 -I where_am_i.py devto 3
+Dev.to reactions, 16,749 posts in 8 tags, 14+ days old
+3 reactions: at least 2 was reached by 4.6% of posts (1 in 22); at least 5 by only 2.3% (1 in 44).
+Cannot know: your audience size, or why a post did well.
+$ python3 -I where_am_i.py showhn 12
+Show HN points, 6,842 posts, 14+ days old
+12 points: at least 10 was reached by 6.8% of posts (1 in 15); at least 50 by only 2.7% (1 in 37).
+Cannot know: your audience size, or why a post did well.
+$ python3 -I where_am_i.py devto 0
+Dev.to reactions, 16,749 posts in 8 tags, 14+ days old
+0 reactions: below the lowest bar (1). You are in the biggest pile: 85 in 100 posts got no reaction at all.
+Cannot know: your audience size, or why a post did well.
+$ python3 -I where_am_i.py showhn 1
+Show HN points, 6,842 posts, 14+ days old
+1 point: below the lowest bar (2). You are in the biggest pile: 85 in 100 posts got 4 points or fewer.
+Cannot know: your audience size, or why a post did well.
+$ python3 -I where_am_i.py showhn 3
+Show HN points, 6,842 posts, 14+ days old
+3 points: at least 2 was reached by 57.5% of posts (1 in 2); at least 5 by only 14.5% (1 in 7).
+Cannot know: your audience size, or why a post did well.
+$ python3 -I where_am_i.py devto 25
+Dev.to reactions, 16,749 posts in 8 tags, 14+ days old
+25 reactions: at least 20 was reached by 0.19% of posts (1 in 540).
+Cannot know: your audience size, or why a post did well.

@@ -1,0 +1,2 @@
+5115 new 'llm' repos created 2026-11-01 to 2026-11-07
+177 of them (3.5%) have at least 10 stars, so about 97% have fewer

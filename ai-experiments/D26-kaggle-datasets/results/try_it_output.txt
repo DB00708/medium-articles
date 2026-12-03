@@ -1,0 +1,3 @@
+ranks 1-100        datasets=100  median votes=2348  median notebooks=858  with 20+ notebooks=99
+ranks 9,001-9,100  datasets=100  median votes=46  median notebooks=4.5  with 20+ notebooks=6
+12 notebooks is at or above 82 of the 100 datasets near rank 9,000

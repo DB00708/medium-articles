@@ -1,0 +1,118 @@
+{
+ "fetched": "2026-12-03",
+ "n_listed_unique": 9967,
+ "n_newest_unique": 9994,
+ "votes_rank_1000": 243,
+ "votes_last_rank": 43,
+ "votes_first_of_low": 46,
+ "top_median_votes": 444.5,
+ "low_median_votes": 45.0,
+ "top_share_of_listed_votes": 53.2,
+ "median": {
+  "notebooks": {
+   "top": 126.0,
+   "low": 5.0
+  },
+  "downloads": {
+   "top": 40794.0,
+   "low": 2314.5
+  },
+  "bytes": {
+   "top": 3283627.5,
+   "low": 395504.0
+  }
+ },
+ "share": {
+  "subtitle": {
+   "top": 96.6,
+   "low": 86.3
+  },
+  "tags": {
+   "top": 96.4,
+   "low": 89.5
+  },
+  "cc0_license": {
+   "top": 36.1,
+   "low": 36.5
+  },
+  "usability_9_plus": {
+   "top": 47.0,
+   "low": 56.7
+  },
+  "under_1mb": {
+   "top": 41.2,
+   "low": 57.5
+  },
+  "notebooks_20_plus": {
+   "top": 94.2,
+   "low": 9.2
+  }
+ },
+ "bands": {
+  "id_under_1m": {
+   "n_top": 688,
+   "n_low": 190,
+   "notebooks_top": 149.5,
+   "notebooks_low": 6.0,
+   "share_20_plus_top": 95.1,
+   "share_20_plus_low": 18.4
+  },
+  "id_1m_to_3m": {
+   "n_top": 177,
+   "n_low": 300,
+   "notebooks_top": 101,
+   "notebooks_low": 4.0,
+   "share_20_plus_top": 93.8,
+   "share_20_plus_low": 8.0
+  },
+  "id_3m_plus": {
+   "n_top": 135,
+   "n_low": 510,
+   "notebooks_top": 76,
+   "notebooks_low": 5.0,
+   "share_20_plus_top": 90.4,
+   "share_20_plus_low": 6.5
+  }
+ },
+ "last_updated_2021_or_earlier": {
+  "top": 70.0,
+  "low": 27.6
+ },
+ "last_updated_by_year_top": {
+  "2016": 37,
+  "2017": 147,
+  "2018": 135,
+  "2019": 131,
+  "2020": 163,
+  "2021": 87,
+  "2022": 101,
+  "2023": 71,
+  "2024": 53,
+  "2025": 40,
+  "2026": 35
+ },
+ "last_updated_2026_top_n": 35,
+ "ci95_median_notebooks_gap": [
+  111.0,
+  132.0
+ ],
+ "newest": {
+  "last_updated_min": "2026-11-22",
+  "last_updated_max": "2026-12-03",
+  "median_votes": 0.0,
+  "median_notebooks": 0.0,
+  "share_zero_votes": 82.1,
+  "share_10_plus_votes": 0.2,
+  "n_43_plus_votes": 0,
+  "share_20_plus_notebooks": 0.1,
+  "share_with_notebook": 16.6,
+  "n_with_notebook": 1656,
+  "n_without_notebook": 8338,
+  "share_1_plus_vote_with_notebook": 27.5,
+  "share_1_plus_vote_without": 16.0,
+  "share_3_plus_votes_with_notebook": 7.1,
+  "share_3_plus_votes_without": 0.8,
+  "share_subtitle": 30.8,
+  "share_tags": 29.9
+ }
+}
