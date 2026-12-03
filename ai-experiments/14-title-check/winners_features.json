@@ -1,0 +1,626 @@
+[
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 7315,
+  "chars": 52,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 5053,
+  "chars": 91,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 4370,
+  "chars": 72,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 3287,
+  "chars": 66,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 3010,
+  "chars": 64,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 2450,
+  "chars": 60,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 2371,
+  "chars": 28,
+  "flags": {
+   "short title (<=45 chars)": true,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 2286,
+  "chars": 65,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 1134,
+  "chars": 45,
+  "flags": {
+   "short title (<=45 chars)": true,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 638,
+  "chars": 66,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 610,
+  "chars": 42,
+  "flags": {
+   "short title (<=45 chars)": true,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "agents-rag-prompting-practical",
+  "claps": 548,
+  "chars": 69,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": true
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 9919,
+  "chars": 100,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 7921,
+  "chars": 81,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 7524,
+  "chars": 79,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 5887,
+  "chars": 25,
+  "flags": {
+   "short title (<=45 chars)": true,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 5128,
+  "chars": 32,
+  "flags": {
+   "short title (<=45 chars)": true,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 4751,
+  "chars": 46,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 3902,
+  "chars": 86,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 3768,
+  "chars": 70,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 2545,
+  "chars": 75,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 1515,
+  "chars": 59,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 1225,
+  "chars": 62,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "ai-news-opinion-careers",
+  "claps": 958,
+  "chars": 83,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 931,
+  "chars": 72,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 553,
+  "chars": 116,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 413,
+  "chars": 56,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 129,
+  "chars": 101,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 124,
+  "chars": 87,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 113,
+  "chars": 102,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": true,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 112,
+  "chars": 77,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 91,
+  "chars": 75,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": true
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 85,
+  "chars": 78,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 74,
+  "chars": 89,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": 61,
+  "chars": 68,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "inference-mlops-cost-engineering",
+  "claps": null,
+  "chars": 62,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 34000,
+  "chars": 57,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 13200,
+  "chars": 51,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 8100,
+  "chars": 73,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 6600,
+  "chars": 49,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 7900,
+  "chars": 81,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 5800,
+  "chars": 34,
+  "flags": {
+   "short title (<=45 chars)": true,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 5200,
+  "chars": 85,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": true,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 3200,
+  "chars": 57,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 680,
+  "chars": 68,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": false,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 1000,
+  "chars": 83,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": false,
+   "you / I / my": true,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 337,
+  "chars": 47,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": false,
+   "has a number": true,
+   "you / I / my": false,
+   "named rival or launch": true,
+   "question mark": false
+  }
+ },
+ {
+  "category": "llm-chatgpt-genai-explainers",
+  "claps": 2100,
+  "chars": 82,
+  "flags": {
+   "short title (<=45 chars)": false,
+   "long title (>70 chars)": true,
+   "has a number": true,
+   "you / I / my": true,
+   "named rival or launch": false,
+   "question mark": true
+  }
+ }
+]

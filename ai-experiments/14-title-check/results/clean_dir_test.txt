@@ -1,0 +1,4 @@
+clean dir: ok, exit 0
+title_check.py
+winners_features.json
+ran: python3 -I title_check.py from a fresh temp directory holding only title_check.py and winners_features.json (Python 3.14.0)

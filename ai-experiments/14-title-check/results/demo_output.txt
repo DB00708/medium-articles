@@ -1,0 +1,79 @@
+Study: 47 articles with a clap count (of 48). Overall median claps: 2371
+Median title length in the study: 69 characters
+
+flag                         n_with    median    n_w/o    median
+short title (<=45 chars)          6      3750       41      2286
+long title (>70 chars)           22      1550       25      2450
+has a number                     21      1515       26      2825
+you / I / my                     20      2193       27      2545
+named rival or launch            24      2873       23      2100
+question mark                     3       548       44      2498
+
+Median claps by topic group (the groups differ a lot, which muddies every flag above):
+  agents-rag-prompting-practical     n=12  median   2411
+  ai-news-opinion-careers            n=12  median   4327
+  inference-mlops-cost-engineering   n=11  median    113
+  llm-chatgpt-genai-explainers       n=12  median   5500
+
+Same flags inside each topic group (shown only where both sides have n >= 3):
+  agents-rag-prompting-practical   short title (<=45 chars)   with n= 3 med   1134 | without n= 9 med   3010
+  agents-rag-prompting-practical   has a number               with n= 4 med   4032 | without n= 8 med   2329
+  agents-rag-prompting-practical   you / I / my               with n= 5 med   2450 | without n= 7 med   2371
+  agents-rag-prompting-practical   named rival or launch      with n= 8 med   2869 | without n= 4 med   2329
+  ai-news-opinion-careers          long title (>70 chars)     with n= 6 med   5713 | without n= 6 med   4260
+  ai-news-opinion-careers          has a number               with n= 6 med   2030 | without n= 6 med   5319
+  ai-news-opinion-careers          named rival or launch      with n= 6 med   3648 | without n= 6 med   4895
+  inference-mlops-cost-engineering has a number               with n= 6 med    113 | without n= 5 med    129
+  inference-mlops-cost-engineering you / I / my               with n= 6 med    102 | without n= 5 med    413
+  llm-chatgpt-genai-explainers     long title (>70 chars)     with n= 5 med   5200 | without n= 7 med   5800
+  llm-chatgpt-genai-explainers     has a number               with n= 5 med   5200 | without n= 7 med   7900
+  llm-chatgpt-genai-explainers     you / I / my               with n= 7 med   6600 | without n= 5 med   3200
+  llm-chatgpt-genai-explainers     named rival or launch      with n= 8 med   4200 | without n= 4 med   7250
+
+Title: A Guide to Titles
+Length: 17 characters
+  [x] short title (<=45 chars)
+  [ ] long title (>70 chars)
+  [ ] has a number
+  [ ] you / I / my
+  [ ] named rival or launch
+  [ ] question mark
+  flags set: 1 of 6
+
+Title: I Tried 7 Ways to Cache a Prompt. Only 2 Worked.
+Length: 48 characters
+  [ ] short title (<=45 chars)
+  [ ] long title (>70 chars)
+  [x] has a number
+  [x] you / I / my
+  [ ] named rival or launch
+  [ ] question mark
+  flags set: 2 of 6
+
+Title: Why Is Your Gemini Bill Higher Than Last Month? A Long Look at Every Possible Cause and Fix
+Length: 91 characters
+  [ ] short title (<=45 chars)
+  [x] long title (>70 chars)
+  [ ] has a number
+  [x] you / I / my
+  [x] named rival or launch
+  [x] question mark
+  flags set: 4 of 6
+
+Title: Claude Just Released a New Model. Here Is What Changes.
+Length: 55 characters
+  [ ] short title (<=45 chars)
+  [ ] long title (>70 chars)
+  [ ] has a number
+  [ ] you / I / my
+  [x] named rival or launch
+  [ ] question mark
+  flags set: 1 of 6
+
+What this cannot know:
+- It cannot predict claps or views. It checks features, not quality or topic.
+- The 48 articles were hand-picked because they were popular (survivorship):
+  there are no flat titles in the list to compare with.
+- Flags overlap, and n is small. A median on n under 10 is a guess.
+- Claps came from one visit in Dec 2026. Reach, publication and author fame are not in it.
+- The rival/launch word list is mine. Editing RIVALS and LAUNCH changes the flags on your title only.
