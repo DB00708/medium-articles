@@ -1,0 +1,11 @@
+{"note": "Every automatic failure was read by hand. Automatic passes were NOT all read; I scanned every pass whose first sentence lacked the expected answer and found one false pass. hand_pass overrides the automatic result in 'hand_adjusted' counts only.",
+ "reviews": [
+  {"model": "gemini-2.5-flash-lite", "variant": "C", "prompt_id": "c10", "hand_pass": false, "reason": "First sentence says 80 rupees (wrong); the correct 65 appears only at the end. The answer-first rule made the model commit before computing. Automatic check passed it (false pass)."},
+  {"model": "gemini-2.5-flash-lite", "variant": "C", "prompt_id": "c14", "hand_pass": true, "reason": "'The server cannot find the requested page' means Not Found; keyword 'not found' missing (false fail)."},
+  {"model": "gemini-2.5-flash", "variant": "C", "prompt_id": "c03", "hand_pass": true, "reason": "'thirty-six' spelled out; correct (false fail)."},
+  {"model": "gemini-2.5-flash", "variant": "C", "prompt_id": "c09", "hand_pass": true, "reason": "'Twelve' spelled out; correct (false fail)."},
+  {"model": "gemini-2.5-flash", "variant": "C", "prompt_id": "c11", "hand_pass": true, "reason": "'Ten thousand eighty' = 10080; correct (false fail)."},
+  {"model": "gemini-2.5-flash", "variant": "C", "prompt_id": "c14", "hand_pass": true, "reason": "'cannot find the requested page' = Not Found (false fail)."},
+  {"model": "gemini-2.5-flash", "variant": "C", "prompt_id": "c16", "hand_pass": true, "reason": "'five thousand fifty' = 5050; correct (false fail)."},
+  {"model": "gemini-2.5-flash", "variant": "C", "prompt_id": "c18", "hand_pass": true, "reason": "'one thousand twenty-four' = 1024; correct (false fail)."}
+ ]}

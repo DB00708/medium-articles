@@ -1,0 +1,1 @@
+generation attempts: 140 OK rows + 0 errors; plus 4 start-up probe calls (2.5-pro, 3.5-flash, 3.1-flash-lite, 2.5-flash, prompt 'What is 17*23?') = 144. 429s: 0.

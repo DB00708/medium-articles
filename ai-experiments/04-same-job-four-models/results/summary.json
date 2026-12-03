@@ -1,0 +1,473 @@
+{
+ "models": {
+  "gemini-2.5-flash-lite": {
+   "jobs": 25,
+   "passed": 23,
+   "pass_rate": 0.92,
+   "median_output_tokens": 31,
+   "median_thought_tokens": 0,
+   "median_billed_output_tokens": 31,
+   "total_billed_output_tokens": 1283,
+   "total_input_tokens": 1701,
+   "median_seconds": 0.58,
+   "list_cost_total_usd": 0.000683,
+   "list_cost_per_job_usd": 2.7e-05,
+   "list_cost_per_1000_jobs_usd": 0.027,
+   "list_cost_per_passed_job_usd": 3e-05,
+   "list_cost_per_1000_jobs_usd_from_2027": 0.027,
+   "hand_adjusted_passed": 23,
+   "hand_adjusted_cost_per_passed_job_usd": 3e-05
+  },
+  "gemini-3.5-flash-lite": {
+   "jobs": 25,
+   "passed": 23,
+   "pass_rate": 0.92,
+   "median_output_tokens": 34,
+   "median_thought_tokens": 0,
+   "median_billed_output_tokens": 34,
+   "total_billed_output_tokens": 1039,
+   "total_input_tokens": 1701,
+   "median_seconds": 0.6,
+   "list_cost_total_usd": 0.003108,
+   "list_cost_per_job_usd": 0.000124,
+   "list_cost_per_1000_jobs_usd": 0.124,
+   "list_cost_per_passed_job_usd": 0.000135,
+   "list_cost_per_1000_jobs_usd_from_2027": 0.124,
+   "hand_adjusted_passed": 23,
+   "hand_adjusted_cost_per_passed_job_usd": 0.000135
+  },
+  "gemini-3.6-flash": {
+   "jobs": 25,
+   "passed": 25,
+   "pass_rate": 1.0,
+   "median_output_tokens": 35,
+   "median_thought_tokens": 348,
+   "median_billed_output_tokens": 407,
+   "total_billed_output_tokens": 13182,
+   "total_input_tokens": 1701,
+   "median_seconds": 2.96,
+   "list_cost_total_usd": 0.050708,
+   "list_cost_per_job_usd": 0.002028,
+   "list_cost_per_1000_jobs_usd": 2.028,
+   "list_cost_per_passed_job_usd": 0.002028,
+   "list_cost_per_1000_jobs_usd_from_2027": 4.057,
+   "hand_adjusted_passed": 25,
+   "hand_adjusted_cost_per_passed_job_usd": 0.002028
+  },
+  "gemini-3.8-flash": {
+   "jobs": 25,
+   "passed": 24,
+   "pass_rate": 0.96,
+   "median_output_tokens": 35,
+   "median_thought_tokens": 321,
+   "median_billed_output_tokens": 346,
+   "total_billed_output_tokens": 9604,
+   "total_input_tokens": 1701,
+   "median_seconds": 4.38,
+   "list_cost_total_usd": 0.037291,
+   "list_cost_per_job_usd": 0.001492,
+   "list_cost_per_1000_jobs_usd": 1.492,
+   "list_cost_per_passed_job_usd": 0.001554,
+   "list_cost_per_1000_jobs_usd_from_2027": 2.983,
+   "hand_adjusted_passed": 25,
+   "hand_adjusted_cost_per_passed_job_usd": 0.001492
+  }
+ },
+ "noise": {
+  "gemini-2.5-flash-lite": {
+   "e1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     79,
+     79,
+     79
+    ],
+    "seconds": [
+     1.016,
+     0.655,
+     0.613
+    ]
+   },
+   "a2": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     121,
+     121,
+     121
+    ],
+    "seconds": [
+     0.934,
+     0.802,
+     0.735
+    ]
+   },
+   "d1": {
+    "passed": [
+     false,
+     false,
+     false
+    ],
+    "billed_output_tokens": [
+     10,
+     10,
+     10
+    ],
+    "seconds": [
+     0.533,
+     0.452,
+     0.484
+    ]
+   },
+   "s2": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     25,
+     25,
+     25
+    ],
+    "seconds": [
+     0.536,
+     0.602,
+     0.682
+    ]
+   },
+   "m1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     33,
+     33,
+     33
+    ],
+    "seconds": [
+     0.627,
+     0.548,
+     0.608
+    ]
+   }
+  },
+  "gemini-3.5-flash-lite": {
+   "e1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     74,
+     79,
+     74
+    ],
+    "seconds": [
+     0.539,
+     0.912,
+     0.675
+    ]
+   },
+   "a2": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     72,
+     72,
+     98
+    ],
+    "seconds": [
+     0.888,
+     0.531,
+     0.622
+    ]
+   },
+   "d1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     10,
+     10,
+     10
+    ],
+    "seconds": [
+     0.822,
+     0.67,
+     0.519
+    ]
+   },
+   "s2": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     25,
+     25,
+     25
+    ],
+    "seconds": [
+     0.608,
+     0.573,
+     0.486
+    ]
+   },
+   "m1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     34,
+     35,
+     35
+    ],
+    "seconds": [
+     0.547,
+     0.489,
+     0.63
+    ]
+   }
+  },
+  "gemini-3.6-flash": {
+   "e1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     781,
+     647,
+     571
+    ],
+    "seconds": [
+     5.713,
+     3.859,
+     3.375
+    ]
+   },
+   "a2": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     327,
+     241,
+     303
+    ],
+    "seconds": [
+     2.495,
+     2.756,
+     2.909
+    ]
+   },
+   "d1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     902,
+     898,
+     634
+    ],
+    "seconds": [
+     5.523,
+     5.587,
+     4.033
+    ]
+   },
+   "s2": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     314,
+     290,
+     347
+    ],
+    "seconds": [
+     2.956,
+     2.349,
+     2.673
+    ]
+   },
+   "m1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     762,
+     723,
+     900
+    ],
+    "seconds": [
+     4.742,
+     4.579,
+     5.385
+    ]
+   }
+  },
+  "gemini-3.8-flash": {
+   "e1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     680,
+     634,
+     638
+    ],
+    "seconds": [
+     7.16,
+     7.029,
+     6.994
+    ]
+   },
+   "a2": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     189,
+     179,
+     176
+    ],
+    "seconds": [
+     3.229,
+     4.511,
+     2.7
+    ]
+   },
+   "d1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     346,
+     529,
+     359
+    ],
+    "seconds": [
+     4.823,
+     6.133,
+     4.334
+    ]
+   },
+   "s2": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     346,
+     316,
+     338
+    ],
+    "seconds": [
+     4.06,
+     3.899,
+     5.017
+    ]
+   },
+   "m1": {
+    "passed": [
+     true,
+     true,
+     true
+    ],
+    "billed_output_tokens": [
+     684,
+     606,
+     944
+    ],
+    "seconds": [
+     8.805,
+     7.774,
+     7.788
+    ]
+   }
+  }
+ },
+ "by_kind": {
+  "gemini-2.5-flash-lite": {
+   "extract": "5/5",
+   "classify": "5/5",
+   "arith": "5/5",
+   "date": "3/4",
+   "sql": "3/3",
+   "summary": "2/3"
+  },
+  "gemini-2.5-flash-lite_failed_jobs": [
+   "d1",
+   "m2"
+  ],
+  "gemini-3.5-flash-lite": {
+   "extract": "5/5",
+   "classify": "5/5",
+   "arith": "5/5",
+   "date": "4/4",
+   "sql": "3/3",
+   "summary": "1/3"
+  },
+  "gemini-3.5-flash-lite_failed_jobs": [
+   "m2",
+   "m3"
+  ],
+  "gemini-3.6-flash": {
+   "extract": "5/5",
+   "classify": "5/5",
+   "arith": "5/5",
+   "date": "4/4",
+   "sql": "3/3",
+   "summary": "3/3"
+  },
+  "gemini-3.6-flash_failed_jobs": [],
+  "gemini-3.8-flash": {
+   "extract": "5/5",
+   "classify": "5/5",
+   "arith": "5/5",
+   "date": "4/4",
+   "sql": "3/3",
+   "summary": "2/3"
+  },
+  "gemini-3.8-flash_failed_jobs": [
+   "m2"
+  ]
+ },
+ "pricing_file": "pricing.json"
+}

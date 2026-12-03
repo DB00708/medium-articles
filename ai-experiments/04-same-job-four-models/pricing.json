@@ -1,0 +1,13 @@
+{
+ "source_url": "https://ai.google.dev/gemini-api/docs/pricing (redirects to https://aistudio.google.com/docs/pricing)",
+ "fetched": "2026-12-03",
+ "unit": "USD per 1M tokens, Standard, paid tier; output price includes thinking tokens (page wording)",
+ "models": {
+  "gemini-2.5-flash-lite": {"input": 0.10, "output": 0.40, "note": "text/image/video input"},
+  "gemini-3.5-flash-lite": {"input": 0.30, "output": 2.50},
+  "gemini-3.6-flash": {"input": 0.75, "output": 3.75, "note": "price through 2026-12-31; page says input $1.50 / output $7.50 from 2027-01-01", "from_2027": {"input": 1.50, "output": 7.50}},
+  "gemini-3.8-flash": {"input": 0.75, "output": 3.75, "note": "price through 2026-12-31; page says input $1.50 / output $7.50 from 2027-01-01", "from_2027": {"input": 1.50, "output": 7.50}}
+ },
+ "not_priced_on_page": ["gemini-2.5-flash", "gemini-2.5-pro"],
+ "free_tier_note": "All calls in this run used the free quota, so actual cost was $0. Costs in summary.json are list-price estimates from measured tokens."
+}

@@ -1,0 +1,1 @@
+generation attempts: 282 (260 OK rows + 22 rejected with HTTP 400 'thinking not enabled for api version v1', before the client was switched to v1beta; those attempts produced no tokens). 429s: 0.
