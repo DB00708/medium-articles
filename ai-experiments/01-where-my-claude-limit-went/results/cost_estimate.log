@@ -1,0 +1,25 @@
+{
+ "label": "ESTIMATE: list prices x logged tokens; not what a subscription plan charges or limits",
+ "list_price_total_usd": 22712.46,
+ "usd_by_type": {
+  "fresh_input": 3.9,
+  "cache_write": 6279.41,
+  "cache_read": 13293.05,
+  "output": 3136.1
+ },
+ "share_of_list_price_bill_pct": {
+  "fresh_input": 0.02,
+  "cache_write": 27.65,
+  "cache_read": 58.53,
+  "output": 13.81
+ }
+}
+claude-opus-5 12340.39
+claude-fable-5-1 1549.0
+claude-sonnet-5-5 285.85
+claude-opus-5-5 6578.81
+claude-haiku-5-5 0.59
+claude-sonnet-5 1737.67
+claude-sonnet-4-6 43.06
+claude-opus-4-8 176.47
+claude-haiku-4-5-20251001 0.62
