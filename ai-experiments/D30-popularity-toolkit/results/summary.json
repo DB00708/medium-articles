@@ -1,0 +1,23 @@
+{
+ "checks_in_menu": 16,
+ "checks_run_first": 5,
+ "order": [
+  "row",
+  "luck",
+  "topic",
+  "cover",
+  "days"
+ ],
+ "seconds_each": {
+  "row": 7.04,
+  "luck": 0.1,
+  "topic": 0.18,
+  "cover": 0.73,
+  "days": 0.06
+ },
+ "seconds_total": 8.11,
+ "quotes_checked": 59,
+ "quotes_missing": [],
+ "source_posts": 16,
+ "fetched": "2026-12-03"
+}

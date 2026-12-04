@@ -1,0 +1,300 @@
+{
+ "_note": "Every number D30 prints comes from a finding in an existing post. Each entry names the post file in articles-v3/ and an exact snippet that must appear in it. verify_quotes.py checks this.",
+ "quotes": [
+  {
+   "id": "row_devto_zero_q",
+   "post": "D09-devto-reaction-rank.md",
+   "snippet": "Out of 100 posts in popular Dev.to tags, how many got zero reactions?"
+  },
+  {
+   "id": "row_devto_zero_a",
+   "post": "D09-devto-reaction-rank.md",
+   "snippet": "The answer is 85."
+  },
+  {
+   "id": "row_showhn_85",
+   "post": "D05-showhn-number-titles.md",
+   "snippet": "85 of every 100 posts get 4 points or fewer"
+  },
+  {
+   "id": "row_gif_unfiltered",
+   "post": "D21-readme-gif-stars.md",
+   "snippet": "It printed 798 for 16 GIF repos and 2,119 for 84 without."
+  },
+  {
+   "id": "row_gif_same_month",
+   "post": "D21-readme-gif-stars.md",
+   "snippet": "it printed 415.5 for 24 repos with a GIF and 130 for 76 without"
+  },
+  {
+   "id": "row_gif_guess",
+   "post": "D21-readme-gif-stars.md",
+   "snippet": "My guess is that the search then returned old repos with huge counts"
+  },
+  {
+   "id": "luck_68",
+   "post": "D10-noise-test.md",
+   "snippet": "in 272 of them (68%) one group's average was at least 50% above the other's"
+  },
+  {
+   "id": "luck_triple",
+   "post": "D10-noise-test.md",
+   "snippet": "A tripled result showed up in 44% of tries with 8 posts a group, 81% with 16 and 98% with 32."
+  },
+  {
+   "id": "luck_fifty",
+   "post": "D10-noise-test.md",
+   "snippet": "A 50% lift showed up in 10% to 29% of tries, at every size up to 128."
+  },
+  {
+   "id": "luck_min8",
+   "post": "D10-noise-test.md",
+   "snippet": "Fewer than 8 posts in a group: keep logging."
+  },
+  {
+   "id": "luck_comments",
+   "post": "D23-comment-log-range.md",
+   "snippet": "At 20 per style: 42%. At 80: 86%."
+  },
+  {
+   "id": "topic_once",
+   "post": "D13-wikipedia-most-read.md",
+   "snippet": "6 in 10 pages were listed once"
+  },
+  {
+   "id": "topic_3041",
+   "post": "D13-wikipedia-most-read.md",
+   "snippet": "3,041 pages were in one list only. Just 157 were in all twelve"
+  },
+  {
+   "id": "topic_superman_jul",
+   "post": "D13-wikipedia-most-read.md",
+   "snippet": "viewed 8,915,672 times"
+  },
+  {
+   "id": "topic_superman_nov",
+   "post": "D13-wikipedia-most-read.md",
+   "snippet": "viewed 347,204 times"
+  },
+  {
+   "id": "topic_rule3",
+   "post": "D13-wikipedia-most-read.md",
+   "snippet": "If you get 3 or more, publish within the month."
+  },
+  {
+   "id": "topic_rule2",
+   "post": "D13-wikipedia-most-read.md",
+   "snippet": "If you get under 2, take your time."
+  },
+  {
+   "id": "topic_launch3",
+   "post": "D17-launch-spike-days.md",
+   "snippet": "The median is 3 days."
+  },
+  {
+   "id": "cover_21",
+   "post": "D16-thumbnail-test.md",
+   "snippet": "The card keeps the middle and throws away 21% of the width"
+  },
+  {
+   "id": "cover_52",
+   "post": "D16-thumbnail-test.md",
+   "snippet": "ends up 5.2 px tall in the card"
+  },
+  {
+   "id": "cover_91",
+   "post": "D16-thumbnail-test.md",
+   "snippet": "8 px means text at least 91 px tall"
+  },
+  {
+   "id": "cover_assumed",
+   "post": "D16-thumbnail-test.md",
+   "snippet": "I could not confirm it from Medium's public pages"
+  },
+  {
+   "id": "days_26",
+   "post": "D18-streak-log.md",
+   "snippet": "The answer is 26 days, and a longest streak of 9."
+  },
+  {
+   "id": "days_31",
+   "post": "D18-streak-log.md",
+   "snippet": "31 posts in the 31 days of December"
+  },
+  {
+   "id": "menu_d05",
+   "post": "D05-showhn-number-titles.md",
+   "snippet": "9.5 hits per 100 posts with a number, 6.2 per 100 without"
+  },
+  {
+   "id": "menu_d06",
+   "post": "D06-devto-reactions.md",
+   "snippet": "Posts of 13+ minutes got a reaction 21.2% of the time (n=259)"
+  },
+  {
+   "id": "menu_d11",
+   "post": "D11-hn-posting-hour.md",
+   "snippet": "about 10 in 100 at good hours and 6 in 100 at bad ones"
+  },
+  {
+   "id": "menu_d12",
+   "post": "D12-hf-daily-papers-upvotes.md",
+   "snippet": "A paper with 1 to 3 authors got a median of 5 upvotes. A paper with 15 or more authors got 31."
+  },
+  {
+   "id": "menu_b14",
+   "post": "B14-medium-title-checker.md",
+   "snippet": "a 46% gap before the adjustment, 6% after"
+  },
+  {
+   "id": "menu_d19",
+   "post": "D19-post-length.md",
+   "snippet": "A post on Dev.to with 100 or more reactions runs 1,110 words at the median."
+  },
+  {
+   "id": "menu_d20",
+   "post": "D20-hn-medium-links.md",
+   "snippet": "Medium: 6.2% (n = 2,729"
+  },
+  {
+   "id": "menu_d20b",
+   "post": "D20-hn-medium-links.md",
+   "snippet": "12.3% (n = 16,401)"
+  },
+  {
+   "id": "menu_d21",
+   "post": "D21-readme-gif-stars.md",
+   "snippet": "A repo with a GIF in its README had a median of 328 stars. A repo without one had 103."
+  },
+  {
+   "id": "menu_d22",
+   "post": "D22-devpost-winners.md",
+   "snippet": "56% of winning projects had 5 or more screenshots in their gallery. Among the others, 35% did."
+  },
+  {
+   "id": "menu_d23",
+   "post": "D23-comment-log-range.md",
+   "snippet": "95% range 12.1 to 20.3"
+  },
+  {
+   "id": "wait14",
+   "post": "D09-devto-reaction-rank.md",
+   "snippet": "I kept posts at least 14 days old"
+  },
+  {
+   "id": "wait3",
+   "post": "D06-devto-reactions.md",
+   "snippet": "I kept the 9,994 posts at least 3 days old"
+  },
+  {
+   "id": "luck_missed",
+   "post": "D10-noise-test.md",
+   "snippet": "a real +50% was missed 71% to 90% of the time up to 128 posts a group"
+  },
+  {
+   "id": "cover_1418",
+   "post": "D16-thumbnail-test.md",
+   "snippet": "the middle 3:2 box is 1,418 px wide. 191 px go from each side."
+  },
+  {
+   "id": "cover_114",
+   "post": "D16-thumbnail-test.md",
+   "snippet": "the rest is shrunk 11.4 times"
+  },
+  {
+   "id": "cover_124",
+   "post": "D16-thumbnail-test.md",
+   "snippet": "shows it 124 px wide"
+  },
+  {
+   "id": "row_compare_same_month",
+   "post": "D21-readme-gif-stars.md",
+   "snippet": "Compare your repo only with repos created in the same month, or the result flips."
+  },
+  {
+   "id": "cover_x",
+   "post": "D16-thumbnail-test.md",
+   "snippet": "For 1,800 x 945, that is x from 231 to 1,568."
+  },
+  {
+   "id": "menu_d06b",
+   "post": "D06-devto-reactions.md",
+   "snippet": "Posts of 0 to 2 minutes got 10.0% (n=1,766)"
+  },
+  {
+   "id": "luck_400",
+   "post": "D10-noise-test.md",
+   "snippet": "I did that 400 times"
+  },
+  {
+   "id": "luck_8507",
+   "post": "D10-noise-test.md",
+   "snippet": "I pulled the points of 8,507 Show HN posts"
+  },
+  {
+   "id": "days_missed",
+   "post": "D18-streak-log.md",
+   "snippet": "Five days were empty."
+  },
+  {
+   "id": "days_rule",
+   "post": "D18-streak-log.md",
+   "snippet": "Say \"I post every day\" only when `missed days` is 0."
+  },
+  {
+   "id": "topic_six",
+   "post": "D17-launch-spike-days.md",
+   "snippet": "Six of the 8 pages had a clean launch."
+  },
+  {
+   "id": "topic_spike_def",
+   "post": "D17-launch-spike-days.md",
+   "snippet": "The *spike* is the run of days around the peak when views stayed at half of the peak or higher."
+  },
+  {
+   "id": "topic_5105",
+   "post": "D13-wikipedia-most-read.md",
+   "snippet": "11,823 slots held 5,105 different pages"
+  },
+  {
+   "id": "d13_rot",
+   "post": "D13-wikipedia-most-read.md",
+   "snippet": "I picked 3 and 2 as the cut-offs from that sample, so treat them as rules of thumb."
+  },
+  {
+   "id": "small_b14",
+   "post": "B14-medium-title-checker.md",
+   "snippet": "One post hides its clap count, so 47 are used."
+  },
+  {
+   "id": "small_d13",
+   "post": "D13-wikipedia-most-read.md",
+   "snippet": "Both groups in the check are small: 30 pages each."
+  },
+  {
+   "id": "small_d21",
+   "post": "D21-readme-gif-stars.md",
+   "snippet": "That is 200 repos."
+  },
+  {
+   "id": "reaction_not_clap",
+   "post": "D09-devto-reaction-rank.md",
+   "snippet": "A Dev.to reaction is not a Medium clap, so these numbers do not carry to other sites."
+  },
+  {
+   "id": "one_reaction",
+   "post": "D09-devto-reaction-rank.md",
+   "snippet": "1 reaction already moves you out of it."
+  },
+  {
+   "id": "d12_6",
+   "post": "D06-devto-reactions.md",
+   "snippet": "Why 3 days?"
+  },
+  {
+   "id": "topic_range",
+   "post": "D13-wikipedia-most-read.md",
+   "snippet": "So the true share is between 47% and 59.6%."
+  }
+ ]
+}

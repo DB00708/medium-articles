@@ -1,0 +1,32 @@
+{
+ "row": {
+  "seconds": 7.04,
+  "exit_code": 0,
+  "lines": 9,
+  "last_line": "Cannot know: your audience size, why a post did well, or other platforms."
+ },
+ "luck": {
+  "seconds": 0.1,
+  "exit_code": 0,
+  "lines": 7,
+  "last_line": "Cannot know: why the gap exists, or whether your next post will repeat it."
+ },
+ "topic": {
+  "seconds": 0.18,
+  "exit_code": 0,
+  "lines": 3,
+  "last_line": "FLASH: ship within the month"
+ },
+ "cover": {
+  "seconds": 0.73,
+  "exit_code": 0,
+  "lines": 3,
+  "last_line": "  thinnest ink band at card size: 3.0 px -> TOO SMALL (need 8 px)"
+ },
+ "days": {
+  "seconds": 0.06,
+  "exit_code": 0,
+  "lines": 6,
+  "last_line": "posted every day: no, 5 days missed"
+ }
+}

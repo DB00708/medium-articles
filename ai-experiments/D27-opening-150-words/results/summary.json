@@ -1,0 +1,289 @@
+{
+ "n_fetched": 440,
+ "pools": {
+  "typical": 10094,
+  "25-99": 491,
+  "100+": 90
+ },
+ "min_opening_words": 150,
+ "n_dropped_short": {
+  "typical": 4,
+  "25-99": 2,
+  "100+": 0
+ },
+ "n_kept": {
+  "typical": 196,
+  "25-99": 148,
+  "100+": 90
+ },
+ "n_popular": 238,
+ "n_typical": 196,
+ "median_reactions": {
+  "typical": 0.0,
+  "25-99": 45.0,
+  "100+": 132.5
+ },
+ "features": {
+  "question_in_opening": {
+   "label": "Asks a question in the opening",
+   "share": {
+    "typical": 13.8,
+    "25-99": 26.4,
+    "100+": 35.6
+   },
+   "share_popular": 29.8,
+   "share_typical": 13.8,
+   "diff_popular_minus_typical": 16.1,
+   "ci95": [
+    8.3,
+    23.5
+   ],
+   "diff_without_challenge_posts": 16.7,
+   "ci95_without_challenge_posts": [
+    9.1,
+    24.4
+   ]
+  },
+  "number_first_sentence": {
+   "label": "First sentence has a digit",
+   "share": {
+    "typical": 26.0,
+    "25-99": 35.1,
+    "100+": 18.9
+   },
+   "share_popular": 29.0,
+   "share_typical": 26.0,
+   "diff_popular_minus_typical": 3.0,
+   "ci95": [
+    -5.3,
+    11.6
+   ],
+   "diff_without_challenge_posts": -1.9,
+   "ci95_without_challenge_posts": [
+    -10.0,
+    6.5
+   ]
+  },
+  "starts_with_I": {
+   "label": "First sentence starts with I or My",
+   "share": {
+    "typical": 9.2,
+    "25-99": 16.2,
+    "100+": 17.8
+   },
+   "share_popular": 16.8,
+   "share_typical": 9.2,
+   "diff_popular_minus_typical": 7.6,
+   "ci95": [
+    1.2,
+    14.0
+   ],
+   "diff_without_challenge_posts": 9.0,
+   "ci95_without_challenge_posts": [
+    1.8,
+    15.8
+   ]
+  },
+  "you_in_opening": {
+   "label": "Says you or your in the opening",
+   "share": {
+    "typical": 56.6,
+    "25-99": 64.2,
+    "100+": 73.3
+   },
+   "share_popular": 67.6,
+   "share_typical": 56.6,
+   "diff_popular_minus_typical": 11.0,
+   "ci95": [
+    1.8,
+    20.0
+   ],
+   "diff_without_challenge_posts": 12.0,
+   "ci95_without_challenge_posts": [
+    2.9,
+    21.0
+   ]
+  },
+  "announces": {
+   "label": "Opens with In this post, Welcome or Let's",
+   "share": {
+    "typical": 1.0,
+    "25-99": 4.1,
+    "100+": 1.1
+   },
+   "share_popular": 2.9,
+   "share_typical": 1.0,
+   "diff_popular_minus_typical": 1.9,
+   "ci95": [
+    -0.6,
+    4.5
+   ],
+   "diff_without_challenge_posts": 1.7,
+   "ci95_without_challenge_posts": [
+    -0.7,
+    4.1
+   ]
+  },
+  "short_first_sentence": {
+   "label": "First sentence is 15 words or fewer",
+   "share": {
+    "typical": 46.4,
+    "25-99": 60.8,
+    "100+": 58.9
+   },
+   "share_popular": 60.1,
+   "share_typical": 46.4,
+   "diff_popular_minus_typical": 13.7,
+   "ci95": [
+    4.4,
+    23.0
+   ],
+   "diff_without_challenge_posts": 11.3,
+   "ci95_without_challenge_posts": [
+    1.8,
+    20.6
+   ]
+  },
+  "image_in_opening": {
+   "label": "Image inside the opening",
+   "share": {
+    "typical": 10.2,
+    "25-99": 15.5,
+    "100+": 15.6
+   },
+   "share_popular": 15.5,
+   "share_typical": 10.2,
+   "diff_popular_minus_typical": 5.3,
+   "ci95": [
+    -1.3,
+    11.6
+   ],
+   "diff_without_challenge_posts": 5.7,
+   "ci95_without_challenge_posts": [
+    -0.8,
+    12.2
+   ]
+  },
+  "code_in_opening": {
+   "label": "Code block inside the opening",
+   "share": {
+    "typical": 6.6,
+    "25-99": 6.8,
+    "100+": 6.7
+   },
+   "share_popular": 6.7,
+   "share_typical": 6.6,
+   "diff_popular_minus_typical": 0.1,
+   "ci95": [
+    -4.7,
+    4.7
+   ],
+   "diff_without_challenge_posts": 0.2,
+   "ci95_without_challenge_posts": [
+    -4.6,
+    5.1
+   ]
+  },
+  "heading_in_opening": {
+   "label": "Heading inside the opening",
+   "share": {
+    "typical": 75.0,
+    "25-99": 53.4,
+    "100+": 55.6
+   },
+   "share_popular": 54.2,
+   "share_typical": 75.0,
+   "diff_popular_minus_typical": -20.8,
+   "ci95": [
+    -29.4,
+    -12.1
+   ],
+   "diff_without_challenge_posts": -23.6,
+   "ci95_without_challenge_posts": [
+    -32.2,
+    -15.0
+   ]
+  },
+  "link_in_opening": {
+   "label": "Link inside the opening",
+   "share": {
+    "typical": 45.4,
+    "25-99": 56.1,
+    "100+": 46.7
+   },
+   "share_popular": 52.5,
+   "share_typical": 45.4,
+   "diff_popular_minus_typical": 7.1,
+   "ci95": [
+    -1.7,
+    16.7
+   ],
+   "diff_without_challenge_posts": 3.2,
+   "ci95_without_challenge_posts": [
+    -6.3,
+    13.6
+   ]
+  }
+ },
+ "challenge_posts": {
+  "typical": 0,
+  "25-99": 13,
+  "100+": 5
+ },
+ "n_popular_without_challenge": 220,
+ "first_sentence_words_median": {
+  "typical": 16.5,
+  "25-99": 13.0,
+  "100+": 13.0,
+  "popular": 13.0
+ },
+ "heading_position": {
+  "heading_first_block": {
+   "share": {
+    "typical": 18.9,
+    "25-99": 8.8,
+    "100+": 1.1
+   },
+   "share_popular": 5.9,
+   "share_typical": 18.9,
+   "diff_popular_minus_typical": -13.0,
+   "ci95": [
+    -19.3,
+    -7.0
+   ]
+  },
+  "heading_later": {
+   "share": {
+    "typical": 56.1,
+    "25-99": 44.6,
+    "100+": 54.4
+   },
+   "share_popular": 48.3,
+   "share_typical": 56.1,
+   "diff_popular_minus_typical": -7.8,
+   "ci95": [
+    -17.0,
+    1.5
+   ]
+  },
+  "no_heading": {
+   "share": {
+    "typical": 25.0,
+    "25-99": 46.6,
+    "100+": 44.4
+   },
+   "share_popular": 45.8,
+   "share_typical": 25.0,
+   "diff_popular_minus_typical": 20.8,
+   "ci95": [
+    12.1,
+    29.5
+   ]
+  }
+ },
+ "share_short_body": {
+  "typical": 2.0,
+  "25-99": 1.3,
+  "100+": 0.0
+ }
+}

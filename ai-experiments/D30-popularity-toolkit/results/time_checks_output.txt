@@ -1,0 +1,5 @@
+row      7.04 s  exit 0  Cannot know: your audience size, why a post did well, or other platforms.
+luck     0.10 s  exit 0  Cannot know: why the gap exists, or whether your next post will repeat it.
+topic    0.18 s  exit 0  FLASH: ship within the month
+cover    0.73 s  exit 0    thinnest ink band at card size: 3.0 px -> TOO SMALL (need 8 px)
+days     0.06 s  exit 0  posted every day: no, 5 days missed

@@ -1,0 +1,8 @@
+OK   python3 -I rank.py rust 20
+OK   python3 -I noise_test.py
+OK   python3 -I check_topic.py "Superman_(2025_film)"
+OK   python3 -I thumb_test.py demo1_banner.png
+OK   python3 -I streak_log.py demo_log.txt
+OK   python3 -I first_check.py --platform devto --age 20 --per-group 8
+OK   python3 -I first_check.py --platform hn --age 5
+all blocks match

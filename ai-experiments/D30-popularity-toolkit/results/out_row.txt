@@ -1,0 +1,10 @@
+page 1 - posts old enough so far: 455
+page 2 - posts old enough so far: 1417
+page 3 - posts old enough so far: 2417
+
+Checked 2417 posts tagged #rust, at least 14 days old.
+Median 0 | p90 3 | p99 16 | max 144
+Zero reactions: 1660 of 2417 (69%)
+Posts with at least 20 reactions: 20 of 2417
+Your 20 reactions beat 2397 of them.
+Cannot know: your audience size, why a post did well, or other platforms.

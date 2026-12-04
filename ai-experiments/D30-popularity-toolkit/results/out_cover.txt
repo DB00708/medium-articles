@@ -1,0 +1,3 @@
+{"image": "demo1_banner.png", "size": "1800x945", "crop_x": [191, 1609], "width_cut_pct": 21.2, "shrink": 11.4, "ink_cut_pct": 21.4, "thinnest_band_px_at_card": 3.0, "text_readable": false}
+  cut off at the sides: 21.2% of width, 21.4% of the ink; shrunk 11.4x
+  thinnest ink band at card size: 3.0 px -> TOO SMALL (need 8 px)

@@ -1,0 +1,2 @@
+openai-community/gpt2 | organization     | builds on another: False | 30-day downloads:  30,690,053 | top 100
+sentence-transformers/all-MiniLM-L6-v2 | organization     | builds on another: True  | 30-day downloads: 156,551,592 | top 100

@@ -1,0 +1,6 @@
+holdout: typical n = 143   25-99 n = 147
+question_in_opening      typical  18.9  25-99  34.0  diff  +15.1  95% [4.7, 25.4]
+heading_in_opening       typical  70.6  25-99  58.5  diff  -12.1  95% [-23.2, -1.2]
+short_first_sentence     typical  46.2  25-99  63.3  diff  +17.1  95% [5.5, 28.1]
+you_in_opening           typical  58.7  25-99  63.9  diff   +5.2  95% [-5.8, 16.8]
+starts_with_I            typical   7.7  25-99  19.7  diff  +12.0  95% [4.4, 20.2]

@@ -1,0 +1,6 @@
+posts: 440
+asks a question                  agree 440 of 440  (100.0%)
+has a heading (a # line)         agree 439 of 440  (99.8%)
+first sentence <= 15 words       agree 436 of 440  (99.1%)
+says you or your                 agree 440 of 440  (100.0%)
+first sentence starts I or My    agree 440 of 440  (100.0%)

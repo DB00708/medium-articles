@@ -1,0 +1,28 @@
+$ python3 -I first_check.py --platform devto --age 20 --per-group 8
+1 ROW   python3 -I rank.py <tag> <your reactions>
+2 LUCK  python3 -I noise_test.py "<group A>" "<group B>". Check 2 shows how many posts a gap needs.
+3 TOPIC python3 -I check_topic.py "<Wikipedia_page_title>"
+4 COVER python3 -I thumb_test.py cover.png
+5 DAYS  python3 -I streak_log.py my_posts.txt
+
+$ python3 -I first_check.py --platform hn --age 5
+Your post is 5 days old. Votes were counted at 14 days in most of this month's studies.
+Not yet: checks 1 and 2 need numbers that have settled. Run 3, 4 and 5 now.
+3 TOPIC python3 -I check_topic.py "<Wikipedia_page_title>"
+4 COVER python3 -I thumb_test.py cover.png
+5 DAYS  python3 -I streak_log.py my_posts.txt
+
+$ python3 -I first_check.py --platform github --age 30 --per-group 40
+1 ROW   python3 -I try_it.py   (compares repos made in one month only)
+2 LUCK  python3 -I noise_test.py "<group A>" "<group B>". Check 2 shows how many posts a gap needs.
+3 TOPIC python3 -I check_topic.py "<Wikipedia_page_title>"
+4 COVER python3 -I thumb_test.py cover.png
+5 DAYS  python3 -I streak_log.py my_posts.txt
+
+$ python3 -I first_check.py --age 14 --per-group 3
+1 ROW   list 100 posts like yours from the same month and find your place
+2 LUCK  keep logging. The noise test needs 8 posts in each group.
+3 TOPIC python3 -I check_topic.py "<Wikipedia_page_title>"
+4 COVER python3 -I thumb_test.py cover.png
+5 DAYS  python3 -I streak_log.py my_posts.txt
+

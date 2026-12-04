@@ -1,0 +1,228 @@
+{
+ "n_models": 3000,
+ "n_owners": 761,
+ "fetched": "2026-12-03",
+ "min_downloads_in_sample": 82056,
+ "total_downloads": 2458432587,
+ "org_member_cut": 10,
+ "owners_by_group": {
+  "personal": 383,
+  "small_org": 186,
+  "large_org": 192
+ },
+ "groups": {
+  "personal": {
+   "models": 771,
+   "owners": 383,
+   "downloads": 380987021,
+   "median_downloads": 182363,
+   "share_of_downloads": 15.5,
+   "share_derived": 66.4
+  },
+  "small_org": {
+   "models": 1013,
+   "owners": 186,
+   "downloads": 894083765,
+   "median_downloads": 156895,
+   "share_of_downloads": 36.4,
+   "share_derived": 36.7
+  },
+  "large_org": {
+   "models": 1216,
+   "owners": 192,
+   "downloads": 1183361801,
+   "median_downloads": 276029.5,
+   "share_of_downloads": 48.1,
+   "share_derived": 36.9
+  }
+ },
+ "share_of_models": {
+  "personal": 25.7,
+  "small_org": 33.8,
+  "large_org": 40.5
+ },
+ "bands": {
+  "1-100": {
+   "personal": {
+    "models": 14,
+    "share_of_models": 14.0,
+    "share_of_downloads": 8.3
+   },
+   "small_org": {
+    "models": 27,
+    "share_of_models": 27.0,
+    "share_of_downloads": 43.3
+   },
+   "large_org": {
+    "models": 59,
+    "share_of_models": 59.0,
+    "share_of_downloads": 48.4
+   }
+  },
+  "101-1000": {
+   "personal": {
+    "models": 204,
+    "share_of_models": 22.7,
+    "share_of_downloads": 21.6
+   },
+   "small_org": {
+    "models": 243,
+    "share_of_models": 27.0,
+    "share_of_downloads": 27.3
+   },
+   "large_org": {
+    "models": 453,
+    "share_of_models": 50.3,
+    "share_of_downloads": 51.0
+   }
+  },
+  "1001-3000": {
+   "personal": {
+    "models": 553,
+    "share_of_models": 27.6,
+    "share_of_downloads": 27.1
+   },
+   "small_org": {
+    "models": 743,
+    "share_of_models": 37.1,
+    "share_of_downloads": 33.8
+   },
+   "large_org": {
+    "models": 704,
+    "share_of_models": 35.2,
+    "share_of_downloads": 39.1
+   }
+  }
+ },
+ "top10_owner_share_within_group": {
+  "personal": 38.7,
+  "small_org": 73.9,
+  "large_org": 67.5
+ },
+ "per_owner": {
+  "personal": {
+   "median_downloads": 213085,
+   "median_models": 1,
+   "owners_with_one_model": 74.9
+  },
+  "small_org": {
+   "median_downloads": 397308.5,
+   "median_models": 1.0,
+   "owners_with_one_model": 65.6
+  },
+  "large_org": {
+   "median_downloads": 626527.0,
+   "median_models": 2.0,
+   "owners_with_one_model": 47.4
+  }
+ },
+ "created_last_12_months": {
+  "models": 1129,
+  "share_of_sample": 37.6,
+  "personal": {
+   "models": 391,
+   "share_of_downloads": 25.7
+  },
+  "small_org": {
+   "models": 295,
+   "share_of_downloads": 24.6
+  },
+  "large_org": {
+   "models": 443,
+   "share_of_downloads": 49.7
+  }
+ },
+ "ci95_share_of_downloads": {
+  "personal": [
+   10.6,
+   22.9
+  ],
+  "small_org": [
+   20.7,
+   52.5
+  ],
+  "large_org": [
+   31.6,
+   63.2
+  ]
+ },
+ "sensitivity_member_cut": {
+  "5": {
+   "small_org": 27.2,
+   "large_org": 57.3
+  },
+  "10": {
+   "small_org": 36.4,
+   "large_org": 48.1
+  },
+  "20": {
+   "small_org": 46.9,
+   "large_org": 37.6
+  },
+  "50": {
+   "small_org": 56.2,
+   "large_org": 28.3
+  }
+ },
+ "top1_owner_share": 9.2,
+ "top10_owner_share": 45.6,
+ "two_way": {
+  "personal": {
+   "models": 771,
+   "owners": 383,
+   "downloads": 380987021,
+   "median_downloads": 182363,
+   "share_of_downloads": 15.5,
+   "share_derived": 66.4,
+   "owners_in_sample": 383,
+   "share_of_models": 25.7,
+   "original_models": 259,
+   "derived_models": 512,
+   "original_share_of_all_downloads": 6.1,
+   "derived_share_of_all_downloads": 9.4,
+   "median_downloads_original": 186888,
+   "median_downloads_derived": 182309.0
+  },
+  "org": {
+   "models": 2229,
+   "owners": 378,
+   "downloads": 2077445566,
+   "median_downloads": 212208,
+   "share_of_downloads": 84.5,
+   "share_derived": 36.8,
+   "owners_in_sample": 378,
+   "share_of_models": 74.3,
+   "original_models": 1408,
+   "derived_models": 821,
+   "original_share_of_all_downloads": 51.0,
+   "derived_share_of_all_downloads": 33.5,
+   "median_downloads_original": 187705.0,
+   "median_downloads_derived": 258250
+  }
+ },
+ "owners_in_sample_share_personal": 50.3,
+ "downloads_at_rank": {
+  "100": 3831491,
+  "1000": 346861,
+  "3000": 82056
+ },
+ "personal_models_in_top100_rank_list": [
+  16,
+  19,
+  28,
+  29,
+  39
+ ],
+ "two_way_band_download_share": {
+  "personal": [
+   8.3,
+   21.6,
+   27.1
+  ],
+  "org": [
+   91.7,
+   78.4,
+   72.9
+  ]
+ }
+}

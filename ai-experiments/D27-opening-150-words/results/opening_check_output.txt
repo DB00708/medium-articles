@@ -1,0 +1,7 @@
+opening: 150 words counted
+                                 yours  typical  popular
+asks a question                    yes      14%      30%
+has a heading (a # line)           yes      75%      54%
+first sentence <= 15 words         yes      46%      60%
+says you or your                   yes      57%      68%
+first sentence starts I or My       no       9%      17%

@@ -1,0 +1,154 @@
+{
+ "_note": "The menu of 16 reader-run checks from the Dec 2026 posts. 'order' is the run order of the five picked in the D30 post; key_quote is an id in quotes.json.",
+ "checks": [
+  {
+   "id": "row",
+   "question": "Where does my number rank in its row?",
+   "platform": "Dev.to",
+   "script": "rank.py",
+   "post_date": "9 Dec",
+   "link_key": "d09-devto-reaction-rank",
+   "key_quote": null,
+   "order": 1
+  },
+  {
+   "id": "luck",
+   "question": "Is the gap between my two groups just luck?",
+   "platform": "any numbers",
+   "script": "noise_test.py",
+   "post_date": "10 Dec",
+   "link_key": "d10-noise-test",
+   "key_quote": null,
+   "order": 2
+  },
+  {
+   "id": "topic",
+   "question": "Is my topic a flash or steady?",
+   "platform": "Wikipedia views",
+   "script": "check_topic.py",
+   "post_date": "13 Dec",
+   "link_key": "d13-wikipedia-most-read",
+   "key_quote": null,
+   "order": 3
+  },
+  {
+   "id": "cover",
+   "question": "Can anyone read my cover at feed size?",
+   "platform": "any image",
+   "script": "thumb_test.py",
+   "post_date": "16 Dec",
+   "link_key": "d16-thumbnail-test",
+   "key_quote": null,
+   "order": 4
+  },
+  {
+   "id": "days",
+   "question": "Did I post on the days I think I did?",
+   "platform": "any dates",
+   "script": "streak_log.py",
+   "post_date": "18 Dec",
+   "link_key": "d18-streak-log",
+   "key_quote": null,
+   "order": 5
+  },
+  {
+   "id": "showhn_number",
+   "question": "Does a number in my Show HN title help?",
+   "platform": "Hacker News",
+   "script": "hn_number_check.py",
+   "post_date": "5 Dec",
+   "link_key": "d05-showhn-number-titles",
+   "key_quote": "menu_d05"
+  },
+  {
+   "id": "devto_tag",
+   "question": "How does my Dev.to post compare with its tag, by length?",
+   "platform": "Dev.to",
+   "script": "tag_baseline.py",
+   "post_date": "6 Dec",
+   "link_key": "d06-devto-reactions",
+   "key_quote": "menu_d06"
+  },
+  {
+   "id": "hn_hour",
+   "question": "Which hours of my day suit a Show HN?",
+   "platform": "Hacker News",
+   "script": "hn_hour_check.py",
+   "post_date": "11 Dec",
+   "link_key": "d11-hn-posting-hour",
+   "key_quote": "menu_d11"
+  },
+  {
+   "id": "hf_team",
+   "question": "What do papers with my team size get?",
+   "platform": "Hugging Face",
+   "script": "try_it.py",
+   "post_date": "12 Dec",
+   "link_key": "d12-hf-daily-papers",
+   "key_quote": "menu_d12"
+  },
+  {
+   "id": "medium_title",
+   "question": "Does my Medium title trip the plain flags?",
+   "platform": "Medium",
+   "script": "title_check.py",
+   "post_date": "14 Dec",
+   "link_key": "b14-medium-title-checker",
+   "key_quote": "menu_b14"
+  },
+  {
+   "id": "launch_decay",
+   "question": "How fast does launch buzz fall?",
+   "platform": "Wikipedia views",
+   "script": "try_it.py",
+   "post_date": "17 Dec",
+   "link_key": "d17-launch-spike-days",
+   "key_quote": "topic_launch3"
+  },
+  {
+   "id": "draft_length",
+   "question": "How long and how chunky is my draft?",
+   "platform": "any text",
+   "script": "count_my_post.py",
+   "post_date": "19 Dec",
+   "link_key": "d19-post-length",
+   "key_quote": "menu_d19"
+  },
+  {
+   "id": "hn_domain",
+   "question": "How do links to my site do on Hacker News?",
+   "platform": "Hacker News",
+   "script": "hn_domain_check.py",
+   "post_date": "20 Dec",
+   "link_key": "d20-hn-medium-links",
+   "key_quote": "menu_d20"
+  },
+  {
+   "id": "gif_stars",
+   "question": "Do GitHub repos with a GIF get more stars?",
+   "platform": "GitHub",
+   "script": "try_it.py",
+   "post_date": "21 Dec",
+   "link_key": "d21-readme-gif-stars",
+   "key_quote": "menu_d21"
+  },
+  {
+   "id": "devpost_shots",
+   "question": "Does my Devpost page have enough screenshots?",
+   "platform": "Devpost",
+   "script": "try_it.py",
+   "post_date": "22 Dec",
+   "link_key": "d22-devpost-winners",
+   "key_quote": "menu_d22"
+  },
+  {
+   "id": "comment_log",
+   "question": "Are my comments earning anything?",
+   "platform": "any exposure log",
+   "script": "comment_log.py",
+   "post_date": "23 Dec",
+   "link_key": "d23-comment-log-range",
+   "key_quote": "menu_d23"
+  }
+ ]
+}
